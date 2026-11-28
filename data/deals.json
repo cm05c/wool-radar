@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-28T16:24:45.603Z",
+  "updatedAt": "2026-11-28T22:36:35.961Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 4,
     "sourcesTotal": 5,
-    "fetched": 27,
+    "fetched": 26,
     "linkVerified": true
   },
   "items": [
@@ -227,8 +227,7 @@
         "RSS",
         "IT之家·资讯线报"
       ],
-      "_score": 2,
-      "verified": true
+      "_score": 2
     },
     {
       "id": "rss-ie66q8",
