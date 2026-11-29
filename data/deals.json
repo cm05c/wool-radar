@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-29T12:34:51.477Z",
+  "updatedAt": "2026-11-29T20:53:33.732Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 4,
     "sourcesTotal": 5,
-    "fetched": 27,
+    "fetched": 28,
     "linkVerified": true
   },
   "items": [
@@ -227,7 +227,42 @@
         "RSS",
         "IT之家·资讯线报"
       ],
-      "_score": 4,
+      "_score": 4
+    },
+    {
+      "id": "rss-ag8h4s",
+      "title": "高性价比 Modelflare AI 中转站推荐：便宜使用 GPT / Claude / Grok / Gemini 方法",
+      "desc": "GPT、Claude、Grok、Gemini 新模型都想试试，其实不必花钱将订阅开齐。 通过 API 按量使用，可以把模型接进熟悉的 AI 客户端，也能为编程工具和自己的应用提供模型服务。\n今天介绍的 Modelflare，就是把这些接入集中起来的高性价比的 AI 中转站。中国大陆用户也可直接访问，注册即赠 0.25 美元体验额度。从聊天、写作到 AI 编程，一个账户管理模型调用，不用分别折腾几家服务商的接口和账单……\n「 前往查看原文.... 」异次元还有这些值得一看：网易叭哥说 - 终身免费 速度爆快的 AI 语音输入法 (说错能改口/去口头禅/无广告)腾讯 WorkBuddy 免费白嫖 ",
+      "channel": "异次元",
+      "category": "白嫖",
+      "value": "白嫖",
+      "url": "https://www.iplaysoft.com/modelflare-ai.html",
+      "expiresAt": null,
+      "publishedAt": "2026-11-29T15:25:07.000Z",
+      "hot": 197,
+      "tags": [
+        "RSS",
+        "异次元软件·限免羊毛"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-bkmaxv",
+      "title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
+      "desc": "<p data-vmark=\"3219\">IT之家 11 月 29 日消息，据游戏媒体 GamesRadar 今天报道，《上古卷轴 6：哨兵》游戏已在 B 社内部开发很长一段时间。如今该工作室总监陶德 · 霍华德表示，<strong>他们对这款游戏的开发进展感到满意</strong>。</p><p style=\"text-align: center;\" data-vmark=\"3da1\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/3a0c94c2-86b6-46be-bdd2-ae70387b05ff.png\" w=\"97",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/034/244.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-11-29T15:16:01.000Z",
+      "hot": 198,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
       "verified": true
     },
     {
