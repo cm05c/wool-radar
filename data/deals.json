@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-29T03:15:47.406Z",
+  "updatedAt": "2026-11-29T12:34:51.477Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 4,
     "sourcesTotal": 5,
-    "fetched": 25,
+    "fetched": 27,
     "linkVerified": true
   },
   "items": [
@@ -211,6 +211,42 @@
         "少数派·RSS"
       ],
       "_score": 2
+    },
+    {
+      "id": "rss-pqvdkz",
+      "title": "优派“VA32B09M”显示器开售：31.5 英寸 1080P 75Hz，1110 元",
+      "desc": "<p data-vmark=\"92b5\">IT之家 11 月 29 日消息，优派“VA32B09M”显示器现已开售，标价 1110 元，<strong>政府补贴到手价 999 元</strong>。</p><p style=\"text-align: center;\" data-vmark=\"7433\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/faabf030-3cfb-47ab-9efc-2b27901deb78.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"253",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/034/156.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-11-29T08:35:04.000Z",
+      "hot": 212,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4,
+      "verified": true
+    },
+    {
+      "id": "rss-w1j1y2",
+      "title": "玩家自制免费《寂静岭 3：决定版》问世：光追、DLSS、FSR、帧生成统统支持",
+      "desc": "<p data-vmark=\"30c4\">IT之家 11 月 29 日消息，据外媒 Wccftech 今天（29 日）凌晨报道，初代《寂静岭》刚推出支持光线追踪等现代渲染技术的原生 PC 移植版没几天，科乐美旗下经典生存恐怖系列的另一部作品《寂静岭 3》也迎来了玩家社区制作的大规模升级项目。</p><p data-vmark=\"89d9\">这项粉丝自制重制项目名叫《寂静岭 3：决定版》，针对 2003 年推出的 PC 版进行了<strong>全面现代化改造</strong>。项目采用静态重编译技术，搭配原生 64 位 DirectX 12 运行环境，并加入了多项现代图形技术。</p><p da",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/034/087.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-11-29T04:42:43.000Z",
+      "hot": 219,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
     },
     {
       "id": "rss-lzp13y",
@@ -1704,59 +1740,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 6,
-      "verified": true
-    },
-    {
-      "id": "rss-10gqi1",
-      "title": "999 → 699 元起：酷派 COOL X Wide 阔直板手机再降价，搭载联发科曦力 G99 芯片",
-      "desc": "<p data-vmark=\"3e86\">酷派阔直板手机 Cool X Wide 8GB+128GB 官方定价 999 元，8GB+256GB 版本 1199 元，12GB+256GB 版本 1399 元。</p><p data-vmark=\"8c2b\">今日京东国补后 849 元起，晒单返 100E 卡（详询客服），折合低至 749 元起。</p><p data-vmark=\"4851\">银发用户 / 学生用户再补贴 50 元，折合仅需 699 元起：</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/o6SPwIA\" tar",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/027/417.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-15T09:41:36.000Z",
-      "hot": 149,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-bty8io",
-      "title": "免费犯罪沙盒游戏《ROB RUN》Steam 在线峰值破 41 万，玩家评价褒贬不一",
-      "desc": "<p data-vmark=\"be4b\">IT之家 11 月 15 日消息，据 4Gamers 报道，开发团队 Kefir 推出的免费犯罪题材沙盒游戏《ROB RUN》<a href=\"https://www.ithome.com/1/024/451.htm\" target=\"_blank\">自 11 月 5 日以免费游戏形式登陆 Steam 抢先体验以来</a>，迅速吸引大量玩家涌入，如今本作在线玩家峰值已达 418,021 人，创下历史新高，Steam 玩家评价数量也累计达到 41,127 条。不过，由于游戏平衡性等问题，目前整体评价为“褒贬不一”。</p><p style=\"text-a",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/027/353.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-15T07:47:24.000Z",
-      "hot": 198,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-cqxw4c",
-      "title": "苹果为老款 Apple Watch 机型推送 watchOS 26.6.1 版本，聚焦修复安全漏洞",
-      "desc": "<p data-vmark=\"6d88\">IT之家 11 月 15 日消息，苹果于当地时间 11 月 9 日为 Apple Watch Series 6、Series 7、Series 8、Apple Watch SE（第二代）和 Apple Watch Ultra 机型发布 watchOS 26.6.1 系统更新（版本号 23U95），主要修复了多项安全漏洞。</p><p style=\"text-align: center;\" data-vmark=\"abd5\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/bbf29a05",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/027/335.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-15T07:00:45.000Z",
-      "hot": 199,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
       "verified": true
     }
   ]
