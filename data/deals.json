@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-28T22:36:35.961Z",
+  "updatedAt": "2026-11-29T03:15:47.406Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 4,
     "sourcesTotal": 5,
-    "fetched": 26,
+    "fetched": 25,
     "linkVerified": true
   },
   "items": [
@@ -1752,60 +1752,6 @@
       "expiresAt": null,
       "publishedAt": "2026-11-15T07:00:45.000Z",
       "hot": 199,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-q2ya4l",
-      "title": "B站宣布免费送所有人大会员，英雄联盟 S16 全球总决赛中国战队 BLG 夺冠",
-      "desc": "<p data-vmark=\"7965\">IT之家 11 月 15 日消息，《英雄联盟》2026 全球总决赛（S16）冠亚军决赛刚刚结束，<a target=\"_blank\" href=\"https://www.ithome.com/1/027/258.htm\">来自 LPL 赛区的 BLG 战队以 3:1 的比分力克韩国 LCK 赛区的 GEN 战队</a>，“一穿四”LCK 赛区，勇夺《英雄联盟》S16 冠军。</p><p data-vmark=\"330a\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsu",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/027/260.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-15T00:34:09.000Z",
-      "hot": 213,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4,
-      "verified": true
-    },
-    {
-      "id": "rss-qgp4ym",
-      "title": "微软 Win11 大规模界面改版已开始推送，首先升级 Win8 时代的自动播放弹窗",
-      "desc": "<p data-vmark=\"8f4f\">IT之家 11 月 15 日消息，据科技媒体 Windows Latest 今天报道，微软 Win11 系统大规模界面改版的一阶段已开始推送，首个改造的功能是自动播放（AutoPlay）。原本 Win8 时代的直角边框弹窗，现在变成了更加现代的样式。</p><p style=\"text-align: center;\" data-vmark=\"9ae6\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/3948984c-e275-4724-8efd-49a4be581593.jpg\" w=",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/027/256.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-14T23:49:35.000Z",
-      "hot": 213,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-qh8xjz",
-      "title": "国产算力巨头超聚变创业板 IPO 过会，前身是华为 X86 服务器业务",
-      "desc": "<p data-vmark=\"fc02\">IT之家 11 月 15 日消息，深交所上市审核委员会本月 12 日召开 2026 年第 61 次审议会议，会议结果为超聚变数字技术股份有限公司（以下简称超聚变）（首发）<strong>符合发行条件、上市条件和信息披露要求</strong>。</p><p data-vmark=\"3d26\">在深圳证券交易所上市审核委员会的会议现场，问询超聚变的主要问题包括：结合算力需求变化、下游客户资本开支、技术先进性、经营性现金流量净额状况、客户和供应商集中度等情况，说明超聚变毛利率变动趋势，以及经营业绩增长是否具有可持续性，相关风险揭示是否充分。</p><p da",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/027/255.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-14T23:38:56.000Z",
-      "hot": 213,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
