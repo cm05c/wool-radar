@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-01T20:59:28.125Z",
+  "updatedAt": "2026-12-02T16:46:16.604Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 25,
+    "fetched": 26,
     "linkVerified": true
   },
   "items": [
@@ -160,6 +160,78 @@
         "异次元软件·限免羊毛"
       ],
       "_score": 3
+    },
+    {
+      "id": "rss-aqt0po",
+      "title": "0 点抢券 5499 → 4499 元：苹果 iPad mini 8 国补直降，无需教育优惠 + 以旧换新",
+      "desc": "<p data-vmark=\"2fdf\">苹果 iPad mini（A20 Pro）搭载 8.5 英寸 OLED 屏幕，比上一代薄了 14%，采用<strong> A20 Pro 芯片</strong>，定价 5499 元起。</p><p data-vmark=\"58a6\">京东<strong>每日 0 点</strong>可蹲点领 500 元叠加券（非常好领），标准版国补后低至 4499 元起，较日常大促再减 200 元：<a href=\"https://coupon.m.jd.com/coupons/show.action?linkKey=AAROH_xIpeffAs_-naABEFoe0",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/035/921.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-02T10:40:26.000Z",
+      "hot": 197,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 6,
+      "verified": true
+    },
+    {
+      "id": "rss-7dahkv",
+      "title": "苹果为 Beats 360 耳机推送 4A306 固件更新",
+      "desc": "<p data-vmark=\"7604\">IT之家 12 月 2 日消息，苹果现已为 Beats 360 耳机推送 4A306 固件更新。作为参考，这款耳机上一次收到固件更新还是 9 月份的 4A262。</p><p style=\"text-align: center;\" data-vmark=\"4b76\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8c2aaf37-9622-4907-81dd-37f0f147f59f.jpg\" w=\"1440\" h=\"1351\" data-weibo=\"0\" class=\"nowebp",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/035/995.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-02T13:22:28.000Z",
+      "hot": 155,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-v5uwjo",
+      "title": "小米 YU7 全新配色「靛石绿」实车亮相广州车展，12 月选装限时免费",
+      "desc": "<p data-vmark=\"de30\">IT之家 12 月 2 日消息，小米汽车昨日宣布，新一代 SU7 选配率超高、备受喜爱的「靛石绿」，<a target=\"_blank\" href=\"https://www.ithome.com/1/034/802.htm\">12 月正式上线小米 YU7</a>。小米汽车的 CMF 设计师说：“它不追求第一眼的夺目，属于那些享受色彩、又偏爱低调内敛的人群。”</p><p data-vmark=\"0447\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfil",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/036/010.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-02T14:41:11.000Z",
+      "hot": 218,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-rkgdry",
+      "title": "椒图AI – 发现一个 AI 生图宝藏网站，新用户直接白嫖35张，每天再送 15 张",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "白嫖",
+      "url": "https://www.appinn.com/jiaotuai-61258/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-02T10:03:56.000Z",
+      "hot": 214,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 4,
+      "verified": true
     },
     {
       "id": "rss-en0zh3",
@@ -1439,57 +1511,6 @@
       "verified": true
     },
     {
-      "id": "rss-s9xvkp",
-      "title": "英国一学校出招对抗“GTA 流感”，用抽奖鼓励学生按时上课",
-      "desc": "<p data-vmark=\"450d\">IT之家 11 月 18 日消息，今天（18 日）晚间开始，全球各地纷纷进入《GTA 6》时间，全球预计会有不少上班族打算请假，争取第一时间玩上游戏。</p><p data-vmark=\"faba\">有学校也担心学生会为了玩《GTA 6》而逃课，甚至想出了一些不同寻常的办法来保证出勤率。</p><p data-vmark=\"aa1f\">据英国 BBC 报道，北爱尔兰贝尔法斯特男子模范学校决定用抽奖鼓励学生 11 月 19 日按时上课。只要周四和周五连续两天到校，就有机会赢得 XBOX 或 PlayStation 礼品卡。</p><p data-vmar",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/029/091.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-18T13:58:12.000Z",
-      "hot": 215,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3
-    },
-    {
-      "id": "rss-s9e2zc",
-      "title": "低过 10 元 / 月：迅雷超级会员 11.11 直降，12T 网盘 + 每天 1000 次云添加",
-      "desc": "<p data-vmark=\"0f52\">迅雷<span class=\"accentTextColor\">超级会员</span>年卡日常售价 360 元，连续包年为 264 元（22 元 / 月）。</p><p data-vmark=\"e72c\">今日 30 个月券后直降至 298 元，单月约合 9.93 元官方好价：</p><dir><a href=\"https://u.jd.com/oDJWcqb\" target=\"_blank\" contenteditable=\"false\" data-wapurl=\"https://u.jd.com/oOJk1md\" data-iosurl=\"http",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/029/090.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-18T13:56:12.000Z",
-      "hot": 215,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4
-    },
-    {
-      "id": "rss-9rbraw",
-      "title": "潜伏11年：发送TCP数据包就能导致服务器崩溃 Linux Kernel NoisyTCP漏洞曝光",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/128519.html",
-      "expiresAt": null,
-      "publishedAt": "2026-11-18T00:30:00.000Z",
-      "hot": 157,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2
-    },
-    {
       "id": "rss-tzi6cj",
       "title": "美军把《GTA 6》变成留人福利：可 4 天畅玩游戏，43 名士兵已续签兵役合同",
       "desc": "<p data-vmark=\"7a07\">IT之家 11 月 19 日消息，华盛顿邮报今天（11 月 19 日）发布博文，报道称美国陆军佐治亚州斯图尔特堡第 9 旅工兵营推出特殊留队激励：士兵若在规定期限内重新入伍、续签兵役合同，即可获得 4 天特别假期，让其畅玩《侠盗猎车手 6》（GTA6）游戏。<strong>最终，该营 130 名符合条件的士兵中，有 43 人选择签约，续期从 2 年到 6 年不等。</strong></p><p data-vmark=\"0dc7\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/n",
@@ -1500,96 +1521,6 @@
       "expiresAt": null,
       "publishedAt": "2026-11-19T00:28:29.000Z",
       "hot": 216,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-re1t5r",
-      "title": "防止考生利用 AI 作弊，韩国临时屏蔽高考考场及周边 100 米内公共 WiFi",
-      "desc": "<p data-vmark=\"a7e2\">IT之家 11 月 18 日消息，据韩联社报道，韩国 2027 学年度大学修学能力考试（高考）开考在即，为防范考生利用人工智能技术作弊，自当地时间 18 日下午 6 时起，全国高考考点及周边地区临时屏蔽公共 WiFi 信号。</p><p data-vmark=\"e3d7\">据韩国政府和通信业界消息，应政府要求，韩国三大移动运营商（SK 电信、KT、LG U+）从 18 日下午 6 时至高考当日的 19 日下午 6 时，<strong>暂停全国各考场和周边 100 米内的公共 WiFi 和移动运营商提供的 WiFi 服务</strong>。此举旨在最大限",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/029/075.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-18T13:23:33.000Z",
-      "hot": 214,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-v92psb",
-      "title": "Uber 联合 Momenta 在德国慕尼黑启动 Robotaxi 试运营，向乘客免费开放",
-      "desc": "<p data-vmark=\"5bb2\">IT之家 11 月 18 日消息，Uber 今日与 Momenta 联合宣布，正式在德国慕尼黑启动 Robotaxi 试运营。<strong>如今德国乘客可在 Uber App 上首次体验到自动驾驶出行服务</strong>。</p><p style=\"text-align: center;\" data-vmark=\"7c3b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/5c03a468-2d1b-4638-bcff-3f7692095447.jpg\" w=\"1080\" h=\"72",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/028/847.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-18T07:51:45.000Z",
-      "hot": 218,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-uqxi7e",
-      "title": "五人席位 + 每人每月 3200 AI 积分：剪映团队版会员 180 → 71 元单月发车",
-      "desc": "<p data-vmark=\"77ec\">剪映 · 团队版会员月卡日常 180 元，今日新客仅需 71 元即可入手。</p><p data-vmark=\"8e97\">含五人席位 + 每人每月 3200 AI 积分，每月约合 14.2 元 / 人好价：</p><dir><a href=\"https://u.jd.com/o1EnSVo\" target=\"_blank\" data-wapurl=\"https://u.jd.com/o6E0ksL\" data-iosurl=\"https://u.jd.com/oGE0Sxe\" data-androidurl=\"https://u.jd.com/o6E",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/028/835.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-18T07:23:37.000Z",
-      "hot": 217,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4,
-      "verified": true
-    },
-    {
-      "id": "rss-zahql",
-      "title": "韩国总统李在明公布防 AI 作弊新招：考试期间发送最高级别灾难警报，让藏匿的手机无处遁形",
-      "desc": "<p data-vmark=\"6266\">IT之家 11 月 18 日消息，韩国总统李在明昨日在 X 平台发文，公布韩国政府正在进行和计划的防止考试作弊政策，其中包括考试期间发送最高级别灾难警报、奖励举报者等。</p><p data-vmark=\"1c5f\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/d39e79a3-619c-4b87-a18a-e62762bd6886.jpg\" w=\"1152\" h=\"271\" data-weibo=\"0\" class=\"nowe",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/028/629.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-18T01:49:00.000Z",
-      "hot": 222,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-adsfq3",
-      "title": "冲击人类史上最大 IPO、发行价每股 70~78 美元：Anthropic 已获准上市，代码为“ANT”",
-      "desc": "<p data-vmark=\"df54\">IT之家 11 月 18 日消息，根据美国证券交易委员会（SEC）昨日（11 月 17 日）公示的上市注册文件，Anthropic 的 A 类普通股已获准在纳斯达克全球精选市场上市，<strong>股票代码为“ANT”，IPO 发行价区间维持每股 70 至 78 美元<span class=\"exch-money-value\">（现汇率约合 467.5 至 521 元人民币）</span>不变。</strong></p><p style=\"text-align: center;\" data-vmark=\"05d5\"><img src=\"https://",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/028/599.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-18T00:12:10.000Z",
-      "hot": 197,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
