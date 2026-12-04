@@ -1,30 +1,13 @@
 {
-  "updatedAt": "2026-12-04T09:55:27.342Z",
+  "updatedAt": "2026-12-04T19:00:30.553Z",
   "source": "fetcher",
   "stats": {
-    "sourcesOk": 5,
+    "sourcesOk": 4,
     "sourcesTotal": 5,
-    "fetched": 27,
+    "fetched": 23,
     "linkVerified": true
   },
   "items": [
-    {
-      "id": "rss-rkgdry",
-      "title": "椒图AI – 发现一个 AI 生图宝藏网站，新用户直接白嫖35张，每天再送 15 张",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "白嫖",
-      "url": "https://www.appinn.com/jiaotuai-61258/",
-      "expiresAt": null,
-      "publishedAt": "2026-12-02T10:03:56.000Z",
-      "hot": 214,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 4
-    },
     {
       "id": "rss-ag8h4s",
       "title": "高性价比 Modelflare AI 中转站推荐：便宜使用 GPT / Claude / Grok / Gemini 方法",
@@ -160,6 +143,59 @@
         "异次元软件·限免羊毛"
       ],
       "_score": 2
+    },
+    {
+      "id": "rss-t83orj",
+      "title": "安克推出睡眠耳机 Sleep 4：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元",
+      "desc": "<p data-vmark=\"eae5\">IT之家 12 月 4 日消息，安克今日宣布推出睡眠耳机 Sleep 4，现已开始预约，新品首发价 1699 元，<strong>首发补贴价 1299 元</strong>。</p><p style=\"text-align: center;\" data-vmark=\"1258\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/eb6ca2d9-ffba-426e-b165-ae1128583eac.jpg\" w=\"1440\" h=\"1520\" data-vmark=\"8b70\" data",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/037/267.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-04T12:15:29.000Z",
+      "hot": 216,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-qo496q",
+      "title": "6.4 万元特斯拉 TAD 辅助驾驶面向中国大陆车主分批推送：支持辅助变道与岔道选择，EAP 官网购买入口已下架",
+      "desc": "<p data-vmark=\"dea1\">IT之家 12 月 4 日消息，根据特斯拉中国官网信息及官方软件更新公告，特斯拉已开始面向中国大陆地区分批次推送“特斯拉辅助驾驶”（Tesla Assisted Driving）功能，涉及软件版本为 2026.26.300.12 及 2026.14.300.5。</p><p data-vmark=\"4eb0\">同时，特斯拉中国官网的辅助驾驶产品选项出现调整。EAP（增强版自动辅助驾驶）的购买入口已从官网下架，当前仅保留售价 6.4 万元的“特斯拉辅助驾驶套件”。</p><p data-vmark=\"635d\" style=\"text-align: ce",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/037/158.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-04T09:55:25.000Z",
+      "hot": 213,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-rkgdry",
+      "title": "椒图AI – 发现一个 AI 生图宝藏网站，新用户直接白嫖35张，每天再送 15 张",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "白嫖",
+      "url": "https://www.appinn.com/jiaotuai-61258/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-02T10:03:56.000Z",
+      "hot": 214,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 4
     },
     {
       "id": "rss-oqu6f8",
