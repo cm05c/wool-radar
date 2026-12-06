@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-06T00:56:50.255Z",
+  "updatedAt": "2026-12-06T08:49:54.010Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 25,
+    "fetched": 26,
     "linkVerified": true
   },
   "items": [
@@ -162,21 +162,76 @@
       "_score": 5
     },
     {
-      "id": "rss-usbckj",
-      "title": "2026 黑五 Mac 软件大促：BundleHunt 44 款 App 全场任选",
-      "desc": "今年的黑色星期五，除了 RackNerd 的 VPS 打折外，还有 BundleHunt 2026 Black Friday Bundle 应用促销！和传统“打包盲盒”完全不同——它是一辆自助购物车，不是一个打包好套餐的箱子，你可以按需购买。\n\n传送门：立即去挑选 APP\nRackNerd 黑五 VPS 促销\n\n共 44 款 App 参与，其中 40 款支持 macOS、10 款支持 Windows（部…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
-      "channel": "异次元",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.iplaysoft.com/news/6651",
+      "id": "rss-uddijj",
+      "title": "5499 → 3799 元：苹果 iPad mini 8 国补再降，可叠教育优惠 + 以旧换新",
+      "desc": "<p data-vmark=\"2fdf\">苹果 iPad mini（A20 Pro）搭载 8.5 英寸 OLED 屏幕，比上一代薄了 14%，采用<strong> A20 Pro 芯片</strong>，定价 5499 元起，今日京东国补后低至 4499 元。</p><p data-vmark=\"8a1e\">如果手中有“平板、笔记本”类目旧机，且估值高于 200 元，今日部分账号选择<strong>以旧换新</strong>至高补贴 300 元（不同账号补贴金额略有差异），折合 4199 元起：</p><dir><a href=\"https://u.jd.com/mGpQChy\" target",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/037/683.htm",
       "expiresAt": null,
-      "publishedAt": "2026-11-22T03:46:08.000Z",
+      "publishedAt": "2026-12-06T07:00:01.000Z",
       "hot": 217,
       "tags": [
         "RSS",
-        "异次元软件·限免羊毛"
+        "IT之家·资讯线报"
       ],
-      "_score": 2
+      "_score": 4,
+      "verified": true
+    },
+    {
+      "id": "rss-ubq4rg",
+      "title": "16+512G 8499 → 5399 元补货：华为 Mate80 Pro Max 风驰版配 9030 Pro 芯片",
+      "desc": "<p data-vmark=\"c891\">华为 Mate80 Pro Max 风驰版今年 3 月开售，搭载隐藏式无感出风设计，16GB+512GB 版定价 8499 元。</p><p data-vmark=\"3285\">今日京东<strong>以下地区</strong>支持政府补贴 500 元，折后 5499 元即可入手，今日京东部分地区补货。</p><p data-vmark=\"1660\">学生用户再减 100 元，仅需 5399 元新低。</p><p data-vmark=\"d021\">支持本次大促国补地区：辽宁、内蒙古、广东、陕西、四川、广西、西藏、青海、新疆、甘肃、北京（其他地区需自测",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/037/680.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-06T06:54:05.000Z",
+      "hot": 217,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-thhg4l",
+      "title": "TGA 2026 颁奖典礼将演奏《GTA 6》原声音乐，《Flower In A Hurricane》等热曲有望放送",
+      "desc": "<p data-vmark=\"12eb\">IT之家 12 月 6 日消息，TGA 官方 X 账号确认将联合 Rockstar Games，在 TGA 2026 颁奖典礼中演奏《GTA 6》原声音乐，不过目前官方尚未公布具体表演嘉宾，因此暂时无法确定是负责《GTA 6》原创配乐的法国电子音乐组合 Justice 登台，还是其他参与游戏原声制作的音乐人。</p><p data-vmark=\"d97e\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/9042e6aa-a516-",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/037/667.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-06T06:06:08.000Z",
+      "hot": 216,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-rijzl0",
+      "title": "加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍",
+      "desc": "<p data-vmark=\"30b6\">IT之家 12 月 6 日消息，当地时间 2026 年 12 月 3 日，加州公用事业委员会（CPUC）投票通过相关决议后，为特斯拉、Zoox 和 Waymo 在加州机场提供无人自动驾驶载客服务扫清了障碍。</p><p style=\"text-align: center;\" data-vmark=\"a82b\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d5d8f19d-de6a-447e-9b66-d548b59c4eff.jpg?x-bce-process=image/forma",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/037/622.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-06T03:59:52.000Z",
+      "hot": 214,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
     },
     {
       "id": "rss-e86zcu",
@@ -1291,23 +1346,6 @@
       "verified": true
     },
     {
-      "id": "rss-ls8abh",
-      "title": "RackNerd 2026 黑五特价 15.98 刀/年，高性价比（廉价）VPS 提供商，支持支付宝、银联卡[2026.11.22]",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.appinn.com/racknerd-cheap-vps-latest-deals/",
-      "expiresAt": null,
-      "publishedAt": "2026-11-22T08:29:06.000Z",
-      "hot": 208,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 2
-    },
-    {
       "id": "rss-vbcf0p",
       "title": "你发给AI的数据不存在保密说法：研究员向AI服务发送近200万条诱饵提示词后发现泄露情况",
       "desc": "",
@@ -1445,24 +1483,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3
-    },
-    {
-      "id": "rss-awvrq2",
-      "title": "33.99 万元起：全新雷克萨斯 ES 纯电版上市",
-      "desc": "<p data-vmark=\"f269\">IT之家 11 月 22 日消息，全新雷克萨斯 ES 纯电版今日正式上市，提供 2 种车型，<strong>定价 33.99 万元起。该车采用宁德时代三元锂离子电芯</strong>，具备“交互式模拟手动换挡系统 IMD”。现阶段订车可享 5 年 0 息、8 年 / 16 万公里内电池免费保修、10 年三电保修、赠送充电桩等权益。</p><p style=\"text-align: center;\" data-vmark=\"0b2f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/f2d",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/030/564.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-22T04:29:56.000Z",
-      "hot": 197,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
     }
   ]
 }
