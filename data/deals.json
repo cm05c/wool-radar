@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-06T08:49:54.010Z",
+  "updatedAt": "2026-12-06T17:49:56.902Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 26,
+    "fetched": 25,
     "linkVerified": true
   },
   "items": [
@@ -160,6 +160,78 @@
         "异次元软件·限免羊毛"
       ],
       "_score": 5
+    },
+    {
+      "id": "rss-9r9uax",
+      "title": "闪电右键 QuickRight - 免费补齐 Mac 右键菜单新建文件/剪切等功能",
+      "desc": "用 Mac 这么多年，访达（Finder）的右键菜单里一直有个很让人费解的留白：它有「新建文件夹」，却从来没有「新建文件」菜单，十多年来仍一直欠缺着。\n\n为了新建一个空白文件，我之前一直需要这样操作：切到终端、cd 命令进那个目录、敲一句 touch、再切回访达去找刚建出来的文件。每次都要前后…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
+      "channel": "异次元",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.iplaysoft.com/p/quickright",
+      "expiresAt": null,
+      "publishedAt": "2026-12-06T14:06:11.000Z",
+      "hot": 157,
+      "tags": [
+        "RSS",
+        "异次元软件·限免羊毛"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-pjy0lg",
+      "title": "美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放",
+      "desc": "<p data-vmark=\"62d3\">IT之家 12 月 6 日消息，据外媒 CNBC 报道，美国股市今日迎来重要里程碑，<strong>纳斯达克和 NYSE Arca 证券交易所将正式转向每周 5 天</strong>、<strong>每天 23 小时交易模式</strong>，让美股市场进一步向全球投资者全天候开放。</p><p data-vmark=\"c3f6\"><strong>长期以来</strong>，<strong>美股交易时间基本都是美东时间 9:30 至 16:00</strong>，在此之外提供有限的盘前、盘后交易。此次调整让交易窗口大幅延长，新增美东时间 21:00 至",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/037/790.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-06T15:20:27.000Z",
+      "hot": 212,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-pysgm7",
+      "title": "长虹电视熊猫懒 Pro 发布：内置熊猫交互内容、机身最厚仅 3.9cm，补贴到手价 6499 元起",
+      "desc": "<p data-vmark=\"feb6\">IT之家 12 月 6 日消息，12 月 3 日至 5 日，2026—2027 赛季国际雪联滑雪大跳台世界杯（北京站）在北京举行，长虹电视作为赛事官方冠名赞助商，携熊猫懒系列及追光 Q60S Pro 亮相。</p><p data-vmark=\"b816\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/146faae4-a633-46ec-9590-69746db562f2.png\" w=\"828\" h=\"486\" data-wei",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/037/784.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-06T14:35:18.000Z",
+      "hot": 212,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-qdmwmy",
+      "title": "韩国将向大学生提供生成式 AI 付费服务的免费使用权",
+      "desc": "<p data-vmark=\"7a5e\">IT之家 12 月 6 日消息，据韩联社报道，韩国教育部今日表示，将从明年 3 月起推进“大学生 AI 共同订阅支持项目”，<strong>让大学生无需承担个人费用即可在学业和研究中使用生成式人工智能</strong>。</p><p data-vmark=\"3ab2\">韩国教育部计划明年全年为该项目向高校提供约 200 亿韩元<span class=\"exch-money-value \">（IT之家注：现汇率约合 1.01 亿元人民币）</span>资助。预计该项目将以政府财政预算作为启动资金，高校同步分担部分订阅费用。</p><p data-vmar",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/037/778.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-06T13:57:51.000Z",
+      "hot": 213,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
     },
     {
       "id": "rss-uddijj",
@@ -1415,74 +1487,6 @@
       ],
       "_score": 2,
       "verified": true
-    },
-    {
-      "id": "rss-x6v05f",
-      "title": "苹果首款折叠屏手机 iPhone Duo 开启百亿补贴，电商平台优惠千元到手 14499 元起",
-      "desc": "<p data-vmark=\"61af\">IT之家 11 月 22 日消息，苹果首款折叠屏手机 iPhone Duo 于 10 月 23 日发售，上市约一个月后，目前该机已陆续开始在电商平台开始补贴，以拼多多为例，目前该机已开启百亿补贴，相对于上市价（15999 元起）优惠千元，到手价 14499 元起。</p><p style=\"text-align: center;\" data-vmark=\"b5f4\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/278208a0-551e-4812-aa6b-f0e11cb7656d.",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/030/710.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-22T13:17:56.000Z",
-      "hot": 220,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 6
-    },
-    {
-      "id": "rss-xncty9",
-      "title": "699 → 278 元办公人用过就回不去了：罗技 MX Master 3S Lite 鼠标政府补贴大破价",
-      "desc": "<p data-vmark=\"0af6\">【<strong>手小慎拍</strong>，此款适合大多数男性手掌握持。】</p><p data-vmark=\"3831\">罗技 Logitech MX Master 3s &nbsp;Lite（国行称为菁英版）在去年 10 月上市，官方定价 699 元。</p><p data-vmark=\"7e96\">今日京东 PLUS 会员国补后低至 323 元，大多数小伙伴点击下方卡片后，京东 App 上部会自动<strong>弹出 51-50 元加码券</strong>，<strong>手动点击“领券”后</strong>仅需 278 元破冰新低：</p><",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/030/701.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-22T11:28:24.000Z",
-      "hot": 220,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4
-    },
-    {
-      "id": "rss-pnh8bj",
-      "title": "Steam 国区 16.8 元起，育碧体育游戏《极限国度》迎 1 折史低",
-      "desc": "<p data-vmark=\"b296\">IT之家 11 月 22 日消息，育碧宣布旗下运动类游戏《极限国度（Riders Republic）》于 Steam 平台开启 1 折史低折扣，本作原价 168 元起，现 1 折后 16.8 元起，优惠将于 12 月 3 日结束，IT之家附 Steam 页面如下（<a href=\"https://store.steampowered.com/app/2290180/Riders_Republic/\" target=\"_blank\">点此访问</a>）。</p><p style=\"text-align: center;\" data-vmark=\"2e99",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "1 折",
-      "url": "https://www.ithome.com/1/030/668.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-22T09:04:32.000Z",
-      "hot": 212,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-om37yz",
-      "title": "肯德基西班牙推出营销活动，玩家带《GTA6》实体包装盒可免费领光盘形状炸鸡",
-      "desc": "<p data-vmark=\"6a30\">IT之家 11 月 22 日消息，据外媒 GameSpot 报道，《GTA6》实体版包装盒内不再附赠游戏光盘，引发部分玩家不满。肯德基西班牙近日推出名为“Replace the Disc”（替换光盘）的营销活动，玩家只需带上 GTA 6 实体版包装盒，即可免费领取一块制作成光盘形状的炸鸡，借此调侃游戏实体光盘逐渐消失的现状。</p><p data-vmark=\"38ee\">根据肯德基西班牙公布的信息，此次活动将于 12 月 19 日至 20 日举行，每天下午 16:00 至 20:00 开放，参与门店覆盖马德里、巴塞罗那、瓦伦西亚等西班牙城市。玩家只需",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/030/642.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-22T08:54:52.000Z",
-      "hot": 211,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3
     }
   ]
 }
