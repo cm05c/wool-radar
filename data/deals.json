@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-06T17:49:56.902Z",
+  "updatedAt": "2026-12-07T00:09:49.492Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 25,
+    "fetched": 26,
     "linkVerified": true
   },
   "items": [
@@ -41,6 +41,23 @@
         "异次元软件·限免羊毛"
       ],
       "_score": 2
+    },
+    {
+      "id": "rss-9r9uax",
+      "title": "闪电右键 QuickRight - 免费补齐 Mac 右键菜单新建文件/剪切等功能",
+      "desc": "用 Mac 这么多年，访达（Finder）的右键菜单里一直有个很让人费解的留白：它有「新建文件夹」，却从来没有「新建文件」菜单，十多年来仍一直欠缺着。\n\n为了新建一个空白文件，我之前一直需要这样操作：切到终端、cd 命令进那个目录、敲一句 touch、再切回访达去找刚建出来的文件。每次都要前后…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
+      "channel": "异次元",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.iplaysoft.com/p/quickright",
+      "expiresAt": null,
+      "publishedAt": "2026-12-06T14:06:11.000Z",
+      "hot": 157,
+      "tags": [
+        "RSS",
+        "异次元软件·限免羊毛"
+      ],
+      "_score": 3
     },
     {
       "id": "rss-pp6mdh",
@@ -162,24 +179,6 @@
       "_score": 5
     },
     {
-      "id": "rss-9r9uax",
-      "title": "闪电右键 QuickRight - 免费补齐 Mac 右键菜单新建文件/剪切等功能",
-      "desc": "用 Mac 这么多年，访达（Finder）的右键菜单里一直有个很让人费解的留白：它有「新建文件夹」，却从来没有「新建文件」菜单，十多年来仍一直欠缺着。\n\n为了新建一个空白文件，我之前一直需要这样操作：切到终端、cd 命令进那个目录、敲一句 touch、再切回访达去找刚建出来的文件。每次都要前后…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
-      "channel": "异次元",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.iplaysoft.com/p/quickright",
-      "expiresAt": null,
-      "publishedAt": "2026-12-06T14:06:11.000Z",
-      "hot": 157,
-      "tags": [
-        "RSS",
-        "异次元软件·限免羊毛"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
       "id": "rss-pjy0lg",
       "title": "美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放",
       "desc": "<p data-vmark=\"62d3\">IT之家 12 月 6 日消息，据外媒 CNBC 报道，美国股市今日迎来重要里程碑，<strong>纳斯达克和 NYSE Arca 证券交易所将正式转向每周 5 天</strong>、<strong>每天 23 小时交易模式</strong>，让美股市场进一步向全球投资者全天候开放。</p><p data-vmark=\"c3f6\"><strong>长期以来</strong>，<strong>美股交易时间基本都是美东时间 9:30 至 16:00</strong>，在此之外提供有限的盘前、盘后交易。此次调整让交易窗口大幅延长，新增美东时间 21:00 至",
@@ -194,8 +193,7 @@
         "RSS",
         "IT之家·资讯线报"
       ],
-      "_score": 3,
-      "verified": true
+      "_score": 3
     },
     {
       "id": "rss-pysgm7",
@@ -212,8 +210,7 @@
         "RSS",
         "IT之家·资讯线报"
       ],
-      "_score": 2,
-      "verified": true
+      "_score": 2
     },
     {
       "id": "rss-qdmwmy",
@@ -230,7 +227,24 @@
         "RSS",
         "IT之家·资讯线报"
       ],
-      "_score": 2,
+      "_score": 2
+    },
+    {
+      "id": "rss-ph71mn",
+      "title": "索尼 PS4/PS5 游戏喜加一：《铲子骑士：口袋地牢》商店配置出错，导致可免费领取",
+      "desc": "<p data-vmark=\"e0f8\">IT之家 12 月 7 日消息，据外媒 comicbook 报道，由于索尼“临时工”配置出错，导致《铲子骑士：口袋地牢（Shovel Knight Pocket Dungeon）》可以在 PS4/PS5 游戏商店通过一款附加游戏包免费领取，<strong>目前已确认可以成功领取的地区包括美国、加拿大、巴西服，欧服及日服的玩家则无法领取</strong>，IT之家附游戏商品页（<a href=\"https://store.playstation.com/en-us/product/UP2200-CUSA24212_00-0433492603549758\"",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/037/795.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-06T22:42:59.000Z",
+      "hot": 212,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
       "verified": true
     },
     {
