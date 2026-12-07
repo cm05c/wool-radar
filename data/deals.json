@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:03:44.997Z",
+  "updatedAt": "2026-12-07T21:49:20.514Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -11,10 +11,10 @@
     {
       "id": "rss-ag8h4s",
       "title": "高性价比 Modelflare AI 中转站推荐：便宜使用 GPT / Claude / Grok / Gemini 方法",
-      "desc": "GPT、Claude、Grok、Gemini 新模型都想试试，其实不必花钱将订阅开齐。 通过 API 按量使用，可以把模型接进熟悉的 AI 客户端，也能为编程工具和自己的应用提供模型服务。\n今天介绍的 Modelflare，就是把这些接入集中起来的高性价比的 AI 中转站。中国大陆用户也可直接访问，注册即赠 0.25 美元体验额度。从聊天、写作到 AI 编程，一个账户管理模型调用，不用分别折腾几家服务商的接口和账单……\n「 前往查看原文.... 」异次元还有这些值得一看：网易叭哥说 - 终身免费 速度爆快的 AI 语音输入法 (说错能改口/去口头禅/无广告)腾讯 WorkBuddy 免费白嫖 ",
+      "desc": "GPT、Claude、Grok、Gemini 新模型都想试试，其实不必花钱将订阅开齐。 通过 API 按量使用，可以把模型接进熟悉的 AI 客户端，也能为编程工具和自己的应用提供模型服务。\n今天介绍的 Modelflare，就是把这些接入集中起来的高性价比的 AI 中转站。中国大陆用户也可直接访问，注册即赠 0.25 美元体验额度。从聊天、写作到 AI 编程，一个账户管理模型调用，不用分别折腾几家服务商的接口和账单……\n「 前往查看原文.... 」异次元还有这些值得一看：免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖网易叭哥说 - 终身免费 速度爆快的 AI 语",
       "channel": "异次元",
       "category": "白嫖",
-      "value": "白嫖",
+      "value": "免费领",
       "url": "https://www.iplaysoft.com/modelflare-ai.html",
       "expiresAt": null,
       "publishedAt": "2026-11-29T15:25:07.000Z",
@@ -23,7 +23,7 @@
         "RSS",
         "异次元软件·限免羊毛"
       ],
-      "_score": 2
+      "_score": 3
     },
     {
       "id": "rss-9r9uax",
@@ -145,21 +145,111 @@
       "_score": 4
     },
     {
-      "id": "rss-2wiha3",
-      "title": "DediRock 白菜低价 VPS 黑五促销开启！主打便宜/大硬盘的美国服务器",
-      "desc": "说到美国低价 VPS，大家都会想到「Racknerd」，在业内算比较让人放心。而其他低价商家实在是鱼龙混杂，跑路、超售、机器三天两头失联的比比皆是。所以每次遇到有白菜价格、但口碑在线、用心在经营的商家，都值得上安利一波。今天要推荐的，就是「DediRock」！\n\n前往：DediRock 官网\nDediRock 优惠码：1…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
-      "channel": "异次元",
+      "id": "rss-so2c4w",
+      "title": "谷歌免费证书颁发机构GTS暂停ECDSA证书签发 P-256中间证书将在90天内吊销",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/155296.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-07T07:30:00.000Z",
+      "hot": 215,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-5m0iek",
+      "title": "又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器",
+      "desc": "",
+      "channel": "小众软件",
       "category": "白嫖",
       "value": "",
-      "url": "https://www.iplaysoft.com/p/dedirock",
+      "url": "https://www.appinn.com/dew-browser/",
       "expiresAt": null,
-      "publishedAt": "2026-11-23T12:41:30.000Z",
-      "hot": 150,
+      "publishedAt": "2026-12-07T09:23:29.000Z",
+      "hot": 153,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-4935z2",
+      "title": "免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖",
+      "desc": "最近 AI Agent 智能体应用的赛道真的是越来越卷，各个 AI 大厂都推出自家的智能体工具来疯狂争夺办公、开发、设计等领域的生产力用户。\n阿里终于也把「千问办公」推上台前，并放了个大招：新用户安装【桌面端】随意跑一个任务，即可免费领取一个月会员！随便白嫖！不用拉好友、不用看广告、不用绑卡。还内置了 Qwen 和 DeepSeek 等模型，对 Token 额度不足用户来说，简直是雪里送炭，咱先薅为敬了……\n「 前往查看原文.... 」异次元还有这些值得一看：腾讯 WorkBuddy 免费白嫖 DeepSeek 新模型 (国产 Codex / Claude Code 替代)DeepSeek H",
+      "channel": "异次元",
+      "category": "白嫖",
+      "value": "免费领",
+      "url": "https://www.iplaysoft.com/qwenwork.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-07T16:58:54.000Z",
+      "hot": 152,
       "tags": [
         "RSS",
         "异次元软件·限免羊毛"
       ],
-      "_score": 5
+      "_score": 10,
+      "verified": true
+    },
+    {
+      "id": "rss-d86ng8",
+      "title": "5499 → 4019 元：苹果 iPad mini 8 国补再降，京东多重优惠再降价",
+      "desc": "<p data-vmark=\"2fdf\">苹果 iPad mini（A20 Pro）搭载 8.5 英寸 OLED 屏幕，比上一代薄了 14%，采用<strong> A20 Pro 芯片</strong>，定价 5499 元起，今日京东国补后低至 4499 元。</p><p data-vmark=\"7a23\">PLUS 会员 12 月 8 日<span class=\"font-color-red\"> <strong>0 点、10 点、14 点、20 点</strong></span><strong> </strong>蹲点抢 800-80 元神券：<a href=\"https://u.jd.co",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/038/290.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-07T13:43:47.000Z",
+      "hot": 200,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 5,
+      "verified": true
+    },
+    {
+      "id": "rss-1b9hfk",
+      "title": "酷狗开源鸿蒙转译研发工作台，Android 迁移人力投入节省约 80%",
+      "desc": "<p data-vmark=\"989d\">IT之家 12 月 7 日消息，据“HarmonyOS 开发者技术”公众号今日发文，酷狗宣布开源鸿蒙转译研发工作台，将 Android 应用迁移至鸿蒙的<strong>人力投入节省约 80%，单需求还原度约 95%</strong>。</p><p data-vmark=\"4e0d\">据文章介绍，Android 功能迁移至鸿蒙时，接口组装逻辑、页面状态、换肤规则等信息分散在代码与文档中，前期调研梳理耗时较长；工作台把资料检索、源码解析与转译开发收拢到同一平台，同时支持驻场开发落地与专职开发复核校验。</p><p data-vmark=\"c5df\" sty",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/038/199.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-07T09:56:40.000Z",
+      "hot": 149,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-1dgnt0",
+      "title": "20:00 抢 80 元京东 PLUS 神券：全网 12.12 预热开启，iPhone 18 Pro Max 立减 1400 元",
+      "desc": "<p data-vmark=\"e598\">全网 12.12 狂促预热将于今晚 20:00 开启，有需求的小伙伴可以蹲点抢哦。</p><h2 data-vmark=\"b9bb\">PLUS 会员神券</h2><p data-vmark=\"3e3b\">京东 PLUS 会员<strong>蹲点</strong>可 2 积分抢 800-80 元，券后皆好价：<a href=\"https://u.jd.com/mDZfHR3\" target=\"_blank\" data-wapurl=\"https://u.jd.com/mOZXzZ3\" data-iosurl=\"https://u.jd.com/mDZTf",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/038/195.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-07T09:45:05.000Z",
+      "hot": 149,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 11,
+      "verified": true
     },
     {
       "id": "rss-jurpry",
@@ -231,24 +321,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-so2c4w",
-      "title": "谷歌免费证书颁发机构GTS暂停ECDSA证书签发 P-256中间证书将在90天内吊销",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/155296.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-07T07:30:00.000Z",
-      "hot": 215,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2,
       "verified": true
     },
     {
@@ -1480,60 +1552,6 @@
       "expiresAt": null,
       "publishedAt": "2026-11-24T02:15:38.000Z",
       "hot": 206,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-6m1y7a",
-      "title": "《GTA 6》上市以来首个游戏更新补丁 1.002.002 开始陆续推送：PS5 版 603MB、XBOX 版 1.6 GB",
-      "desc": "<p data-vmark=\"5a9b\">IT之家 11 月 23 日消息，Rockstar Games 现已开始为《GTA 6》推送上市以来的首个更新补丁，版本号为 1.002.002，PS5 版本包体积为 603 MB，XBOX Series X|S 版本包体积为 1.60 GB。</p><p style=\"text-align: center;\" data-vmark=\"dfc0\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/c374a28e-10c5-4e2b-954c-bc68b3c2f04d.jpg\" w=\"79",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/031/167.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-23T11:23:53.000Z",
-      "hot": 154,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-norxl0",
-      "title": "《GTA6》里“特斯拉”自带防盗系统，初次偷车会被自动驾驶送到警察局",
-      "desc": "<p data-vmark=\"7202\">IT之家 11 月 23 日消息，电动汽车在《GTA 6》中成为主流交通工具之一，游戏中的罪恶城街头随处可见电动汽车和充电站。事实上，如果玩家尝试在游戏中偷窃电动汽车，可能会遇到意想不到的“惊喜”。</p><p style=\"text-align: center;\" data-vmark=\"7c15\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/e603fc06-72d0-4d1c-82e7-248eb428ec57.jpg\" w=\"1440\" h=\"810\" data-weibo=",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/031/015.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-23T09:06:21.000Z",
-      "hot": 210,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-2s4mrg",
-      "title": "荣耀推出 HONOR LIFE FlyPods X10 Pro 半入耳降噪耳机，国补价 179.1 元",
-      "desc": "<p data-vmark=\"51d5\">IT之家 11 月 23 日消息，在今天的<span class=\"hot-topic\" data-topic-logo=\"//pimg.ithome.com/products/2026/11/09/e8a225a2-24ef-4dda-bddf-b0808a472420.png?x-bce-process=image/format,f_webp\" data-topic-id=\"70250\">荣耀 700</span> 系列追光之旅暨全场景新品发布会上，荣耀官宣推出 HONOR LIFE FlyPods X10 Pro 半入耳式降噪耳机，<strong",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "5 折",
-      "url": "https://www.ithome.com/1/030/937.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-23T08:04:46.000Z",
-      "hot": 150,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
