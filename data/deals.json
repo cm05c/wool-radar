@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:09:49.492Z",
+  "updatedAt": "2026-12-07T08:03:44.997Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -8,23 +8,6 @@
     "linkVerified": true
   },
   "items": [
-    {
-      "id": "rss-rkgdry",
-      "title": "椒图AI – 发现一个 AI 生图宝藏网站，新用户直接白嫖35张，每天再送 15 张",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "白嫖",
-      "url": "https://www.appinn.com/jiaotuai-61258/",
-      "expiresAt": null,
-      "publishedAt": "2026-12-02T10:03:56.000Z",
-      "hot": 214,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 4
-    },
     {
       "id": "rss-ag8h4s",
       "title": "高性价比 Modelflare AI 中转站推荐：便宜使用 GPT / Claude / Grok / Gemini 方法",
@@ -177,6 +160,113 @@
         "异次元软件·限免羊毛"
       ],
       "_score": 5
+    },
+    {
+      "id": "rss-jurpry",
+      "title": "李开复：中国 AI 将以压倒性低价普及",
+      "desc": "<p data-vmark=\"2f89\">IT之家 12 月 7 日消息，据日经中文网今天报道，零一万物 CEO 李开复最近谈到中美 AI 竞争时表示，美国的 AI 战略就像是苹果 iPhone，中国就如同谷歌的 Android。</p><p data-vmark=\"8fcc\">IT之家从原报道获悉，李开复表示，“美国 AI 或许会像 iPhone 一样，以高利润率创造巨额利润；<strong>而中国 AI 则会像 Android 终端一样</strong>，<strong>凭借庞大的市场实现普及</strong>。”他认为，中国 AI 以规模为优势降低成本，其应用将不断扩大。</p><p d",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/038/014.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-07T07:24:02.000Z",
+      "hot": 206,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-1kkl7w",
+      "title": "1699 → 841 元：华为智能眼镜 2 国补直降，支持 AI 语音助手 + 双耳立体声 + 手势控制",
+      "desc": "<p data-vmark=\"1397\">华为智能眼镜 2 于 2023 年上市（至今无系列迭代新款），扬声器镜腿较上代更纤细，配备同向双振膜澎湃单元。</p><p data-vmark=\"81dc\">各款售价如下（京东配镜服务低至 1 元）：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"2390\"><strong>无框光学镜 / 飞行员光学镜 / 方形半框光学镜</strong>首发价 1699 元，今日 841 元。</p></li><li><p data-vmark=\"a1e7\"><strong>钛空光学镜 / 圆框光学镜<",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/037/949.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-07T06:07:23.000Z",
+      "hot": 149,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-jwf3k1",
+      "title": "梅赛德斯-奔驰推送 MB.OS 2.0.0 OTA，“车位到车位”辅助驾驶上车",
+      "desc": "<p data-vmark=\"b687\">IT之家 12 月 7 日消息，梅赛德斯-奔驰今日发布 <span class=\"link-text-start-with-http\">MB.OS</span> 2.0.0，多项功能进阶覆盖辅助驾驶与智能座舱两大核心领域。</p><p data-vmark=\"4f36\"><span class=\"link-text-start-with-http\">MB.OS</span> 2.0.0 现已率先面向<strong>全新纯电 GLC、纯电 CLA</strong> 开启 OTA 推送，实现世界模型上车，成为 Momenta 合作伙伴中首个量产交付“车位到",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/038/011.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-07T07:21:00.000Z",
+      "hot": 206,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-bae6e6",
+      "title": "荣耀推出 HONOR Life 便携式冲牙器 HKC1：提供 3 款喷头、续航达 140 天，260 元（国补后 199 元）",
+      "desc": "<p data-vmark=\"f4f3\">IT之家 12 月 7 日消息，荣耀现已在京东上架 HONOR Life 便携式冲牙器，定价为 260 元，部分地区国补后低至 199 元。</p><dir><a href=\"https://u.jd.com/maWnpeY\" target=\"_blank\" data-wapurl=\"https://u.jd.com/m6WZoDu\" data-iosurl=\"https://u.jd.com/mrWjTaO\" data-androidurl=\"https://u.jd.com/mgWJ612\" data-hosnexturl=\"https://u.j",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/037/884.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-07T03:17:27.000Z",
+      "hot": 198,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-so2c4w",
+      "title": "谷歌免费证书颁发机构GTS暂停ECDSA证书签发 P-256中间证书将在90天内吊销",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/155296.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-07T07:30:00.000Z",
+      "hot": 215,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-rkgdry",
+      "title": "椒图AI – 发现一个 AI 生图宝藏网站，新用户直接白嫖35张，每天再送 15 张",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "白嫖",
+      "url": "https://www.appinn.com/jiaotuai-61258/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-02T10:03:56.000Z",
+      "hot": 214,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 4
     },
     {
       "id": "rss-pjy0lg",
@@ -1272,40 +1362,6 @@
       "verified": true
     },
     {
-      "id": "rss-9qag96",
-      "title": "Parallels Desktop 27 最新优惠，黑五史低 249元/年，：在 Mac 上运行多个操作系统",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.appinn.com/parallels-desktop-27/",
-      "expiresAt": null,
-      "publishedAt": "2026-11-23T02:50:33.000Z",
-      "hot": 157,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-kxaf8s",
-      "title": "养鱼更省心，造景更自由：米家智能鱼缸 2 Pro 体验",
-      "desc": "今年8月，小米推出了全新的米家智能鱼缸2Pro。米家智能鱼缸系列目前已经推出了三款产品，分别是一代、桌面版（二代）和最新的2Pro。这一系列产品始终围绕一体化设计和智能养鱼展开，降低入门级用户养鱼的门 ...<a href=\"https://sspai.com/post/119023\" target=\"_blank\">查看全文</a>",
-      "channel": "少数派",
-      "category": "办公",
-      "value": "",
-      "url": "https://sspai.com/post/119023",
-      "expiresAt": null,
-      "publishedAt": "2026-11-23T07:12:24.000Z",
-      "hot": 207,
-      "tags": [
-        "RSS",
-        "少数派·RSS"
-      ],
-      "_score": 2
-    },
-    {
       "id": "rss-vtg6bn",
       "title": "APF 5.3 新一级能效：海信 E291 大 1.5 匹空调挂机天猫自营 1372 元国补新低",
       "desc": "<p data-vmark=\"eb55\">海信 E291 大 1.5 匹挂机 KFR-35GW/E291-X1 日常售价 1999 元。</p><p data-vmark=\"2755\">天猫官方自营报价 3799 元，叠加下方多重优惠后，仅需 1371.9 元 + 整机 6 年质保 +180 天延保：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"c7ef\">自营补贴 1600 元 + 限时补贴 555 元；</p></li><li><p class=\"p1\" data-vmark=\"8511\" style=\"text-align:",
@@ -1430,23 +1486,6 @@
       ],
       "_score": 2,
       "verified": true
-    },
-    {
-      "id": "rss-vbcf0p",
-      "title": "你发给AI的数据不存在保密说法：研究员向AI服务发送近200万条诱饵提示词后发现泄露情况",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/128705.html",
-      "expiresAt": null,
-      "publishedAt": "2026-11-23T02:30:00.000Z",
-      "hot": 218,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2
     },
     {
       "id": "rss-6m1y7a",
