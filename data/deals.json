@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-08T07:39:37.591Z",
+  "updatedAt": "2026-12-08T19:46:51.333Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 26,
+    "fetched": 27,
     "linkVerified": true
   },
   "items": [
@@ -145,19 +145,19 @@
       "_score": 3
     },
     {
-      "id": "rss-o22gjf",
-      "title": "最新 Parallels Desktop 27 虚拟机激活码史低！在 Mac 上流畅运行 Win11 系统和软件",
-      "desc": "买了 Mac 之后，你是不是也遇到过这种抓狂时刻：公司指定的软件只有 Windows 版，券商看盘软件不支持 Mac，财务软件死活装不上，好不容易在 Epic 领个免费游戏，压根没 Mac 版。\n就为了这偶尔的需求再添一台 PC？钱包和桌面都受不了。其实真不用纠结，在 Mac 上装一个 Parallels Desktop 27 虚拟机，就能让 Win+Mac 两套系统同时运行！不用重启、不用来回切换，直接在 macOS 上运行 Win 应用软件。 PD27 升级后跑得更流畅，AI 计算也搬上了本地……\n「 前往查看原文.... 」异次元还有这些值得一看：Parallels Desktop 27",
-      "channel": "异次元",
-      "category": "白嫖",
+      "id": "rss-rmxdz8",
+      "title": "[Win/Mac/Linux] 给AI智能体使用的虚拟机VMPal宣布永久免费 无需再购买许可证",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
       "value": "",
-      "url": "https://www.iplaysoft.com/pd27.html",
+      "url": "https://www.landian.news/download/155442.html",
       "expiresAt": null,
-      "publishedAt": "2026-11-24T08:35:23.000Z",
-      "hot": 211,
+      "publishedAt": "2026-12-08T04:30:00.000Z",
+      "hot": 214,
       "tags": [
         "RSS",
-        "异次元软件·限免羊毛"
+        "蓝点网·科技资讯"
       ],
       "_score": 2
     },
@@ -177,6 +177,60 @@
         "蓝点网·科技资讯"
       ],
       "_score": 2
+    },
+    {
+      "id": "rss-tvmg3d",
+      "title": "Steam 喜加一：铁路模拟驾驶游戏《铁道日本！限定特別版 for ZUIKI MasConPRO》下架前免费领",
+      "desc": "<p data-vmark=\"4227\">IT之家 12 月 8 日消息，开发商 Sonic Powered 宣布旗下铁路模拟游戏《铁道日本！ZUIKI MasConPRO 限定特别版》将于 12 月 11 日从 Steam 商店下架，玩家可以在下架前免费领取，IT之家附领取地址（<a href=\"https://store.steampowered.com/app/4535450/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/038/910.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-08T13:38:38.000Z",
+      "hot": 216,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-uc49w7",
+      "title": "Epic 喜加一：科幻沙盒射击游戏《Julai》免费领",
+      "desc": "<p data-vmark=\"417e\">IT之家 12 月 8 日消息，由独立开发者 LKnarrative 制作的科幻沙盒射击游戏《Julai》目前正在 Epic 商城开启限时免费领取“喜加一”活动。</p><p data-vmark=\"097c\">需要注意的是，本次限免并非 Epic 官方活动，而是由开发团队自行发起的特别促销，限免将于 12 月 15 日结束，IT之家附游戏商品页（<a href=\"https://store.epicgames.com/p/julai-03ca17\" target=\"_blank\"><span class=\"link-text-start-with-h",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/038/901.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-08T13:13:10.000Z",
+      "hot": 217,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4,
+      "verified": true
+    },
+    {
+      "id": "rss-rgty87",
+      "title": "iPhone 17 京东 4991 元，12.12 自营 PLUS 补贴后再破五千",
+      "desc": "<p data-vmark=\"c35b\">iPhone 17 手机 256G 版官网售价 6799 元，今日京东联通自营直降至 5071 元。</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"ef0f\">PLUS 会员 20:00 可 2 积分抢兑 800-80 元券：<a href=\"https://u.jd.com/mglFmUZ\" target=\"_blank\" data-wapurl=\"https://u.jd.com/m1lEvHn\" data-iosurl=\"https://u.jd.com/mGlU4go\" data-a",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/038/833.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-08T10:46:56.000Z",
+      "hot": 214,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 7,
+      "verified": true
     },
     {
       "id": "rss-g0kb2w",
@@ -212,24 +266,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-rmxdz8",
-      "title": "[Win/Mac/Linux] 给AI智能体使用的虚拟机VMPal宣布永久免费 无需再购买许可证",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/download/155442.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-08T04:30:00.000Z",
-      "hot": 214,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2,
       "verified": true
     },
     {
@@ -1498,42 +1534,6 @@
       "expiresAt": null,
       "publishedAt": "2026-11-24T23:20:31.000Z",
       "hot": 220,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-q290rk",
-      "title": "Steam 新一周销量榜：《EA SPORTS FC 27》5 折登顶全球，《双人成行》2 折登顶国区",
-      "desc": "<p data-vmark=\"0000\">IT之家 11 月 24 日消息，Steam 平台现已公布最新一周游戏销量排行榜（2026 年 11 月 17 日 - 2026 年 11 月 24 日，无免费游戏），《EA SPORTS FC™ 27》以 5 折折扣强势登顶全球收费游戏榜单，《双人成行》携 2 折折扣登顶国区收费游戏榜首，《天国：拯救 2》大促暴涨 60 位跻身全球榜前五。</p><h2 data-vmark=\"f36f\">全球榜单：</h2><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"0002\">EA ",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "5 折",
-      "url": "https://www.ithome.com/1/031/888.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-24T14:43:09.000Z",
-      "hot": 213,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-mpaa84",
-      "title": "AI 指纹识别 + 9 种开锁方式：小米智能门锁 E30 星辰黑 999 → 501 元国补直降",
-      "desc": "<p data-vmark=\"1b20\">小米 2026 年 2 月 8 日上架“小米智能门锁 E30 星辰黑”，其支持 AI 指纹识别、9 种开锁方式，定价 999 元。</p><p data-vmark=\"5059\">今日天猫自营“天猫优品官方旗舰店”开启狂促，叠加 15% 国补后实付 500.66 元即可入手：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"39c0\">点击下方卡片后 → 点击淘宝 App 右上角三个点“<span class=\"font-color-green\"><strong>…</strong></spa",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/031/815.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-24T11:28:29.000Z",
-      "hot": 209,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
