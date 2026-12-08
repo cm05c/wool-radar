@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:49:20.514Z",
+  "updatedAt": "2026-12-08T07:39:37.591Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -8,6 +8,23 @@
     "linkVerified": true
   },
   "items": [
+    {
+      "id": "rss-5m0iek",
+      "title": "又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.appinn.com/dew-browser/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-07T09:23:29.000Z",
+      "hot": 153,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 2
+    },
     {
       "id": "rss-ag8h4s",
       "title": "高性价比 Modelflare AI 中转站推荐：便宜使用 GPT / Claude / Grok / Gemini 方法",
@@ -24,6 +41,23 @@
         "异次元软件·限免羊毛"
       ],
       "_score": 3
+    },
+    {
+      "id": "rss-4935z2",
+      "title": "免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖",
+      "desc": "最近 AI Agent 智能体应用的赛道真的是越来越卷，各个 AI 大厂都推出自家的智能体工具来疯狂争夺办公、开发、设计等领域的生产力用户。\n阿里终于也把「千问办公」推上台前，并放了个大招：新用户安装【桌面端】随意跑一个任务，即可免费领取一个月会员！随便白嫖！不用拉好友、不用看广告、不用绑卡。还内置了 Qwen 和 DeepSeek 等模型，对 Token 额度不足用户来说，简直是雪里送炭，咱先薅为敬了……\n「 前往查看原文.... 」异次元还有这些值得一看：腾讯 WorkBuddy 免费白嫖 DeepSeek 新模型 (国产 Codex / Claude Code 替代)DeepSeek H",
+      "channel": "异次元",
+      "category": "白嫖",
+      "value": "免费领",
+      "url": "https://www.iplaysoft.com/qwenwork.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-07T16:58:54.000Z",
+      "hot": 152,
+      "tags": [
+        "RSS",
+        "异次元软件·限免羊毛"
+      ],
+      "_score": 10
     },
     {
       "id": "rss-9r9uax",
@@ -128,23 +162,6 @@
       "_score": 2
     },
     {
-      "id": "rss-pjtatf",
-      "title": "永久 1TB 空间！Koofr - 支持 WebDAV 的终身免费 10G 网盘 (Rclone / 挂载 OneDrive)",
-      "desc": "最近一直在为几台 VPS 服务器数据备份在烦恼，还有考虑到 NAS、电脑文件的异地备份，想找一台大硬盘的 VPS 或用 S3 云存储，但找了一圈，大空间的 VPS 年费实在都太贵了。\n\n最近挖到了一款“冷门”的宝藏云网盘 Koofr，它不仅有永久免费不限速 10G 空间，最关键是完美支持 WebDAV 连接以及 rclone 数据同…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
-      "channel": "异次元",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.iplaysoft.com/p/koofr",
-      "expiresAt": null,
-      "publishedAt": "2026-11-24T07:30:05.000Z",
-      "hot": 212,
-      "tags": [
-        "RSS",
-        "异次元软件·限免羊毛"
-      ],
-      "_score": 4
-    },
-    {
       "id": "rss-so2c4w",
       "title": "谷歌免费证书颁发机构GTS暂停ECDSA证书签发 P-256中间证书将在90天内吊销",
       "desc": "",
@@ -162,39 +179,57 @@
       "_score": 2
     },
     {
-      "id": "rss-5m0iek",
-      "title": "又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.appinn.com/dew-browser/",
+      "id": "rss-g0kb2w",
+      "title": "Epic 喜加一：坦克射击游戏《Zi》免费领",
+      "desc": "<p data-vmark=\"b768\">IT之家 12 月 8 日消息，由独立开发者 LKnarrative 制作的坦克射击游戏《Zi》目前正在 Epic 游戏商城开启限时免费领取活动。</p><p data-vmark=\"9b21\">需要注意的是，本次限免并非 Epic 官方活动，而是由开发团队自行发起的特别促销，限免将于 12 月 15 日结束，IT之家附游戏商品页（<a href=\"https://store.epicgames.com/p/next-game-c139be\" target=\"_blank\"><span class=\"link-text-start-with-http\"",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/038/548.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-07T09:23:29.000Z",
-      "hot": 153,
+      "publishedAt": "2026-12-08T06:46:36.000Z",
+      "hot": 203,
       "tags": [
         "RSS",
-        "小众软件·限免频道"
+        "IT之家·资讯线报"
       ],
-      "_score": 2,
+      "_score": 4,
       "verified": true
     },
     {
-      "id": "rss-4935z2",
-      "title": "免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖",
-      "desc": "最近 AI Agent 智能体应用的赛道真的是越来越卷，各个 AI 大厂都推出自家的智能体工具来疯狂争夺办公、开发、设计等领域的生产力用户。\n阿里终于也把「千问办公」推上台前，并放了个大招：新用户安装【桌面端】随意跑一个任务，即可免费领取一个月会员！随便白嫖！不用拉好友、不用看广告、不用绑卡。还内置了 Qwen 和 DeepSeek 等模型，对 Token 额度不足用户来说，简直是雪里送炭，咱先薅为敬了……\n「 前往查看原文.... 」异次元还有这些值得一看：腾讯 WorkBuddy 免费白嫖 DeepSeek 新模型 (国产 Codex / Claude Code 替代)DeepSeek H",
-      "channel": "异次元",
-      "category": "白嫖",
-      "value": "免费领",
-      "url": "https://www.iplaysoft.com/qwenwork.html",
+      "id": "rss-gi5q2g",
+      "title": "Discord 开始向用户陆续推送 Rust 重写的新版客户端，优化操作响应速度",
+      "desc": "<p data-vmark=\"3e74\">IT之家 12 月 8 日消息，Discord 宣布已开始向约 1% 的用户推送代号为 Discord Phoenix 的全新 Android / iOS 版客户端，该版本采用 Rust 语言重写，强调操作响应速度。</p><p style=\"text-align: center;\" data-vmark=\"0c10\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ecc21e1e-7f5a-41d9-a658-62090c109399.jpg\" w=\"786\" h=\"894\" dat",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/038/537.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-07T16:58:54.000Z",
-      "hot": 152,
+      "publishedAt": "2026-12-08T06:27:54.000Z",
+      "hot": 203,
       "tags": [
         "RSS",
-        "异次元软件·限免羊毛"
+        "IT之家·资讯线报"
       ],
-      "_score": 10,
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-rmxdz8",
+      "title": "[Win/Mac/Linux] 给AI智能体使用的虚拟机VMPal宣布永久免费 无需再购买许可证",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/download/155442.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-08T04:30:00.000Z",
+      "hot": 214,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2,
       "verified": true
     },
     {
@@ -1382,23 +1417,6 @@
       "verified": true
     },
     {
-      "id": "rss-4euc5o",
-      "title": "Koofr 云存储：免费 10GB 空间，支持 WebDAV、Rclone｜终身订阅 1TB 特价129.9美元【再次】",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.appinn.com/koofr-1tb/",
-      "expiresAt": null,
-      "publishedAt": "2026-11-24T03:24:23.000Z",
-      "hot": 152,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 4
-    },
-    {
       "id": "rss-71z9a7",
       "title": "Gucci 将纽约时代广场时装秀制作为空间视频，可在苹果 Vision Pro 上免费观看",
       "desc": "<p data-vmark=\"09e3\">IT之家 11 月 25 日消息，Gucci 今年 5 月在纽约时代广场举办 GucciCore 时装秀，目前该公司已将这场时装秀制作为空间视频，用户可以通过 Apple Vision Pro 上的 Gucci App 免费观看这场时装秀。</p><p data-vmark=\"ee2d\">Gucci 一向擅长营销，但此次 GucciCore 沉浸式视频的上线似乎没有得到足够重视，宣传力度有限，官方仅发布了一张表现平平的图片，画面主要展示时代广场的数字广告屏幕，既没有清晰呈现 T 台，也没有展示时装本身，仅能隐约看到现场人群。<strong>尽管沉浸式视",
@@ -1516,42 +1534,6 @@
       "expiresAt": null,
       "publishedAt": "2026-11-24T11:28:29.000Z",
       "hot": 209,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-n64uuw",
-      "title": "2780 元：铭匠首款全画幅超广角自动对焦镜头 AF 12mm F2.8 发布",
-      "desc": "<p data-vmark=\"d45e\">IT之家 11 月 24 日消息，铭匠光学今日宣布推出品牌首款全画幅超广角自动对焦镜头 AF 12mm F2.8，<strong>售价 2780 元</strong>。</p><p style=\"text-align: center;\" data-vmark=\"5724\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/fad4f47f-f10f-4e21-8e07-08b68c5ead0c.png\" w=\"988\" h=\"1700\" data-weibo=\"0\" class=\"nowe",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/031/374.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-24T03:42:38.000Z",
-      "hot": 210,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-juti3j",
-      "title": "华为鸿蒙 HarmonyOS 终端设备数破亿，消息称今日下午还有“重磅福利活动”",
-      "desc": "<p data-vmark=\"8080\">IT之家 11 月 24 日消息，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东今日发文，<a target=\"_blank\" href=\"https://www.ithome.com/1/031/276.htm\">宣布鸿蒙终端设备数突破一个亿</a>。随后，华为开启了“鸿蒙生态里程碑壹亿用户纪念章”领取活动。</p><p data-vmark=\"8c1f\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/301a9",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/031/304.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-24T02:15:38.000Z",
-      "hot": 206,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
