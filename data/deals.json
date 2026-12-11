@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-10T08:15:58.594Z",
+  "updatedAt": "2026-12-11T01:59:26.140Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 24,
+    "fetched": 27,
     "linkVerified": true
   },
   "items": [
@@ -45,7 +45,7 @@
     {
       "id": "rss-ip65ow",
       "title": "QQ 音乐简洁版 - 腾讯终于良心一回！(无开屏广告/移除臃肿功能)",
-      "desc": "现在很多音乐 App，包括 QQ 音乐，打开后根本不像个播放器，反而像个臃肿大杂烩：直播、商城、社区、活动入口一层接一层。你只想纯粹地听首歌，但无时不刻不被其他东西干扰。\n\nQQ 音乐 VIP 会员优惠\n如果你早就受够了这种臃肿体验，最近有个好消息：真正的「QQ 音乐简洁版 Lite」终于来了，它不仅…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
+      "desc": "现在很多音乐 App，包括 QQ 音乐，打开后根本不像个播放器，反而像个臃肿大杂烩：直播、商城、社区、活动入口一层接一层。你只想纯粹地听首歌，但无时不刻不被其他东西干扰。\n\nQQ 音乐 VIP 会员优惠\n网易云音乐 VIP 会员优惠\n如果你早就受够了这种臃肿体验，最近有个好消息：真正的「QQ 音乐简洁…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
       "channel": "异次元",
       "category": "白嫖",
       "value": "",
@@ -128,21 +128,93 @@
       "_score": 3
     },
     {
-      "id": "rss-doy1eu",
-      "title": "RackNerd 性价比 VPS 服务器「黑五特价」促销中！终身续费同价",
-      "desc": "很多人都需要用到「国外的 VPS 主机」，省钱省事，用来学习 Linux、编程开发、跑外贸网站、博客，或者用 Docker 自建网盘或各种各样的私有网络服务都非常实用。\n\n最近除推荐的 DMIT、板佤工高端 CN2 GIA 线路、HostDare、VirMarch 等 VPS 服务器主机补货之外，不断被网友推荐的“白菜价”性价比主机品牌 RackN…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
-      "channel": "异次元",
-      "category": "白嫖",
+      "id": "rss-rjlodi",
+      "title": "Claude团队建议开发者使用内置命令审计和清理智能体规则 可以提高效率和节省成本",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
       "value": "",
-      "url": "https://www.iplaysoft.com/p/racknerd",
+      "url": "https://www.landian.news/archives/155537.html",
       "expiresAt": null,
-      "publishedAt": "2026-11-26T19:05:24.000Z",
-      "hot": 200,
+      "publishedAt": "2026-12-10T06:00:00.000Z",
+      "hot": 214,
       "tags": [
         "RSS",
-        "异次元软件·限免羊毛"
+        "蓝点网·科技资讯"
       ],
-      "_score": 4
+      "_score": 2
+    },
+    {
+      "id": "rss-xnil2s",
+      "title": "华为首款动态血糖仪“维感 G1”开售：16 天持续监测，限时优惠价 299 元",
+      "desc": "<p data-vmark=\"55e0\">IT之家 12 月 11 日消息，华为首款动态血糖仪“华为维感 G1”今日 10:08 正式开售，建议零售价 329 元，<strong>限时优惠价 299 元</strong>。</p><p style=\"text-align: center;\" data-vmark=\"b3e9\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/eb0763ac-9e91-462f-a107-cf11ce2fba0a.jpg?x-bce-process=image/format,f_auto\" w=\"",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/040/240.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-11T00:55:32.000Z",
+      "hot": 220,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-w8dpw7",
+      "title": "谷歌为 Fitbit Air 无屏健身手环推送更新：新增 12 种运动模式、引入游泳心率监测功能",
+      "desc": "<p data-vmark=\"6122\">IT之家 12 月 11 日消息，谷歌现已为旗下无屏健身手环 Fitbit Air 推送软件更新，新增羽毛球、棒球、篮球、拳击、板球、曲棍球、美式橄榄球、山地自行车、板式网球、匹克球、橄榄球和足球 12 种运动，进一步扩大设备的运动场景覆盖范围。</p><p style=\"text-align: center;\" data-vmark=\"d6b4\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/2a413406-34c9-487d-a0fe-f82c2a902990.png\" w=\"1",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/040/210.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-10T23:10:10.000Z",
+      "hot": 219,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-lcw7f3",
+      "title": "Epic 游戏商城 2026 圣诞 15 连送第一弹：育碧《碧海黑帆》豪华版免费领",
+      "desc": "<p data-vmark=\"99b4\">IT之家 12 月 10 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，首款神秘游戏现已揭晓，为育碧《<a href=\"https://store.epicgames.com/p/skull-and-bones--deluxe-edition\" target=\"_blank\" title=\"碧海黑帆\">碧海黑帆</a>》豪华版，中国区除外（Epic 所有育碧游戏都锁国区）。</p><p data-vmark=\"4603\" style=\"text-align: center;\"><img src=\"https://img.it",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/040/191.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-10T15:36:09.000Z",
+      "hot": 208,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 5,
+      "verified": true
+    },
+    {
+      "id": "rss-x9rq8r",
+      "title": "小鹏汽车 XOS 6.4.0 开启推送，首批双 Orin 车型升级第二代 VLA Lite 蒸馏版",
+      "desc": "<p data-vmark=\"51b4\">IT之家 12 月 11 日消息，小鹏汽车今日宣布，XOS 6.4.0 开启推送，<strong>首批双 Orin 车型升级第二代 VLA Lite 蒸馏版</strong>。</p><p style=\"text-align: center;\" data-vmark=\"7141\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a592e4a1-8def-44c5-a726-f95a23832699.jpg?x-bce-process=image/format,f_auto\" w=\"14",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/040/236.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-11T00:46:03.000Z",
+      "hot": 220,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
     },
     {
       "id": "rss-sywhtu",
@@ -160,24 +232,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-rjlodi",
-      "title": "Claude团队建议开发者使用内置命令审计和清理智能体规则 可以提高效率和节省成本",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/155537.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-10T06:00:00.000Z",
-      "hot": 214,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2,
       "verified": true
     },
     {
@@ -1415,24 +1469,6 @@
       "expiresAt": null,
       "publishedAt": "2026-11-27T02:54:01.000Z",
       "hot": 203,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-34y81m",
-      "title": "Epic 喜加一：《Bread and Fred》游戏免费领取",
-      "desc": "<p data-vmark=\"0000\">IT之家 11 月 27 日消息，Epic 本周送出的游戏是《Bread and Fred》，下周送出的游戏是《Strange Antiquities》。</p><p data-vmark=\"0001\"><strong>领取链接</strong>：<a href=\"https://store.epicgames.com/zh-CN/p/bread-and-fred-1db362\">《Bread and Fred》</a></p><p data-vmark=\"0002\">IT之家附《Bread and Fred》游戏简介：</p><p style=\"te",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/033/132.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-26T16:05:21.000Z",
-      "hot": 151,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
