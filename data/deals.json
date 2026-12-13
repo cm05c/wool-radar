@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:34:14.500Z",
+  "updatedAt": "2026-12-13T15:01:19.645Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -43,23 +43,6 @@
       "_score": 2
     },
     {
-      "id": "rss-lqm1gf",
-      "title": "赛博领鸡蛋：1年免费 .cv 顶级域名",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.appinn.com/eggs-1year-cv-domain/",
-      "expiresAt": null,
-      "publishedAt": "2026-12-11T02:39:33.000Z",
-      "hot": 208,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 2
-    },
-    {
       "id": "rss-ag8h4s",
       "title": "高性价比 Modelflare AI 中转站推荐：便宜使用 GPT / Claude / Grok / Gemini 方法",
       "desc": "GPT、Claude、Grok、Gemini 新模型都想试试，其实不必花钱将订阅开齐。 通过 API 按量使用，可以把模型接进熟悉的 AI 客户端，也能为编程工具和自己的应用提供模型服务。\n今天介绍的 Modelflare，就是把这些接入集中起来的高性价比的 AI 中转站。中国大陆用户也可直接访问，注册即赠 0.25 美元体验额度。从聊天、写作到 AI 编程，一个账户管理模型调用，不用分别折腾几家服务商的接口和账单……\n「 前往查看原文.... 」异次元还有这些值得一看：免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖网易叭哥说 - 终身免费 速度爆快的 AI 语",
@@ -70,6 +53,23 @@
       "expiresAt": null,
       "publishedAt": "2026-11-29T15:25:07.000Z",
       "hot": 197,
+      "tags": [
+        "RSS",
+        "异次元软件·限免羊毛"
+      ],
+      "_score": 3
+    },
+    {
+      "id": "rss-igbkxp",
+      "title": "Windows 直接跑 macOS 软件！开源免费 WSM 子系统 (不用买 Mac / 不折腾黑苹果)",
+      "desc": "很多人的主力机是 Windows 系统，想要体验或使用 macOS 平台的软件，过去的虚拟机很难流畅模拟运行 Mac 系统，基本只能是买一台 Macbook 或折腾安装 “黑苹果”系统。\n现在的 AI 发展简直像开挂一样，除像《塞尔达：时之笛》、《GTA6》独占主机游戏移植 PC 版成为可能，软件架构的虚拟化也获得了跃进式进步。最近一个“黑科技”般的开源项目 WSM，不再需要折腾黑苹果，直接就能在 Windows 11 系统上安装和运行 Mac 应用软件，非常哇塞……\n「 前往查看原文.... 」异次元还有这些值得一看：VirtualBox 7.2 最新虚拟机软件下载 - 免费开源跨平台 (支",
+      "channel": "异次元",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.iplaysoft.com/wsm.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-12T18:01:51.000Z",
+      "hot": 205,
       "tags": [
         "RSS",
         "异次元软件·限免羊毛"
@@ -145,6 +145,113 @@
       "_score": 4
     },
     {
+      "id": "rss-usbcit",
+      "title": "双 12 大促 6 折起！Fences 7 / Start11 / Unfold / Groupy 等…",
+      "desc": "一年一度正版软件应用双 12 年终打折大促特惠现已开启！本次活动荔枝精选了数十款软件，涵盖桌面整理、系统美化、文件预览和搜索等实用功能。\n\n其中，Fences 7 和 Start11 刚刚迎来大版本更新，现在入手新版还能享受折扣优惠。Mac 用户也可以看看 Unfold 和 Scherlokk 等热门软件。还有 Mountain Duck 挂载网…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
+      "channel": "异次元",
+      "category": "白嫖",
+      "value": "6 折",
+      "url": "https://www.iplaysoft.com/news/6671",
+      "expiresAt": null,
+      "publishedAt": "2026-12-13T14:27:40.000Z",
+      "hot": 217,
+      "tags": [
+        "RSS",
+        "异次元软件·限免羊毛"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-8wevm0",
+      "title": "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%",
+      "desc": "<p data-vmark=\"eb61\">IT之家 12 月 13 日消息，MiniMax 今日表示，近期部分用户反馈了 M Plan 中的 MiniMax M4 消耗速度问题。官方认为，目前解决这个问题的实质是提供不同价格档位的模型选择。但是太多的选择又会造成效果的割裂。</p><blockquote><p data-vmark=\"6c9b\"><strong>鉴于 DeepSeek Flash 是目前国产最好的 Flash 模型</strong>，即日起，M Plan 订阅套餐除了自有模型，<strong>也正式支持自部署的 DeepSeek Flash 模型</strong>，用户可在 M",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/041/188.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-13T08:34:13.000Z",
+      "hot": 156,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-8h0mzw",
+      "title": "腾讯 WorkBuddy：教师认证奖励从 1000 积分升级至 2000 积分",
+      "desc": "<p data-vmark=\"2e6e\">IT之家 12 月 13 日消息，今年 9 月，腾讯 WorkBuddy 推出教师积分福利，通过“中国教师”小程序完成认证的各级各类学校在职教师，即可免费领取 1000 积分。</p><p data-vmark=\"50ba\">腾讯 WorkBuddy 今日宣布，即日起，<strong>认证奖励将从 1000 积分升级至 2000 积分</strong>，同时活动计划将持续至 2027 年 3 月 31 日，具体以活动页面为准。<strong>首次领取限量 100 万份</strong>，先到先得。</p><p data-vmark=\"cedd\">IT之",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/041/195.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-13T09:07:08.000Z",
+      "hot": 156,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-8j7tdc",
+      "title": "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器",
+      "desc": "<p data-vmark=\"3532\">IT之家 12 月 13 日消息，铁威马 F2-213 两盘位 NAS 现已在京东开售，<strong>补贴到手价约 1439.1 元</strong>。该产品采用八核处理器，最高可扩容至 64TB。</p><p data-vmark=\"36cd\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ccd1499d-8e1f-471b-957c-f2476ad81bd4.jpg\" w=\"923\" h=\"1574\" data-weibo",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/041/191.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-13T08:52:37.000Z",
+      "hot": 156,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 6,
+      "verified": true
+    },
+    {
+      "id": "rss-8z5ukt",
+      "title": "长城魏牌 V8X/V9X 纯电版提前至下周上市：考虑用户用车时间和补贴申领等情况",
+      "desc": "<p data-vmark=\"3799\">IT之家 12 月 13 日消息，今日，长城魏牌执行副总经理谭健对外发文透露，魏牌 V8X EV、V9X EV 上市节奏将提前，新车确定于下周正式上市，具体上市日期等待官方团队后续预告。</p><p style=\"text-align: center;\" data-vmark=\"4ec9\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3ccfe8f3-1378-4b59-a740-23565bd4dc8f.png\" w=\"750\" h=\"466\" data-snap-from=\"%7",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/041/183.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-13T08:05:35.000Z",
+      "hot": 156,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-lqm1gf",
+      "title": "赛博领鸡蛋：1年免费 .cv 顶级域名",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.appinn.com/eggs-1year-cv-domain/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-11T02:39:33.000Z",
+      "hot": 208,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 2
+    },
+    {
       "id": "rss-usbciu",
       "title": "腾讯云双 12 秒杀开启！58 元/年超低价 VPS 服务器，还免费送 .xyz 域名",
       "desc": "一年一度的腾讯云双 12 秒杀、阿里云双 12 大促终于来了！如果你最近正好想搞台 VPS 服务器搭建个人网站、跑跑 Docker 开源项目，或者给小程序找个后台，这波活动真的很难不心动。\n\n平时动辄大几百上千的 VPS 云服务器，这次直接打到了地板价，最低一年只要 58 元，折合下来一个月连杯奶茶钱都不到…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
@@ -160,24 +267,6 @@
         "异次元软件·限免羊毛"
       ],
       "_score": 10,
-      "verified": true
-    },
-    {
-      "id": "rss-igbkxp",
-      "title": "Windows 直接跑 macOS 软件！开源免费 WSM 子系统 (不用买 Mac / 不折腾黑苹果)",
-      "desc": "很多人的主力机是 Windows 系统，想要体验或使用 macOS 平台的软件，过去的虚拟机很难流畅模拟运行 Mac 系统，基本只能是买一台 Macbook 或折腾安装 “黑苹果”系统。\n现在的 AI 发展简直像开挂一样，除像《塞尔达：时之笛》、《GTA6》独占主机游戏移植 PC 版成为可能，软件架构的虚拟化也获得了跃进式进步。最近一个“黑科技”般的开源项目 WSM，不再需要折腾黑苹果，直接就能在 Windows 11 系统上安装和运行 Mac 应用软件，非常哇塞……\n「 前往查看原文.... 」异次元还有这些值得一看：VirtualBox 7.2 最新虚拟机软件下载 - 免费开源跨平台 (支",
-      "channel": "异次元",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.iplaysoft.com/wsm.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-12T18:01:51.000Z",
-      "hot": 205,
-      "tags": [
-        "RSS",
-        "异次元软件·限免羊毛"
-      ],
-      "_score": 3,
       "verified": true
     },
     {
@@ -1461,41 +1550,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-pqvdkz",
-      "title": "优派“VA32B09M”显示器开售：31.5 英寸 1080P 75Hz，1110 元",
-      "desc": "<p data-vmark=\"92b5\">IT之家 11 月 29 日消息，优派“VA32B09M”显示器现已开售，标价 1110 元，<strong>政府补贴到手价 999 元</strong>。</p><p style=\"text-align: center;\" data-vmark=\"7433\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/faabf030-3cfb-47ab-9efc-2b27901deb78.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"253",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/034/156.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-29T08:35:04.000Z",
-      "hot": 212,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4
-    },
-    {
-      "id": "rss-w1j1y2",
-      "title": "玩家自制免费《寂静岭 3：决定版》问世：光追、DLSS、FSR、帧生成统统支持",
-      "desc": "<p data-vmark=\"30c4\">IT之家 11 月 29 日消息，据外媒 Wccftech 今天（29 日）凌晨报道，初代《寂静岭》刚推出支持光线追踪等现代渲染技术的原生 PC 移植版没几天，科乐美旗下经典生存恐怖系列的另一部作品《寂静岭 3》也迎来了玩家社区制作的大规模升级项目。</p><p data-vmark=\"89d9\">这项粉丝自制重制项目名叫《寂静岭 3：决定版》，针对 2003 年推出的 PC 版进行了<strong>全面现代化改造</strong>。项目采用静态重编译技术，搭配原生 64 位 DirectX 12 运行环境，并加入了多项现代图形技术。</p><p da",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/034/087.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-29T04:42:43.000Z",
-      "hot": 219,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
       "verified": true
     }
   ]
