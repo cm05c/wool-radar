@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:28:21.145Z",
+  "updatedAt": "2026-12-13T01:34:14.500Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -8,6 +8,23 @@
     "linkVerified": true
   },
   "items": [
+    {
+      "id": "rss-kepnuj",
+      "title": "腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.appinn.com/tencent-cloud-261212/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-12T08:54:27.000Z",
+      "hot": 207,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 4
+    },
     {
       "id": "rss-i2vdt",
       "title": "26款软件免费拿！VideoProc 圣诞狂欢，还有 AI 视频图像增强终身版",
@@ -128,21 +145,93 @@
       "_score": 4
     },
     {
-      "id": "rss-kepnuj",
-      "title": "腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起",
-      "desc": "",
-      "channel": "小众软件",
+      "id": "rss-usbciu",
+      "title": "腾讯云双 12 秒杀开启！58 元/年超低价 VPS 服务器，还免费送 .xyz 域名",
+      "desc": "一年一度的腾讯云双 12 秒杀、阿里云双 12 大促终于来了！如果你最近正好想搞台 VPS 服务器搭建个人网站、跑跑 Docker 开源项目，或者给小程序找个后台，这波活动真的很难不心动。\n\n平时动辄大几百上千的 VPS 云服务器，这次直接打到了地板价，最低一年只要 58 元，折合下来一个月连杯奶茶钱都不到…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
+      "channel": "异次元",
       "category": "白嫖",
       "value": "",
-      "url": "https://www.appinn.com/tencent-cloud-261212/",
+      "url": "https://www.iplaysoft.com/news/6670",
       "expiresAt": null,
-      "publishedAt": "2026-12-12T08:54:27.000Z",
-      "hot": 207,
+      "publishedAt": "2026-12-12T14:37:06.000Z",
+      "hot": 217,
       "tags": [
         "RSS",
-        "小众软件·限免频道"
+        "异次元软件·限免羊毛"
       ],
-      "_score": 4,
+      "_score": 10,
+      "verified": true
+    },
+    {
+      "id": "rss-igbkxp",
+      "title": "Windows 直接跑 macOS 软件！开源免费 WSM 子系统 (不用买 Mac / 不折腾黑苹果)",
+      "desc": "很多人的主力机是 Windows 系统，想要体验或使用 macOS 平台的软件，过去的虚拟机很难流畅模拟运行 Mac 系统，基本只能是买一台 Macbook 或折腾安装 “黑苹果”系统。\n现在的 AI 发展简直像开挂一样，除像《塞尔达：时之笛》、《GTA6》独占主机游戏移植 PC 版成为可能，软件架构的虚拟化也获得了跃进式进步。最近一个“黑科技”般的开源项目 WSM，不再需要折腾黑苹果，直接就能在 Windows 11 系统上安装和运行 Mac 应用软件，非常哇塞……\n「 前往查看原文.... 」异次元还有这些值得一看：VirtualBox 7.2 最新虚拟机软件下载 - 免费开源跨平台 (支",
+      "channel": "异次元",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.iplaysoft.com/wsm.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-12T18:01:51.000Z",
+      "hot": 205,
+      "tags": [
+        "RSS",
+        "异次元软件·限免羊毛"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-pgznet",
+      "title": "微软停止向 Win10 用户推送 Microsoft 365 新功能，并计划回滚至 2608 版",
+      "desc": "<p data-vmark=\"e7ff\">IT之家 12 月 12 日消息，微软计划将部分运行 Windows 10、Windows Server 2019 和 Windows Server 2022 的设备上的 Microsoft 365 Apps 回滚至 2608 版。</p><p data-vmark=\"7620\">该版本是微软针对上述操作系统提供功能更新的最后一个版本，此后将不再获得新功能，但仍会继续接收安全更新。</p><p data-vmark=\"a37c\">根据微软发布的 Microsoft 365 管理中心通知，部分设备上的 Microsoft 365 Apps 已经更新至高于",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/041/048.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-12T14:40:06.000Z",
+      "hot": 212,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-nlcyfe",
+      "title": "自动“喜加一”：开发者推出 Free Game Claimer 浏览器扩展，可自动领取各大平台限免游戏",
+      "desc": "<p data-vmark=\"ebd3\">IT之家 12 月 13 日消息，据外媒 VideoCardz 报道称，一位 GitHub 用户 spin311 开发了一款自动化浏览器扩展程序 Free Game Claimer，可以自动领取各大平台免费“喜加一”游戏，支持 Chrome 及 &nbsp;Firefox &nbsp;使用。</p><p data-vmark=\"adb0\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f2b59992-c240-45df-aaf7",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/041/087.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-13T00:54:36.000Z",
+      "hot": 210,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-om766l",
+      "title": "部分经销商开始打折销售《GTA6》兑换码，游戏标准版价格从 79.99 美元降至 69.99 美元",
+      "desc": "<p data-vmark=\"3883\">IT之家 12 月 13 日消息，Rockstar Games 于 11 月 19 日正式推出《GTA 6》，游戏登陆 PS5 和 XBOX Series X｜S 平台，发售后迅速吸引数百万玩家，创下相当亮眼的首发成绩。考虑到该作的超高人气，以及其作为年度重磅游戏的市场地位，外界原本预计短期内很难看到相关折扣。不过，游戏发售仅数周后，便已开始降价促销。</p><p data-vmark=\"513d\">综合外媒 NotebookCheck 报道，美国电商平台 Woot 目前针对 PS5 版《GTA 6》标准版推出 13% 折扣活动，优惠后售价为 69.9",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/041/062.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-12T23:05:03.000Z",
+      "hot": 211,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
       "verified": true
     },
     {
