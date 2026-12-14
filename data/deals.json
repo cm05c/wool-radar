@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-13T15:01:19.645Z",
+  "updatedAt": "2026-12-14T05:38:52.503Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 27,
+    "fetched": 24,
     "linkVerified": true
   },
   "items": [
@@ -26,38 +26,21 @@
       "_score": 4
     },
     {
-      "id": "rss-i2vdt",
-      "title": "26款软件免费拿！VideoProc 圣诞狂欢，还有 AI 视频图像增强终身版",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.appinn.com/videoproc-26/",
-      "expiresAt": null,
-      "publishedAt": "2026-12-11T09:31:38.000Z",
-      "hot": 205,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-ag8h4s",
-      "title": "高性价比 Modelflare AI 中转站推荐：便宜使用 GPT / Claude / Grok / Gemini 方法",
-      "desc": "GPT、Claude、Grok、Gemini 新模型都想试试，其实不必花钱将订阅开齐。 通过 API 按量使用，可以把模型接进熟悉的 AI 客户端，也能为编程工具和自己的应用提供模型服务。\n今天介绍的 Modelflare，就是把这些接入集中起来的高性价比的 AI 中转站。中国大陆用户也可直接访问，注册即赠 0.25 美元体验额度。从聊天、写作到 AI 编程，一个账户管理模型调用，不用分别折腾几家服务商的接口和账单……\n「 前往查看原文.... 」异次元还有这些值得一看：免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖网易叭哥说 - 终身免费 速度爆快的 AI 语",
+      "id": "rss-usbcit",
+      "title": "双 12 大促 6 折起！Fences 7 / Start11 / Unfold / Groupy 等…",
+      "desc": "一年一度正版软件应用双 12 年终打折大促特惠现已开启！本次活动荔枝精选了数十款软件，涵盖桌面整理、系统美化、文件预览和搜索等实用功能。\n\n其中，Fences 7 和 Start11 刚刚迎来大版本更新，现在入手新版还能享受折扣优惠。Mac 用户也可以看看 Unfold 和 Scherlokk 等热门软件。还有 Mountain Duck 挂载网…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
       "channel": "异次元",
       "category": "白嫖",
-      "value": "免费领",
-      "url": "https://www.iplaysoft.com/modelflare-ai.html",
+      "value": "6 折",
+      "url": "https://www.iplaysoft.com/news/6671",
       "expiresAt": null,
-      "publishedAt": "2026-11-29T15:25:07.000Z",
-      "hot": 197,
+      "publishedAt": "2026-12-13T14:27:40.000Z",
+      "hot": 217,
       "tags": [
         "RSS",
         "异次元软件·限免羊毛"
       ],
-      "_score": 3
+      "_score": 2
     },
     {
       "id": "rss-igbkxp",
@@ -145,22 +128,57 @@
       "_score": 4
     },
     {
-      "id": "rss-usbcit",
-      "title": "双 12 大促 6 折起！Fences 7 / Start11 / Unfold / Groupy 等…",
-      "desc": "一年一度正版软件应用双 12 年终打折大促特惠现已开启！本次活动荔枝精选了数十款软件，涵盖桌面整理、系统美化、文件预览和搜索等实用功能。\n\n其中，Fences 7 和 Start11 刚刚迎来大版本更新，现在入手新版还能享受折扣优惠。Mac 用户也可以看看 Unfold 和 Scherlokk 等热门软件。还有 Mountain Duck 挂载网…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
-      "channel": "异次元",
-      "category": "白嫖",
-      "value": "6 折",
-      "url": "https://www.iplaysoft.com/news/6671",
+      "id": "rss-ifsuie",
+      "title": "特斯拉 2026 假日更新北美推送：AI4 车型迎来 FSD V15.1.1",
+      "desc": "<p data-vmark=\"3172\">IT之家 12 月 14 日消息，当地时间 12 月 13 日，特斯拉的 2026 年假日更新已正式开始向北美 AI4 车辆推送，并且附带 FSD V15.1.1 版本。</p><p style=\"text-align: center;\" data-vmark=\"d5a6\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d6406afc-90ba-423c-aa65-be5fc153d268.jpg\" w=\"900\" h=\"360\" data-vmark=\"41aa\" data-wei",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/041/340.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-13T14:27:40.000Z",
-      "hot": 217,
+      "publishedAt": "2026-12-14T01:36:53.000Z",
+      "hot": 205,
       "tags": [
         "RSS",
-        "异次元软件·限免羊毛"
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-h4ijhc",
+      "title": "曝奥迪 A6L 汽车经销商端降至 26 万元起，月销不足 5000 辆",
+      "desc": "<p data-vmark=\"a069\">IT之家 12 月 14 日消息，据蓝鲸新闻 12 月 13 日报道，<strong>目前经销商端 A6L 最低 26 万元起</strong>。</p><p data-vmark=\"994a\">懂车帝显示，2026 款奥迪 A6L 40 TFSI 豪华动感型补贴后 26.71 万元起，汽车之家同一车型报价 26.96 万元起，置换价格低至 25.66 万元。</p><p data-vmark=\"6a9b\">IT之家注意到，该车型指导价为 42.79 万元，<strong>报道中的价格较指导价优惠约 16 万元</strong>。</p><p data",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/041/317.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-14T01:12:18.000Z",
+      "hot": 204,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
       ],
       "_score": 2,
       "verified": true
+    },
+    {
+      "id": "rss-i2vdt",
+      "title": "26款软件免费拿！VideoProc 圣诞狂欢，还有 AI 视频图像增强终身版",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.appinn.com/videoproc-26/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-11T09:31:38.000Z",
+      "hot": 205,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 2
     },
     {
       "id": "rss-8wevm0",
@@ -1411,23 +1429,6 @@
       "verified": true
     },
     {
-      "id": "rss-l8fx3e",
-      "title": "知识库应用Notion结束免费无限存储政策 免费版仅可获得512MB存储空间",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/128957.html",
-      "expiresAt": null,
-      "publishedAt": "2026-11-30T00:30:00.000Z",
-      "hot": 208,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2
-    },
-    {
       "id": "rss-b5kt5p",
       "title": "R 星为《GTA6》游戏推送 01.003.000 更新，修复大量 Bug",
       "desc": "<p data-vmark=\"053e\">IT之家 11 月 30 日消息，RockstarGames 现已为《GTA6》游戏推送 01.003.000 更新，PS5 版体积 1.178GB，XBOX Series X|S 版约 2.6GB。</p><p style=\"text-align: center;\" data-vmark=\"edde\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/14a8a4fa-69d9-4974-bbe6-f3d0ad7d0c12.jpg\" w=\"1440\" h=\"810\" data-weibo",
@@ -1510,41 +1511,6 @@
       "expiresAt": null,
       "publishedAt": "2026-11-30T08:39:30.000Z",
       "hot": 220,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-bkmaxv",
-      "title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
-      "desc": "<p data-vmark=\"3219\">IT之家 11 月 29 日消息，据游戏媒体 GamesRadar 今天报道，《上古卷轴 6：哨兵》游戏已在 B 社内部开发很长一段时间。如今该工作室总监陶德 · 霍华德表示，<strong>他们对这款游戏的开发进展感到满意</strong>。</p><p style=\"text-align: center;\" data-vmark=\"3da1\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/3a0c94c2-86b6-46be-bdd2-ae70387b05ff.png\" w=\"97",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/034/244.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-29T15:16:01.000Z",
-      "hot": 198,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-a3a9du",
-      "title": "价值 1950 美元，英特尔将送出一台《乐高蝙蝠侠：黑暗骑士之遗》定制游戏 PC",
-      "desc": "<p data-vmark=\"c6f0\">IT之家 11 月 30 日消息，据外媒 NotebookCheck 今天（30 日）早间报道，英特尔推出了一项抽奖活动，这次的奖品是一台《乐高蝙蝠侠：黑暗骑士之遗》主题定制游戏电脑。活动目前已开放参与，截止日期为 12 月 13 日，距离报名结束还有大约两周。</p><p data-vmark=\"e49f\">这台游戏电脑的<strong>具体配置尚未公布</strong>，英特尔给出的零售价值为 1,950 美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 13,016 元人民币）</span>。整机采用黑",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/034/278.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-11-30T00:17:20.000Z",
-      "hot": 197,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
