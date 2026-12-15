@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-14T23:26:33.482Z",
+  "updatedAt": "2026-12-15T17:02:10.392Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 26,
+    "fetched": 29,
     "linkVerified": true
   },
   "items": [
     {
-      "id": "rss-kepnuj",
-      "title": "腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起",
-      "desc": "",
-      "channel": "小众软件",
+      "id": "rss-z1bg3t",
+      "title": "GPT-6.3 Astra 好强！Modelflare 中转站低价就能用 (做游戏 / 拍动画 / 写软件)",
+      "desc": "以前逛异次元看到很多好用的绿色软件，都会下载收藏备用，有时用下来发现还是不及预期，过去只能给作者留言望改进。而现在，把要求告诉 AI，甚至就能自己开发一个更实用的版本。\n特别是 OpenAI 新出的 GPT-6.3 Astra 实测非常强劲！已经有人拿它挑战复刻《GTA 6》的预告片，还用代码拍了两部 3D 动画，甚至用几句话就搞出一款有趣的游戏，比如开一辆敞篷车，副驾坐着一只火烈鸟端着冰沙，既要开得快又不把冰沙洒出来？你也有兴趣试试吗……\n「 前往查看原文.... 」异次元还有这些值得一看：免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖高性价比 Modelfl",
+      "channel": "异次元",
       "category": "白嫖",
-      "value": "",
-      "url": "https://www.appinn.com/tencent-cloud-261212/",
+      "value": "免费领",
+      "url": "https://www.iplaysoft.com/modelflare-gpt-astra.html",
       "expiresAt": null,
-      "publishedAt": "2026-12-12T08:54:27.000Z",
-      "hot": 207,
+      "publishedAt": "2026-12-14T16:37:17.000Z",
+      "hot": 222,
       "tags": [
         "RSS",
-        "小众软件·限免频道"
+        "异次元软件·限免羊毛"
       ],
-      "_score": 4
+      "_score": 5
     },
     {
       "id": "rss-usbcit",
@@ -128,22 +128,201 @@
       "_score": 4
     },
     {
-      "id": "rss-z1bg3t",
-      "title": "GPT-6.3 Astra 好强！Modelflare 中转站低价就能用 (做游戏 / 拍动画 / 写软件)",
-      "desc": "以前逛异次元看到很多好用的绿色软件，都会下载收藏备用，有时用下来发现还是不及预期，过去只能给作者留言望改进。而现在，把要求告诉 AI，甚至就能自己开发一个更实用的版本。\n特别是 OpenAI 新出的 GPT-6.3 Astra 实测非常强劲！已经有人拿它挑战复刻《GTA 6》的预告片，还用代码拍了两部 3D 动画，甚至用几句话就搞出一款有趣的游戏，比如开一辆敞篷车，副驾坐着一只火烈鸟端着冰沙，既要开得快又不把冰沙洒出来？你也有兴趣试试吗……\n「 前往查看原文.... 」异次元还有这些值得一看：免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖高性价比 Modelfl",
+      "id": "rss-doy1eu",
+      "title": "RackNerd 性价比 VPS 服务器「黑五特价」促销中！终身续费同价",
+      "desc": "很多人都需要用到「国外的 VPS 主机」，省钱省事，用来学习 Linux、编程开发、跑外贸网站、博客，或者用 Docker 自建网盘或各种各样的私有网络服务都非常实用。\n\n最近除推荐的 DMIT、板佤工高端 CN2 GIA 线路、HostDare、VirMarch 等 VPS 服务器主机补货之外，不断被网友推荐的“白菜价”性价比主机品牌 RackN…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
       "channel": "异次元",
       "category": "白嫖",
-      "value": "免费领",
-      "url": "https://www.iplaysoft.com/modelflare-gpt-astra.html",
+      "value": "",
+      "url": "https://www.iplaysoft.com/p/racknerd",
       "expiresAt": null,
-      "publishedAt": "2026-12-14T16:37:17.000Z",
-      "hot": 222,
+      "publishedAt": "2026-12-12T19:05:24.000Z",
+      "hot": 200,
       "tags": [
         "RSS",
         "异次元软件·限免羊毛"
       ],
-      "_score": 5,
+      "_score": 4,
       "verified": true
+    },
+    {
+      "id": "rss-5o26vs",
+      "title": "全球仅 2077 块，玩家称希捷擅自丢弃送保的《赛博朋克 2077》限量版 SSD 并拒赔",
+      "desc": "<p data-vmark=\"44d6\">IT之家 12 月 15 日消息，Reddit 网友 u/Avrona 今日发文，分享自己将希捷《赛博朋克 2077》联名固态硬盘寄回维修的不愉快经历。</p><p style=\"text-align: center;\" data-vmark=\"743f\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/b279b01d-dca5-4aab-bf3c-dec1db44b487.png\" w=\"1197\" h=\"1101\" data-weibo=\"0\" class=\"nowebp no-a",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/042/495.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-15T15:17:35.000Z",
+      "hot": 153,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-5met3p",
+      "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
+      "desc": "<p data-vmark=\"bbf7\">IT之家 12 月 15 日消息，谷歌宣布向全球面向 Android 和 iOS 平台用户免费开放 Gemini Live 的高级 AI 智能体功能，支持用户通过自然语音（支持 70 多种语言和方言）交互同时委派多项任务，并在 Gemini 后台执行任务期间继续对话。</p><p style=\"text-align: center;\" data-vmark=\"a673\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f9c6bf14-4666-41b0-8b55-492f4df3784",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/042/492.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-15T15:03:48.000Z",
+      "hot": 153,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-5lb7wz",
+      "title": "甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正",
+      "desc": "<p data-vmark=\"0dc4\">IT之家 12 月 15 日消息，甲骨文近日召开 2027 财年第二季度财报电话会议，该公司联席 CEO Clay Magouyrk 透露，位于美国得克萨斯州阿比林的数据中心（归属 OpenAI“星际之门”计划）现已全面交付，共部署 45.5 万颗 GB200 芯片，IT 负载达到 832MW。</p><p data-vmark=\"7dbe\">Magouyrk 表示，<strong>公司本季度大部分 GPU 的交付时间相比原计划提前六周</strong>，拉动二季度资本开支前置至 310 亿美元<span class=\"exch-money-value",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/042/490.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-15T15:01:42.000Z",
+      "hot": 153,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-1xwe3o",
+      "title": "影石 Luna 系列云台相机调价：Luna Ultra 涨 200 元，Luna Pro 涨 170 元",
+      "desc": "<p data-vmark=\"6634\">IT之家 12 月 15 日消息，影石 Luna 系列云台相机今日正式调整价格。其中 Luna Ultra 涨价 200 元，Luna Pro 涨价 170 元。</p><p style=\"text-align: center;\" data-vmark=\"dcd1\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/11/7a5e3469-5e3e-4ba2-9e87-5dc068a86a50.jpg\" w=\"1265\" h=\"710\" data-weibo=\"0\" data-vmark=\"52",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/042/419.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-15T11:10:26.000Z",
+      "hot": 149,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-49h4ak",
+      "title": "泰坦军团推出“27Q22”27 英寸显示器：2K 210Hz / 720P 420Hz 双模，810 元",
+      "desc": "<p data-vmark=\"42d7\">IT之家 12 月 15 日消息，泰坦军团现已在京东上架型号为“27Q22”的 27 英寸显示器，该机主打 2K 210Hz / 720P 420Hz 双模，定价为 810 元，部分地区国补后低至 729 元。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/hrIduDH\" target=\"_blank\" data-wapurl=\"https://u.jd.com/haIw0DY\" data-iosurl=\"https://u.jd.com/h1IKHUY\" data-android",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/042/466.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-15T13:30:09.000Z",
+      "hot": 152,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-3bxo3j",
+      "title": "深圳将利用 AI 识别、取证和查处电动自行车交通违法行为，个人非法改装车辆最高可罚 5000 元",
+      "desc": "<p data-vmark=\"5fd9\">IT之家 12 月 15 日消息，深圳市人民政府今天（12 月 15 日）公布《深圳市电动自行车管理规定》（市政府令第 373 号），自 2027 年 1 月 15 日起正式施行。</p><p data-vmark=\"672e\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1fe782f9-5442-4651-9460-6a0e7c6c3c33.jpg\" w=\"1440\" h=\"498\" data-weibo=\"0\" class",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/042/447.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-15T12:12:49.000Z",
+      "hot": 151,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-3rvpb0",
+      "title": "Epic 喜加一：横版冒险游戏《Bunnyhop》免费领",
+      "desc": "<p data-vmark=\"c3af\">IT之家 12 月 15 日消息，由独立游戏团队 Oddbrd 开发的温馨横版冒险游戏《Bunnyhop》目前已在 Epic 游戏商城开启限时免费领取“喜加一”活动。</p><p data-vmark=\"ad15\">需要注意的是，本次限免并非 Epic 官方活动，而是由开发团队自行发起的特别促销，限免将于 1 月 1 日结束，IT之家附游戏商品页（<a href=\"https://store.epicgames.com/p/bunnyhop-a179fb\" target=\"_blank\"><span class=\"link-text-start-wit",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/042/455.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-15T12:49:45.000Z",
+      "hot": 151,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4,
+      "verified": true
+    },
+    {
+      "id": "rss-goo2xh",
+      "title": "谷歌推出免费的Gemini智能体 可以代用户购物、致电商家和管理日程等",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/155840.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-15T05:30:00.000Z",
+      "hot": 203,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-s1r0e5",
+      "title": "韩国将推出免费全民AI服务 为韩国民众免费提供基于韩国本土模型的AI助手",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/155837.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-15T04:00:00.000Z",
+      "hot": 215,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-kepnuj",
+      "title": "腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.appinn.com/tencent-cloud-261212/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-12T08:54:27.000Z",
+      "hot": 207,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 4
     },
     {
       "id": "rss-jw8cn4",
@@ -1445,78 +1624,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-q938qm",
-      "title": "Steam 一周游戏销量榜：《赛博朋克 2077》登顶全球、《荒野大镖客 2》国区称王，《GTA 5》再上榜",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 1 日消息，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 11 月 24 日 - 2026 年 12 月 1 日，剔除免费游戏），《赛博朋克 2077》凭借 7 折优惠较上期暴涨 39 位登顶全球榜首。</p><p data-vmark=\"6954\">此前登顶的《EA SPORTS FC 27》本期下滑至第 5 名，《荒野大镖客：救赎 2》取代《双人成行》拿下国区榜首。</p><p data-vmark=\"0001\">全球榜单：</p><ul class=\"medium-size list-paddingleft-",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "7 折",
-      "url": "https://www.ithome.com/1/035/358.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-01T14:31:45.000Z",
-      "hot": 213,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-rorwik",
-      "title": "政府补贴 1000 元：iPhone 18 Pro Max 512G 京东 12999 → 11799 元",
-      "desc": "<p data-vmark=\"095d\">京东自营 iPhone 18 Pro/ Max 直降 200 元，今日大多数地区可叠加 1000 元政府补贴，实付金额如下：</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/maOw9X5\" target=\"_blank\" data-wapurl=\"https://u.jd.com/mGOLOQV\" data-iosurl=\"https://u.jd.com/maOwLK8\" data-androidurl=\"https://u.jd.com/mD6VHru\" data-hosnext",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/035/327.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-01T13:18:04.000Z",
-      "hot": 214,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 6,
-      "verified": true
-    },
-    {
-      "id": "rss-6tz18i",
-      "title": "小米 18 Fold 手机全版本涨价 1000 元，起售价升至 11999 元",
-      "desc": "<p data-vmark=\"674b\">IT之家 12 月 1 日消息，小米商城信息显示，小米 18 Fold 迎来价格调整，全版本售价上涨 1000 元。</p><p style=\"text-align: center;\" data-vmark=\"e6fd\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/4b14da26-f811-4606-a38a-bd93360b5a62.jpg\" w=\"1296\" h=\"655\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-mpos=\"",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/034/795.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-01T01:03:19.000Z",
-      "hot": 154,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-6vmf0l",
-      "title": "挑战 Photoshop：免费开源图像编辑器 Patchy 登场，PSD 渲染匹配度达 98.7%",
-      "desc": "<p data-vmark=\"0820\">IT之家 12 月 1 日消息，科技媒体 Wccftech 昨日（11 月 30 日）发布博文，报道了近期因出色的 PSD 兼容性，而广受关注的免费开源图像编辑器 Patchy，正成为 Adobe Photoshop 的潜在替代方案。</p><p data-vmark=\"d0f9\">IT之家援引博文介绍，Patchy 由资深游戏开发者塞思 · 罗宾逊（Seth Robinson）开发，支持 Windows、macOS、Linux，也可直接在网页浏览器中使用，且无需订阅付费。</p><p data-vmark=\"7f20\">Patchy 最大亮点在于兼容",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/034/792.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-01T00:47:54.000Z",
-      "hot": 154,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
       "verified": true
     }
   ]
