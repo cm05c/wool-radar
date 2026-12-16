@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:01:05.372Z",
+  "updatedAt": "2026-12-16T18:54:12.851Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -9,21 +9,21 @@
   },
   "items": [
     {
-      "id": "rss-z1bg3t",
-      "title": "GPT-6.3 Astra 好强！Modelflare 中转站低价就能用 (做游戏 / 拍动画 / 写软件)",
-      "desc": "以前逛异次元看到很多好用的绿色软件，都会下载收藏备用，有时用下来发现还是不及预期，过去只能给作者留言望改进。而现在，把要求告诉 AI，甚至就能自己开发一个更实用的版本。\n特别是 OpenAI 新出的 GPT-6.3 Astra 实测非常强劲！已经有人拿它挑战复刻《GTA 6》的预告片，还用代码拍了两部 3D 动画，甚至用几句话就搞出一款有趣的游戏，比如开一辆敞篷车，副驾坐着一只火烈鸟端着冰沙，既要开得快又不把冰沙洒出来？你也有兴趣试试吗……\n「 前往查看原文.... 」异次元还有这些值得一看：免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖高性价比 Modelfl",
-      "channel": "异次元",
+      "id": "rss-daynou",
+      "title": "不用 iCloud，将 iPhone 无线备份到 NAS：开源免费的 iPhone Backup for QNAP",
+      "desc": "",
+      "channel": "小众软件",
       "category": "白嫖",
-      "value": "免费领",
-      "url": "https://www.iplaysoft.com/modelflare-gpt-astra.html",
+      "value": "",
+      "url": "https://www.appinn.com/iphone-backup-for-qnap/",
       "expiresAt": null,
-      "publishedAt": "2026-12-14T16:37:17.000Z",
-      "hot": 222,
+      "publishedAt": "2026-12-16T07:04:29.000Z",
+      "hot": 200,
       "tags": [
         "RSS",
-        "异次元软件·限免羊毛"
+        "小众软件·限免频道"
       ],
-      "_score": 5
+      "_score": 2
     },
     {
       "id": "rss-usbcit",
@@ -145,40 +145,21 @@
       "_score": 4
     },
     {
-      "id": "rss-daynou",
-      "title": "不用 iCloud，将 iPhone 无线备份到 NAS：开源免费的 iPhone Backup for QNAP",
+      "id": "rss-m4gz56",
+      "title": "谷歌向免费用户开放Gemini电脑操作功能 Mac可在后台自动执行任务",
       "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.appinn.com/iphone-backup-for-qnap/",
-      "expiresAt": null,
-      "publishedAt": "2026-12-16T07:04:29.000Z",
-      "hot": 200,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-ykwq4d",
-      "title": "最高节省 10 亿美元：曝三星 Galaxy S28 全系手机全球统一 Exynos 2800 芯片",
-      "desc": "<p data-vmark=\"6a21\">IT之家 12 月 16 日消息，消息源 Lanzuk (@yeux1122) 今天（12 月 16 日）在 Naver 博客上发帖，爆料称三星正考虑统一全球市场的 Galaxy S28 系列手机芯片，<strong>均采用自研 Exynos 2800 芯片，不再按地区混用 Exynos 与骁龙平台。</strong></p><p data-vmark=\"c2a9\">报道称自 Galaxy S23 系列全面采用骁龙以来，三星旗舰线中 Exynos 的占比一直在逐步回升，而三星 Galaxy S28、S28+、S28 Pro 和 S28 Ultra 四款",
-      "channel": "IT之家",
+      "channel": "蓝点网",
       "category": "资讯",
       "value": "",
-      "url": "https://www.ithome.com/1/042/687.htm",
+      "url": "https://www.landian.news/archives/156006.html",
       "expiresAt": null,
-      "publishedAt": "2026-12-16T06:01:16.000Z",
-      "hot": 221,
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "hot": 209,
       "tags": [
         "RSS",
-        "IT之家·资讯线报"
+        "蓝点网·科技资讯"
       ],
-      "_score": 2,
-      "verified": true
+      "_score": 2
     },
     {
       "id": "rss-ja78s0",
@@ -195,23 +176,39 @@
         "RSS",
         "蓝点网·科技资讯"
       ],
-      "_score": 2,
-      "verified": true
+      "_score": 2
     },
     {
-      "id": "rss-m4gz56",
-      "title": "谷歌向免费用户开放Gemini电脑操作功能 Mac可在后台自动执行任务",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/156006.html",
+      "id": "rss-z1bg3t",
+      "title": "GPT-6.3 Astra 好强！Modelflare 中转站低价就能用 (做游戏 / 拍动画 / 写软件)",
+      "desc": "以前逛异次元看到很多好用的绿色软件，都会下载收藏备用，有时用下来发现还是不及预期，过去只能给作者留言望改进。而现在，把要求告诉 AI，甚至就能自己开发一个更实用的版本。\n特别是 OpenAI 新出的 GPT-6.3 Astra 实测非常强劲！已经有人拿它挑战复刻《GTA 6》的预告片，还用代码拍了两部 3D 动画，甚至用几句话就搞出一款有趣的游戏，比如开一辆敞篷车，副驾坐着一只火烈鸟端着冰沙，既要开得快又不把冰沙洒出来？你也有兴趣试试吗……\n「 前往查看原文.... 」异次元还有这些值得一看：免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖高性价比 Modelfl",
+      "channel": "异次元",
+      "category": "白嫖",
+      "value": "免费领",
+      "url": "https://www.iplaysoft.com/modelflare-gpt-astra.html",
       "expiresAt": null,
-      "publishedAt": "2026-12-16T08:00:00.000Z",
-      "hot": 209,
+      "publishedAt": "2026-12-14T16:37:17.000Z",
+      "hot": 222,
       "tags": [
         "RSS",
-        "蓝点网·科技资讯"
+        "异次元软件·限免羊毛"
+      ],
+      "_score": 5
+    },
+    {
+      "id": "rss-ykwq4d",
+      "title": "最高节省 10 亿美元：曝三星 Galaxy S28 全系手机全球统一 Exynos 2800 芯片",
+      "desc": "<p data-vmark=\"6a21\">IT之家 12 月 16 日消息，消息源 Lanzuk (@yeux1122) 今天（12 月 16 日）在 Naver 博客上发帖，爆料称三星正考虑统一全球市场的 Galaxy S28 系列手机芯片，<strong>均采用自研 Exynos 2800 芯片，不再按地区混用 Exynos 与骁龙平台。</strong></p><p data-vmark=\"c2a9\">报道称自 Galaxy S23 系列全面采用骁龙以来，三星旗舰线中 Exynos 的占比一直在逐步回升，而三星 Galaxy S28、S28+、S28 Pro 和 S28 Ultra 四款",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/042/687.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-16T06:01:16.000Z",
+      "hot": 221,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
       ],
       "_score": 2,
       "verified": true
@@ -1200,23 +1197,6 @@
       "verified": true
     },
     {
-      "id": "rss-rkgdry",
-      "title": "椒图AI – 发现一个 AI 生图宝藏网站，新用户直接白嫖35张，每天再送 15 张",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "白嫖",
-      "url": "https://www.appinn.com/jiaotuai-61258/",
-      "expiresAt": null,
-      "publishedAt": "2026-12-02T10:03:56.000Z",
-      "hot": 214,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 4
-    },
-    {
       "id": "rss-pjy0lg",
       "title": "美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放",
       "desc": "<p data-vmark=\"62d3\">IT之家 12 月 6 日消息，据外媒 CNBC 报道，美国股市今日迎来重要里程碑，<strong>纳斯达克和 NYSE Arca 证券交易所将正式转向每周 5 天</strong>、<strong>每天 23 小时交易模式</strong>，让美股市场进一步向全球投资者全天候开放。</p><p data-vmark=\"c3f6\"><strong>长期以来</strong>，<strong>美股交易时间基本都是美东时间 9:30 至 16:00</strong>，在此之外提供有限的盘前、盘后交易。此次调整让交易窗口大幅延长，新增美东时间 21:00 至",
@@ -1641,60 +1621,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 4,
-      "verified": true
-    },
-    {
-      "id": "rss-aqt0po",
-      "title": "0 点抢券 5499 → 4499 元：苹果 iPad mini 8 国补直降，无需教育优惠 + 以旧换新",
-      "desc": "<p data-vmark=\"2fdf\">苹果 iPad mini（A20 Pro）搭载 8.5 英寸 OLED 屏幕，比上一代薄了 14%，采用<strong> A20 Pro 芯片</strong>，定价 5499 元起。</p><p data-vmark=\"58a6\">京东<strong>每日 0 点</strong>可蹲点领 500 元叠加券（非常好领），标准版国补后低至 4499 元起，较日常大促再减 200 元：<a href=\"https://coupon.m.jd.com/coupons/show.action?linkKey=AAROH_xIpeffAs_-naABEFoe0",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/035/921.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-02T10:40:26.000Z",
-      "hot": 197,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 6,
-      "verified": true
-    },
-    {
-      "id": "rss-7dahkv",
-      "title": "苹果为 Beats 360 耳机推送 4A306 固件更新",
-      "desc": "<p data-vmark=\"7604\">IT之家 12 月 2 日消息，苹果现已为 Beats 360 耳机推送 4A306 固件更新。作为参考，这款耳机上一次收到固件更新还是 9 月份的 4A262。</p><p style=\"text-align: center;\" data-vmark=\"4b76\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8c2aaf37-9622-4907-81dd-37f0f147f59f.jpg\" w=\"1440\" h=\"1351\" data-weibo=\"0\" class=\"nowebp",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/035/995.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-02T13:22:28.000Z",
-      "hot": 155,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-v5uwjo",
-      "title": "小米 YU7 全新配色「靛石绿」实车亮相广州车展，12 月选装限时免费",
-      "desc": "<p data-vmark=\"de30\">IT之家 12 月 2 日消息，小米汽车昨日宣布，新一代 SU7 选配率超高、备受喜爱的「靛石绿」，<a target=\"_blank\" href=\"https://www.ithome.com/1/034/802.htm\">12 月正式上线小米 YU7</a>。小米汽车的 CMF 设计师说：“它不追求第一眼的夺目，属于那些享受色彩、又偏爱低调内敛的人群。”</p><p data-vmark=\"0447\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfil",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/036/010.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-02T14:41:11.000Z",
-      "hot": 218,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
       "verified": true
     }
   ]
