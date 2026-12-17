@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:23:53.988Z",
+  "updatedAt": "2026-12-17T19:18:38.959Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -145,6 +145,74 @@
       "_score": 4
     },
     {
+      "id": "rss-gwo40u",
+      "title": "微软为 Surface Laptop Ultra 笔记本推送固件更新，修复意外重启问题",
+      "desc": "<p data-vmark=\"c344\">IT之家 12 月 17 日消息，微软现已为 Surface Laptop Ultra 笔记本推送固件更新，版本号为 200.0.13.0，<strong>修复设备可能频繁意外重启的问题</strong>。</p><p data-vmark=\"3ccc\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3aca3d1a-b1d6-4ed4-9ba2-570819e38584.png\" w=\"1280\" h=\"720\" data-we",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/043/731.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-17T12:34:49.000Z",
+      "hot": 203,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
+    },
+    {
+      "id": "rss-ggq2td",
+      "title": "支持全国补贴：华为 Mate80 Pro Max 风驰版 16+512G 京东 5501 元",
+      "desc": "<p data-vmark=\"c891\">华为 Mate80 Pro Max 风驰版今年 3 月开售，搭载隐藏式无感出风设计，16GB+512GB 版定价 8499 元。</p><p data-vmark=\"41b0\">前两天京东 5499 元大促国补限地区，<strong>今日 5501 元国补不限地区</strong>（高 2 元但<strong>加赠 59 元磁吸支架</strong>）。</p><dir><a href=\"https://u.jd.com/hazvZ3R\" target=\"_blank\" data-wapurl=\"https://u.jd.com/hDz2Txw\" da",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/043/723.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-17T11:55:54.000Z",
+      "hot": 203,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 5
+    },
+    {
+      "id": "rss-gf2p1a",
+      "title": "一加 Turbo 7 Pro 手机发布：第五代骁龙 8 处理器、185Hz 游戏高刷，国补价 3199 元起",
+      "desc": "<p data-vmark=\"1d9d\">IT之家 12 月 17 日消息，一加 Turbo 7 系列手机发布，首先登场的是 Pro 版机型，国补价 3199 元起，即刻开启预售，12 月 18 日 10:00 正式开售，购买新机可获得《一人之下》联名限量礼盒。</p><p data-vmark=\"1086\">IT之家附价格如下：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"c65a\">12GB+256GB 版零售价 4299 元，首销优惠 + 平台补贴价 3699 元，国补到手价 3199 元</p></li><li><p da",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/043/720.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-17T11:43:34.000Z",
+      "hot": 203,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-1tfds2",
+      "title": "京东超级 18 今晚 20:00 点开启：荣耀 Magic 8 Pro Air 手机 5599 → 3048 元",
+      "desc": "<p data-vmark=\"b3dc\"><strong>京东</strong>“超级 18” S 级大促仅限 12 月 17 日 20 点～ 18 日 24 点，<strong>可领 200-20 元全品类叠加券</strong> + 白条 3 期免息券：<a href=\"https://u.jd.com/hgqXNfe\" target=\"_blank\" data-wapurl=\"https://u.jd.com/h1qmvSS\" data-iosurl=\"https://u.jd.com/haqfIsK\" data-androidurl=\"https://u.jd.com/haq4leZ\"",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/043/625.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-17T09:43:14.000Z",
+      "hot": 149,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2
+    },
+    {
       "id": "rss-m4gz56",
       "title": "谷歌向免费用户开放Gemini电脑操作功能 Mac可在后台自动执行任务",
       "desc": "",
@@ -162,16 +230,16 @@
       "_score": 2
     },
     {
-      "id": "rss-gwo40u",
-      "title": "微软为 Surface Laptop Ultra 笔记本推送固件更新，修复意外重启问题",
-      "desc": "<p data-vmark=\"c344\">IT之家 12 月 17 日消息，微软现已为 Surface Laptop Ultra 笔记本推送固件更新，版本号为 200.0.13.0，<strong>修复设备可能频繁意外重启的问题</strong>。</p><p data-vmark=\"3ccc\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3aca3d1a-b1d6-4ed4-9ba2-570819e38584.png\" w=\"1280\" h=\"720\" data-we",
+      "id": "rss-jag0l6",
+      "title": "澎湃 OS 4.0.100.1 Beta 测试版推送，小米 18 Fold「传奇一瞬」、「调色盘」上线",
+      "desc": "<p data-vmark=\"7bf8\">IT之家 12 月 17 日消息，<a target=\"_blank\" href=\"https://www.ithome.com/1/043/641.htm\">小米澎湃 OS 4.0.100.1 Beta 测试版已推送</a>，新增录屏上岛、信号堆叠、应用多音量改版、三方密码管理器、相册切换浏览顺序等，更新机型包括 <span class=\"hot-topic\" data-topic-logo=\"//pimg.ithome.com/products/2026/09/08/692bcdbe-047f-436b-860a-93f370069a1c.png?",
       "channel": "IT之家",
       "category": "资讯",
       "value": "",
-      "url": "https://www.ithome.com/1/043/731.htm",
+      "url": "https://www.ithome.com/1/043/782.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-17T12:34:49.000Z",
-      "hot": 203,
+      "publishedAt": "2026-12-17T15:37:23.000Z",
+      "hot": 206,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
@@ -180,21 +248,57 @@
       "verified": true
     },
     {
-      "id": "rss-ggq2td",
-      "title": "支持全国补贴：华为 Mate80 Pro Max 风驰版 16+512G 京东 5501 元",
-      "desc": "<p data-vmark=\"c891\">华为 Mate80 Pro Max 风驰版今年 3 月开售，搭载隐藏式无感出风设计，16GB+512GB 版定价 8499 元。</p><p data-vmark=\"41b0\">前两天京东 5499 元大促国补限地区，<strong>今日 5501 元国补不限地区</strong>（高 2 元但<strong>加赠 59 元磁吸支架</strong>）。</p><dir><a href=\"https://u.jd.com/hazvZ3R\" target=\"_blank\" data-wapurl=\"https://u.jd.com/hDz2Txw\" da",
+      "id": "rss-j9cfeg",
+      "title": "Epic 游戏商城 2026 圣诞 15 连送第二弹：《沙石镇时光》24 小时内免费领，Steam 国区 98 元",
+      "desc": "<p data-vmark=\"3499\">IT之家 12 月 17 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，第二款神秘游戏现已揭晓，为《<a href=\"https://store.epicgames.com/p/my-time-at-sandrock\" target=\"_blank\">沙石镇时光</a>》，24 小时（IT之家注：12 月 18 日 0 时至 24 时）免费领取。</p><p data-vmark=\"8751\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsu",
       "channel": "IT之家",
       "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/043/723.htm",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/043/780.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-17T11:55:54.000Z",
-      "hot": 203,
+      "publishedAt": "2026-12-17T15:28:19.000Z",
+      "hot": 206,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
       ],
       "_score": 5,
+      "verified": true
+    },
+    {
+      "id": "rss-hu7k7v",
+      "title": "Epic 喜加一：心理恐怖游戏《亡灵信使》免费领取",
+      "desc": "<p data-vmark=\"aefa\">IT之家 12 月 17 日消息，第一人称心理恐怖游戏《亡灵信使》（Courier of the Dead）现已在 Epic 开启限时免费领活动，<strong>本次活动持续至 2027 年 1 月 4 日</strong>。（链接：<a href=\"https://store.epicgames.com/p/courier-of-the-dead-a4dcd9\" target=\"_blank\" title=\"https://store.epicgames.com/p/courier-of-the-dead-a4dcd9\"><span class=\"l",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/043/750.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-17T14:19:21.000Z",
+      "hot": 204,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-hh0hz7",
+      "title": "Galaxy S26 系列国行版推送 One UI 9.0，三星宣布更多机型将陆续获得更新",
+      "desc": "<p data-vmark=\"2a7b\">IT之家 12 月 17 日消息，三星 Galaxy S26 系列国行版机型今日正式推送 One UI 9.0 大版本，<a target=\"_blank\" href=\"https://www.ithome.com/1/043/573.htm\">带来了盖乐世 AI、三星健康、Bixby 等多项功能升级</a>。</p><p data-vmark=\"1ade\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/2/ed59fe99-7517-",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/043/747.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-17T14:15:04.000Z",
+      "hot": 204,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
       "verified": true
     },
     {
@@ -213,42 +317,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-gf2p1a",
-      "title": "一加 Turbo 7 Pro 手机发布：第五代骁龙 8 处理器、185Hz 游戏高刷，国补价 3199 元起",
-      "desc": "<p data-vmark=\"1d9d\">IT之家 12 月 17 日消息，一加 Turbo 7 系列手机发布，首先登场的是 Pro 版机型，国补价 3199 元起，即刻开启预售，12 月 18 日 10:00 正式开售，购买新机可获得《一人之下》联名限量礼盒。</p><p data-vmark=\"1086\">IT之家附价格如下：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"c65a\">12GB+256GB 版零售价 4299 元，首销优惠 + 平台补贴价 3699 元，国补到手价 3199 元</p></li><li><p da",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/043/720.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-17T11:43:34.000Z",
-      "hot": 203,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-1tfds2",
-      "title": "京东超级 18 今晚 20:00 点开启：荣耀 Magic 8 Pro Air 手机 5599 → 3048 元",
-      "desc": "<p data-vmark=\"b3dc\"><strong>京东</strong>“超级 18” S 级大促仅限 12 月 17 日 20 点～ 18 日 24 点，<strong>可领 200-20 元全品类叠加券</strong> + 白条 3 期免息券：<a href=\"https://u.jd.com/hgqXNfe\" target=\"_blank\" data-wapurl=\"https://u.jd.com/h1qmvSS\" data-iosurl=\"https://u.jd.com/haqfIsK\" data-androidurl=\"https://u.jd.com/haq4leZ\"",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/043/625.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-17T09:43:14.000Z",
-      "hot": 149,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
       "verified": true
     },
     {
@@ -1765,24 +1833,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-b9rq83",
-      "title": "Epic 喜加一：《Strange Antiquities》游戏免费领，探索神秘文物揭开谜团",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 4 日消息，Epic 游戏商城本周免费赠送的游戏为《Strange Antiquities》，玩家现可前往 Epic 游戏商城领取。</p><p data-vmark=\"0001\">IT之家附领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/strange-antiquities-e37660\">《Strange Antiquities》</a></p><p style=\"text-align: center;\" data-vmark=\"243d\"><img src=\"https:/",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/036/671.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-03T16:00:12.000Z",
-      "hot": 198,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4,
       "verified": true
     }
   ]
