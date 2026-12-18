@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T08:46:06.509Z",
+  "updatedAt": "2026-12-18T15:43:50.895Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 24,
+    "fetched": 29,
     "linkVerified": true
   },
   "items": [
@@ -160,6 +160,132 @@
         "蓝点网·科技资讯"
       ],
       "_score": 2
+    },
+    {
+      "id": "rss-cgh61c",
+      "title": "圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.appinn.com/dearmob-iphone-manager-26/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-18T10:52:09.000Z",
+      "hot": 199,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 4,
+      "verified": true
+    },
+    {
+      "id": "rss-jimxp",
+      "title": "OpenCode 母公司推出开源免费 PDF 编辑器 Darkline：基于 Rust 开发，支持 Windows、macOS 多平台",
+      "desc": "<p data-vmark=\"2cb6\">IT之家 12 月 18 日消息，OpenCode 母公司 Anomaly 今日宣布推出免费 PDF 阅读与编辑工具 Darkline 并开源，支持 macOS、Windows、Linux 和 Web 平台，同时提供命令行工具（CLI）和 MCP 服务，方便开发者及 AI Agent 调用。</p><p data-vmark=\"3b2a\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/50be2ef7-c244-4375-90cb",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/044/339.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-18T15:12:55.000Z",
+      "hot": 206,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-ogs9y",
+      "title": "中汽摩联发布“关于 China GT 上海站 9·5 事故的情况说明”：救援时间线公布，“保安每天 60 元工资”不实",
+      "desc": "<p data-vmark=\"78df\">IT之家 12 月 18 日消息，中汽摩联今日发布“关于 China GT 上海站 9·5 事故的情况说明”。2026 年 9 月 5 日，中国超级跑车锦标赛 (China GT) 上海站 GT3 组别第一回合决赛中，发生一起赛车碰撞起火事故，造成 2 名车手受伤。</p><p data-vmark=\"ce8a\">中汽摩联在说明中承认，事故暴露出行业监管、赛事组织、现场应急体系上的短板：对承办单位及服务机构的安全监督未落到实处；核心专业救援岗位应急响应失效，现场应急协同精细化程度不足；裁判员培训的针对性与岗位互通、应急协同能力仍有短板。针对救援不及时、",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/044/330.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-18T14:14:47.000Z",
+      "hot": 211,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-r21h0l",
+      "title": "《Fate/EXTRA Record》免费体验版上线，正式版 2027 年 1 月 28 日发行",
+      "desc": "<p data-vmark=\"0a1c\">IT之家 12 月 18 日消息，TYPE-MOON 角色扮演游戏《<span class=\"no-auto-spacing\">Fate/EXTRA</span> Record》现已开放免费体验版下载。<strong>玩家可以体验从游戏正片开头到第一回战结束的内容</strong>，存档数据继承也可继承到正式版中。</p><p data-vmark=\"24b5\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/51b741b2-03",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/044/199.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-18T09:37:43.000Z",
+      "hot": 214,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-g73r4u",
+      "title": "OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案",
+      "desc": "<p data-vmark=\"5d07\">IT之家 12 月 18 日消息，OpenAI 于 12 月 17 日发布 2026 年度《Public Benefit Impact Report》（公共利益影响力报告），这是其 2025 年资本重组后的首份年度公开影响力报告。OpenAI 表示，<strong>计划此后每年发布该报告</strong>，公开其向使命推进的进展，包括仍需改进之处。</p><p style=\"text-align: center;\" data-vmark=\"191e\"><img src=\"https://img.ithome.com/newsuploadfiles/20",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/044/217.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-18T09:46:58.000Z",
+      "hot": 203,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-nd738",
+      "title": "智谱：根据 2026 年度股份激励计划授予 84.1 万股 H 股的奖励，购买价每股 0.1 元",
+      "desc": "<p data-vmark=\"c16f\">IT之家 12 月 18 日消息，智谱 12 月 18 日在港交所公告，董事会宣布，于 2026 年 12 月 18 日，公司根据 2026 年度股份激励计划授予涉及合共 840,964 股 H 股的奖励，该次授予需待激励对象接受后方可生效。</p><p style=\"text-align: center;\" data-vmark=\"36bc\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/0cb5fb02-a637-4bd0-939b-4c5fa6a622ec.jpg\" w=\"126",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/044/332.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-18T14:35:47.000Z",
+      "hot": 210,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-dhju6k",
+      "title": "[下载] 免费虚拟机软件VMware Workstation Pro 26H2版发布 增加更多系统支持",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/download/156292.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-18T09:00:11.000Z",
+      "hot": 200,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2,
+      "verified": true
     },
     {
       "id": "rss-tftdkx",
@@ -1828,78 +1954,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-t83orj",
-      "title": "安克推出睡眠耳机 Sleep 4：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元",
-      "desc": "<p data-vmark=\"eae5\">IT之家 12 月 4 日消息，安克今日宣布推出睡眠耳机 Sleep 4，现已开始预约，新品首发价 1699 元，<strong>首发补贴价 1299 元</strong>。</p><p style=\"text-align: center;\" data-vmark=\"1258\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/eb6ca2d9-ffba-426e-b165-ae1128583eac.jpg\" w=\"1440\" h=\"1520\" data-vmark=\"8b70\" data",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/037/267.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-04T12:15:29.000Z",
-      "hot": 216,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-qo496q",
-      "title": "6.4 万元特斯拉 TAD 辅助驾驶面向中国大陆车主分批推送：支持辅助变道与岔道选择，EAP 官网购买入口已下架",
-      "desc": "<p data-vmark=\"dea1\">IT之家 12 月 4 日消息，根据特斯拉中国官网信息及官方软件更新公告，特斯拉已开始面向中国大陆地区分批次推送“特斯拉辅助驾驶”（Tesla Assisted Driving）功能，涉及软件版本为 2026.26.300.12 及 2026.14.300.5。</p><p data-vmark=\"4eb0\">同时，特斯拉中国官网的辅助驾驶产品选项出现调整。EAP（增强版自动辅助驾驶）的购买入口已从官网下架，当前仅保留售价 6.4 万元的“特斯拉辅助驾驶套件”。</p><p data-vmark=\"635d\" style=\"text-align: ce",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/037/158.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-04T09:55:25.000Z",
-      "hot": 213,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-oqu6f8",
-      "title": "MINI COOPER 开场白限定配色上市，限时礼遇价 20.98 万元起",
-      "desc": "<p data-vmark=\"3328\">IT之家 12 月 4 日消息，MINI COOPER“开场白”限定配色车型今日正式上市。其中，三门版车型限时礼遇价 20.98 万元起，五门版车型限时礼遇价 21.98 万元起。</p><p data-vmark=\"1c55\">MINI 官方同步推出了限时购车礼遇。消费者可享 36 期 0 息金融贷款方案或 5000 元购置税现金补贴，同时官方还提供了 60 期 0 首付起的金融贷款方案。针对忠诚客户，官方额外提供 5000 元现金补贴。</p><p style=\"text-align: center;\" data-vmark=\"f7cc\"><img",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/037/116.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-04T09:12:47.000Z",
-      "hot": 211,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-o71l28",
-      "title": "狼蛛 GS8 GT 歌词字幕音箱发布：10.1 英寸显示屏、六喇叭发声单元，到手价 339 元",
-      "desc": "<p data-vmark=\"4eb1\">IT之家 12 月 4 日消息，狼蛛今日推出 GS8 GT 全场景旗舰桌面音箱，提供白色、黑色、青色、粉色四款配色，12 月 9 日 20:00 开售，售价 399 元，首发直降 20 元、领取平台优惠再减 40 元，<strong>到手价 339 元</strong>。</p><p style=\"text-align: center;\" data-vmark=\"bdc7\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/7478532c-05a3-4430-9510-3c0a733f8",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/037/101.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-04T09:04:42.000Z",
-      "hot": 211,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
       "verified": true
     }
   ]
