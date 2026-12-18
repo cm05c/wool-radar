@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17T23:04:01.290Z",
+  "updatedAt": "2026-12-18T02:15:08.540Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 30,
+    "fetched": 28,
     "linkVerified": true
   },
   "items": [
@@ -177,6 +177,96 @@
         "IT之家·资讯线报"
       ],
       "_score": 5
+    },
+    {
+      "id": "rss-jdqs5c",
+      "title": "Steam 2026 冬季特卖正式开启：数千款游戏大幅折扣，同步启动第十届 Steam 大奖终选投票",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 18 日消息，Valve 正式开启 <strong>Steam 2026 冬季特卖。</strong>与此同时，<strong>第十届 Steam 大奖</strong>终选投票也同步启动，玩家可在特卖期间为各奖项入围作品投票。IT之家附 Steam 官方活动页面（<a target=\"_blank\" href=\"https://store.steampowered.com/\"><span class=\"link-text-start-with-http\">https://store.steampowered.com/</span>",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/043/788.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-17T18:00:30.000Z",
+      "hot": 206,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-jqe1sn",
+      "title": "Steam 2026 冬季特卖开启：《消逝的光芒 2》《人中之龙：极》等一折优惠，持续至明年 1 月 4 日",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 18 日消息，Valve 正式开启 <strong>Steam 2026 冬季特卖</strong>，为 2026 年度收官大促。本次活动自即日起持续至太平洋时间 <strong>2027 年 1 月 4 日上午 10 时</strong>（北京时间 1 月 5 日凌晨 2 时），横跨两个完整周末，覆盖整个圣诞与新年假期。</p><p style=\"text-align: center;\" data-vmark=\"3590\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/043/790.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-17T18:40:24.000Z",
+      "hot": 206,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-jt50rg",
+      "title": "微软 XBOX 上线“假日福利”，XGP 会员可免费游玩 6 款 B 社游戏部分 DLC",
+      "desc": "<p data-vmark=\"685c\">IT之家 12 月 18 日消息，微软宣布为旗下 6 款 B 社游戏新增 XBOX Game Pass“假日福利”专属权益，涵盖《星空》《毁灭战士：永恒》《掠食》等作品，玩家只要订阅了 XBOX Game Pass 服务，就能免费游玩部分 DLC。</p><p data-vmark=\"36aa\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a3c4f18a-e38b-4a1d-9ce6-51aa7ac61de0.jpg\" w=\"",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/043/795.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-17T22:49:56.000Z",
+      "hot": 206,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 6,
+      "verified": true
+    },
+    {
+      "id": "rss-jc3ed9",
+      "title": "Epic 喜加一：《My Time at Sandrock》游戏免费领取",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 18 日消息，Epic 本周送出的游戏是《My Time at Sandrock》，下周送出的游戏待定。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/my-time-at-sandrock\">《My Time at Sandrock》</a></p><p data-vmark=\"0002\">IT之家附《My Time at Sandrock》游戏简介：</p><p style=\"text-align: center;\" data-",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/043/785.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-17T16:05:12.000Z",
+      "hot": 206,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-xcmrn5",
+      "title": "经过用户反馈后谷歌改变计划 Gmail邮箱保留第三方地址发送邮件功能",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156144.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-18T00:30:00.000Z",
+      "hot": 220,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2,
+      "verified": true
     },
     {
       "id": "rss-hu7k7v",
