@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T20:29:23.191Z",
+  "updatedAt": "2026-12-18T23:53:30.762Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 31,
+    "fetched": 30,
     "linkVerified": true
   },
   "items": [
@@ -162,6 +162,40 @@
       "_score": 4
     },
     {
+      "id": "rss-4o6wy",
+      "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 19 日消息，谷歌推出 <strong>Gemini Helium</strong> 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。</p><p data-vmark=\"75cf\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/30ac6b80-1443-4ba0-87ae-4f0c7b6e163c.png\" w=\"1300\" h=\"731\" data-vmark=\"8",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/044/345.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-18T16:46:18.000Z",
+      "hot": 152,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-57zib",
+      "title": "Epic 喜加一：《速速上菜！》游戏免费领取",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 19 日消息，Epic 今日送出的游戏是《速速上菜！》，限免截至 12 月 20 日 0:00。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/plateup-a99631\">《速速上菜！》</a></p><p data-vmark=\"23ac\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/532e66c2-",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/044/344.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-18T16:05:11.000Z",
+      "hot": 153,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4
+    },
+    {
       "id": "rss-jimxp",
       "title": "OpenCode 母公司推出开源免费 PDF 编辑器 Darkline：基于 Rust 开发，支持 Windows、macOS 多平台",
       "desc": "<p data-vmark=\"2cb6\">IT之家 12 月 18 日消息，OpenCode 母公司 Anomaly 今日宣布推出免费 PDF 阅读与编辑工具 Darkline 并开源，支持 macOS、Windows、Linux 和 Web 平台，同时提供命令行工具（CLI）和 MCP 服务，方便开发者及 AI Agent 调用。</p><p data-vmark=\"3b2a\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/50be2ef7-c244-4375-90cb",
@@ -213,40 +247,6 @@
       "_score": 2
     },
     {
-      "id": "rss-g73r4u",
-      "title": "OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案",
-      "desc": "<p data-vmark=\"5d07\">IT之家 12 月 18 日消息，OpenAI 于 12 月 17 日发布 2026 年度《Public Benefit Impact Report》（公共利益影响力报告），这是其 2025 年资本重组后的首份年度公开影响力报告。OpenAI 表示，<strong>计划此后每年发布该报告</strong>，公开其向使命推进的进展，包括仍需改进之处。</p><p style=\"text-align: center;\" data-vmark=\"191e\"><img src=\"https://img.ithome.com/newsuploadfiles/20",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/044/217.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-18T09:46:58.000Z",
-      "hot": 203,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-r21h0l",
-      "title": "《Fate/EXTRA Record》免费体验版上线，正式版 2027 年 1 月 28 日发行",
-      "desc": "<p data-vmark=\"0a1c\">IT之家 12 月 18 日消息，TYPE-MOON 角色扮演游戏《<span class=\"no-auto-spacing\">Fate/EXTRA</span> Record》现已开放免费体验版下载。<strong>玩家可以体验从游戏正片开头到第一回战结束的内容</strong>，存档数据继承也可继承到正式版中。</p><p data-vmark=\"24b5\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/51b741b2-03",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/044/199.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-18T09:37:43.000Z",
-      "hot": 214,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3
-    },
-    {
       "id": "rss-dhju6k",
       "title": "[下载] 免费虚拟机软件VMware Workstation Pro 26H2版发布 增加更多系统支持",
       "desc": "",
@@ -281,16 +281,16 @@
       "_score": 2
     },
     {
-      "id": "rss-4o6wy",
-      "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 19 日消息，谷歌推出 <strong>Gemini Helium</strong> 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。</p><p data-vmark=\"75cf\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/30ac6b80-1443-4ba0-87ae-4f0c7b6e163c.png\" w=\"1300\" h=\"731\" data-vmark=\"8",
+      "id": "rss-btmvw",
+      "title": "微软确认正持续推进 Win11 系统优化：新一批改进明年 1 月向预览成员推送，重点降低 Windows Shell 内存占用",
+      "desc": "<p data-vmark=\"a5f0\">IT之家 12 月 19 日消息，微软 Windows Insider 项目执行赞助人 Marcus Ash 在 X 平台发文，透露微软仍在持续推进 Windows 11 内存占用优化工作<strong>，新一轮系统性能改进的首批更新预计将于 2027 年 1 月面向 Windows Insider 预览体验成员推出，重点降低 Windows Shell 的内存占用</strong>。</p><p data-vmark=\"dce4\">值得注意的是，微软并未专门发布一篇独立公告，而是将这项消息放在一篇介绍 Windows 11 新版运行对话框（Win +",
       "channel": "IT之家",
       "category": "资讯",
       "value": "",
-      "url": "https://www.ithome.com/1/044/345.htm",
+      "url": "https://www.ithome.com/1/044/354.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-18T16:46:18.000Z",
-      "hot": 152,
+      "publishedAt": "2026-12-18T23:13:04.000Z",
+      "hot": 198,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
@@ -299,22 +299,38 @@
       "verified": true
     },
     {
-      "id": "rss-57zib",
-      "title": "Epic 喜加一：《速速上菜！》游戏免费领取",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 19 日消息，Epic 今日送出的游戏是《速速上菜！》，限免截至 12 月 20 日 0:00。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/plateup-a99631\">《速速上菜！》</a></p><p data-vmark=\"23ac\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/532e66c2-",
+      "id": "rss-g73r4u",
+      "title": "OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案",
+      "desc": "<p data-vmark=\"5d07\">IT之家 12 月 18 日消息，OpenAI 于 12 月 17 日发布 2026 年度《Public Benefit Impact Report》（公共利益影响力报告），这是其 2025 年资本重组后的首份年度公开影响力报告。OpenAI 表示，<strong>计划此后每年发布该报告</strong>，公开其向使命推进的进展，包括仍需改进之处。</p><p style=\"text-align: center;\" data-vmark=\"191e\"><img src=\"https://img.ithome.com/newsuploadfiles/20",
       "channel": "IT之家",
       "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/044/344.htm",
+      "value": "",
+      "url": "https://www.ithome.com/1/044/217.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-18T16:05:11.000Z",
-      "hot": 153,
+      "publishedAt": "2026-12-18T09:46:58.000Z",
+      "hot": 203,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
       ],
-      "_score": 4,
-      "verified": true
+      "_score": 2
+    },
+    {
+      "id": "rss-r21h0l",
+      "title": "《Fate/EXTRA Record》免费体验版上线，正式版 2027 年 1 月 28 日发行",
+      "desc": "<p data-vmark=\"0a1c\">IT之家 12 月 18 日消息，TYPE-MOON 角色扮演游戏《<span class=\"no-auto-spacing\">Fate/EXTRA</span> Record》现已开放免费体验版下载。<strong>玩家可以体验从游戏正片开头到第一回战结束的内容</strong>，存档数据继承也可继承到正式版中。</p><p data-vmark=\"24b5\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/51b741b2-03",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/044/199.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-18T09:37:43.000Z",
+      "hot": 214,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
     },
     {
       "id": "rss-tftdkx",
@@ -1948,42 +1964,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3
-    },
-    {
-      "id": "rss-gimv33",
-      "title": "谷歌开始面向 Pixel 手机推送 Android 18 Beta 1，代号“daifuku”",
-      "desc": "<p data-vmark=\"5f1d\">IT之家 12 月 5 日消息，谷歌现已开始面向 Pixel 手机推送 Android 18 Beta 1，较外界预期提前数月，让开发者和用户能够抢先体验下一代 Android 系统。</p><p data-vmark=\"9fc8\">Android 18 的内部代号为“daifuku”，取自亚洲传统甜点大福，通常指包裹甜馅的小型糯米糕，在日语中也有“大吉大利”的寓意。</p><p data-vmark=\"b204\">目前，Android 18 Beta 1 引入的新功能主要面向开发者，谷歌计划会在第二或第三个测试版本中，逐步加入更多面向普通用户的功能和",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/037/322.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-04T22:48:13.000Z",
-      "hot": 203,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-gwdpx4",
-      "title": "微软发布 Win11 26320.10137 等预览版更新：重新推送自动隐藏任务栏功能",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 5 日消息，微软昨天（12 月 4 日）发布博文，邀请 Beta 和 Experimental 频道的 Windows Insider 项目成员，测试适用于 Windows 11 的预览版更新。</p><p data-vmark=\"0001\">本次推送的版本分别为：</p><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"0002\">Beta 通道（26H2）：Build 26320.10137</p></li><li><p data-vmark=\"0003\"",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/037/318.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-04T22:38:10.000Z",
-      "hot": 203,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
     }
   ]
 }
