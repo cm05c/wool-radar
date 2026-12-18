@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T02:15:08.540Z",
+  "updatedAt": "2026-12-18T08:46:06.509Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 28,
+    "fetched": 24,
     "linkVerified": true
   },
   "items": [
@@ -145,6 +145,59 @@
       "_score": 4
     },
     {
+      "id": "rss-xcmrn5",
+      "title": "经过用户反馈后谷歌改变计划 Gmail邮箱保留第三方地址发送邮件功能",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156144.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-18T00:30:00.000Z",
+      "hot": 220,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-tftdkx",
+      "title": "Anthropic 探讨 AI 福利：Claude 若具意识该不该发工资、开银行账户",
+      "desc": "<p data-vmark=\"022c\">IT之家 12 月 18 日消息，据《金融时报》今日报道，美国人工智能公司 Anthropic 内部曾讨论，如果旗下聊天机器人 Claude 未来具备意识，公司是否应承担相应道德义务，并考虑赋予其权利和福利保障。相关讨论涉及将 AI 模型视为人类同事，甚至为其<strong>支付薪酬、开设银行账户</strong>等假设情景。</p><p data-vmark=\"4a22\">报道援引知情人士透露，Anthropic 员工曾讨论过一系列假设性情景，其中包括 Claude 模型可能被赋予<strong>与人类同事平等的地位</strong>。其中一位知情人",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/044/148.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-18T08:12:19.000Z",
+      "hot": 216,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-rvjfjx",
+      "title": "46mm 教育优惠 2398 元：苹果 Apple Watch Series 12 国补京东直降",
+      "desc": "<p data-vmark=\"2ea8\">苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款定价如下：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"d420\">42mm 定价 2999 元，教育优惠 2699 元。</p></li><li><p data-vmark=\"0696\">46mm 定价 3399 元，教育优惠 3099 元。</p></li></ul><p data-vmark=\"4492\">京东年末教育优惠版 46mm 直降至 2398 元（0 点抢券），需使用搭载 iO",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/044/069.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-18T07:33:12.000Z",
+      "hot": 214,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4,
+      "verified": true
+    },
+    {
       "id": "rss-jag0l6",
       "title": "澎湃 OS 4.0.100.1 Beta 测试版推送，小米 18 Fold「传奇一瞬」、「调色盘」上线",
       "desc": "<p data-vmark=\"7bf8\">IT之家 12 月 17 日消息，<a target=\"_blank\" href=\"https://www.ithome.com/1/043/641.htm\">小米澎湃 OS 4.0.100.1 Beta 测试版已推送</a>，新增录屏上岛、信号堆叠、应用多音量改版、三方密码管理器、相册切换浏览顺序等，更新机型包括 <span class=\"hot-topic\" data-topic-logo=\"//pimg.ithome.com/products/2026/09/08/692bcdbe-047f-436b-860a-93f370069a1c.png?",
@@ -248,24 +301,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-xcmrn5",
-      "title": "经过用户反馈后谷歌改变计划 Gmail邮箱保留第三方地址发送邮件功能",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/156144.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-18T00:30:00.000Z",
-      "hot": 220,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2,
       "verified": true
     },
     {
@@ -1860,60 +1895,6 @@
       "expiresAt": null,
       "publishedAt": "2026-12-04T09:04:42.000Z",
       "hot": 211,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-b12xky",
-      "title": "5899 元起联想 ThinkBook 14/16 AI 笔记本开售，Wildcat Lake 处理器",
-      "desc": "<p data-vmark=\"8059\">IT之家 12 月 4 日消息，联想 ThinkBook 14/16 AI 办公本今日开售，提供多个配置可选，IT之家汇总如下：</p><h3 data-vmark=\"147a\">联想 ThinkBook 14 AI</h3><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"b59c\">酷睿 3 304、16G、512G、FHD 屏幕：5899 元，京东 PLUS 立减 110 元</p></li><li><p data-vmark=\"971f\">酷睿 5 320、16G、512G、2.5K 120H",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/037/037.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-04T08:04:03.000Z",
-      "hot": 198,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-xanx7n",
-      "title": "卡普空《怪物猎人：荒野》登陆任天堂 Switch 2，支持最多 4 人本地联机",
-      "desc": "<p data-vmark=\"72e6\">IT之家 12 月 4 日消息，卡普空旗下狩猎动作游戏《怪物猎人：荒野》今日正式登陆任天堂 Switch 2 平台，提供盒装版和数字下载版，支持简繁中文等多种语言。</p><p data-vmark=\"31b2\">《怪物猎人：荒野》最初于 2025 年 2 月登陆 PlayStation 5、Xbox Series X|S 和 PC 平台，此次推出 Switch 2 版本，进一步扩大了游戏的可玩平台范围，港区售价 298 港币，限时优惠 223 港币<span class=\"exch-money-value\">（IT之家注：现汇率约合 190 元人民币",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/036/985.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-04T07:33:43.000Z",
-      "hot": 220,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-tysrux",
-      "title": "麒麟 9030 Pro 芯片：华为 Mate80 Pro Max 风驰版 16+512G 8499 → 5499 元",
-      "desc": "<p data-vmark=\"c891\">华为 Mate80 Pro Max 风驰版今年 3 月开售，搭载隐藏式无感出风设计，16GB+512GB 版定价 8499 元。</p><p data-vmark=\"3285\">今日京东<strong>大部分地区</strong>支持政府补贴 500 元（本次国补限地区），折后 5499 元即可入手。</p><p data-vmark=\"1660\">学生用户再减 100 元，仅需 5399 元新低：</p><dir><a href=\"https://u.jd.com/ma2VRK7\" target=\"_blank\" data-wapurl=\"https",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/036/914.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-04T06:30:44.000Z",
-      "hot": 216,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
