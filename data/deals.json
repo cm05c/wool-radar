@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T23:53:30.762Z",
+  "updatedAt": "2026-12-19T05:01:28.866Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 30,
+    "fetched": 28,
     "linkVerified": true
   },
   "items": [
@@ -145,21 +145,110 @@
       "_score": 3
     },
     {
-      "id": "rss-pp6mdh",
-      "title": "CrossDesk 开源免费远程控制软件！UU 平替 (局域网直连/4K低延迟/自托管/AI)",
-      "desc": "最近网易 UU 远程正式宣布收费，和向日葵、AnyViewer、ToDesk 等走了一样的老路。虽然 UU 基础远程控制功能免费 (1080P/30帧免排队)，但很多人还是希望找个免费开源的平替。\n除了早前的 RustDesk，最近还有一款新生代的免费开源远程工具 CrossDesk，同样主打性能！跨平台支持手机和电脑，且特色还不少：支持局域网 IP 直连、支持浏览器远控、支持命令行控制、甚至还能把远程电脑交给 AI Agent 去操作。这些功能确实值得一看……\n「 前往查看原文.... 」异次元还有这些值得一看：省心易用！AnyViewer Pro (远程看看) - 免费手机电脑远程桌面控制",
-      "channel": "异次元",
-      "category": "白嫖",
+      "id": "rss-dhju6k",
+      "title": "[下载] 免费虚拟机软件VMware Workstation Pro 26H2版发布 增加更多系统支持",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
       "value": "",
-      "url": "https://www.iplaysoft.com/crossdesk.html",
+      "url": "https://www.landian.news/download/156292.html",
       "expiresAt": null,
-      "publishedAt": "2026-12-05T02:36:08.000Z",
-      "hot": 212,
+      "publishedAt": "2026-12-18T09:00:11.000Z",
+      "hot": 200,
       "tags": [
         "RSS",
-        "异次元软件·限免羊毛"
+        "蓝点网·科技资讯"
       ],
-      "_score": 4
+      "_score": 2
+    },
+    {
+      "id": "rss-xcmrn5",
+      "title": "经过用户反馈后谷歌改变计划 Gmail邮箱保留第三方地址发送邮件功能",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156144.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-18T00:30:00.000Z",
+      "hot": 220,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-d3hmxs",
+      "title": "Steam 喜加一：《模拟火车经典版》DLC《The Holiday Express》免费领，无需购买游戏本体也能游玩",
+      "desc": "<p data-vmark=\"478d\">IT之家 12 月 19 日消息，英国知名铁路模拟游戏开发商 Dovetail Games 推出圣诞节限时免费“喜加一”活动，原本需要付费购买的《模拟火车经典版（Train Simulator Classic）》DLC《The Holiday Express》现可免费开放领取。</p><p data-vmark=\"9ca7\">值得注意的是，<strong>虽然 Steam 商店页面将其标记为需要拥有游戏本体，但官方特别说明，该 DLC 无需购买游戏本体也能独立游玩</strong>。IT之家附游戏商品页（<a target=\"_blank\" href=",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/044/413.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-19T03:42:57.000Z",
+      "hot": 200,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-d2e1r2",
+      "title": "Steam 喜加一：《吸血鬼幸存者》开发商复古风格派对新作《Vampire Party》首发限免 48 小时",
+      "desc": "<p data-vmark=\"0fbe\">IT之家 12 月 19 日消息，《吸血鬼幸存者》开发商 poncle 于 12 月 18 日在 Steam 平台推出了最多支持 4 人同场游玩的 3D 派对游戏《Vampire Party》。<strong>该作国区原价 6 元，首发限免 48 小时</strong>，玩家可在北京时间 <strong>12 月 21 日零点前</strong>免费领取并永久保留。</p><p data-vmark=\"0d8d\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploa",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/044/411.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-19T03:30:46.000Z",
+      "hot": 200,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4,
+      "verified": true
+    },
+    {
+      "id": "rss-r7vi0",
+      "title": "IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元...",
+      "desc": "<p data-vmark=\"50a6\">“IT早报”时间，大家好，现在是 2026 年 12 月 19 日星期六，今天的重要科技资讯有：</p><h2 data-vmark=\"f2fa\">1. 123 云盘联合创始人致信用户：免费用户基础服务继续保留，在变化中寻找长久运营的平衡点</h2><p data-vmark=\"f9d6\">123 云盘联合创始人称，最近围绕套餐权益、免费流量和文件取回等问题，收到了大量用户意见。由于宣传引导不足，部分用户产生误解，担心无法取回私人文件，甚至认为 123 云盘背离了初心。>> <a href=\"https://www.ithome.com/1/044/1",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/044/361.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-18T23:39:50.000Z",
+      "hot": 214,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 5,
+      "verified": true
+    },
+    {
+      "id": "rss-vm88w",
+      "title": "亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围",
+      "desc": "<p data-vmark=\"fa51\">IT之家 12 月 19 日消息，亚马逊宣布与无人机配送企业 Zipline 达成合作协议，计划从 2027 年起在美国扩大无人机配送服务覆盖范围。</p><p data-vmark=\"ea34\">此次合作可以看作是为亚马逊的物流网络增加一家外部配送合作伙伴。亚马逊目前采用自营物流与第三方配送服务相结合的模式，Zipline 将负责处理指定站点符合条件的订单，为商品配送提供更多选择，减少对传统道路运输的依赖。</p><p style=\"text-align: center;\" data-vmark=\"4724\"><img src=\"https://im",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/044/369.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-19T00:15:31.000Z",
+      "hot": 218,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
     },
     {
       "id": "rss-4o6wy",
@@ -243,40 +332,6 @@
       "tags": [
         "RSS",
         "IT之家·资讯线报"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-dhju6k",
-      "title": "[下载] 免费虚拟机软件VMware Workstation Pro 26H2版发布 增加更多系统支持",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/download/156292.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-18T09:00:11.000Z",
-      "hot": 200,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-xcmrn5",
-      "title": "经过用户反馈后谷歌改变计划 Gmail邮箱保留第三方地址发送邮件功能",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/156144.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-18T00:30:00.000Z",
-      "hot": 220,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
       ],
       "_score": 2
     },
