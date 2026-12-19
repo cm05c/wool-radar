@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-19T05:01:28.866Z",
+  "updatedAt": "2026-12-19T10:43:31.839Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 28,
+    "fetched": 29,
     "linkVerified": true
   },
   "items": [
@@ -177,6 +177,96 @@
         "蓝点网·科技资讯"
       ],
       "_score": 2
+    },
+    {
+      "id": "rss-srmjqa",
+      "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
+      "desc": "<p data-vmark=\"8fca\">IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月 15 日正式上线后三天内累计下载 120 万次，<strong>日均用户 203.3 万人</strong>，活跃用户 63.1 万人。</p><p data-vmark=\"cae2\">报道称，作为该服务的特色公共功能，日均证书签发量为 15,032 份，KTX 车票预订量为 2,659 笔。</p><p data-vma",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/044/536.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-19T09:21:59.000Z",
+      "hot": 215,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-sb4pxg",
+      "title": "全系立减 1200+ 元：iPhone 18 Pro / Pro Max / Duo 京东 8758 元起",
+      "desc": "<p data-vmark=\"095d\">京东自营 iPhone 新品国补再降价，各款国补后均立减 1200+ 元，折后价格如下：</p><h2 data-vmark=\"5049\">iPhone 18 Pro Max</h2><dir><a href=\"https://u.jd.com/h1rrUmk\" target=\"_blank\" data-wapurl=\"https://u.jd.com/hGr0b8R\" data-iosurl=\"https://u.jd.com/hDr2ApO\" data-androidurl=\"https://u.jd.com/h1rSAID\" data-hosne",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/044/527.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-19T08:28:23.000Z",
+      "hot": 215,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-s9hc5d",
+      "title": "七工匠繁花 23mm T2.9 电影镜头发售：兼容 PL-Z/E/L/R，首发 2190 元",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 19 日消息，七工匠繁花系列 23mm T2.9 炸焦电影镜头于今日正式发售，首发价 2190 元。</p><p style=\"text-align: center;\" data-vmark=\"3878\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/aa9b099c-60fd-4eb8-877b-14878c144214.png\" w=\"1080\" h=\"1440\" data-weibo=\"0\" class=\"nowebp no-alt-img\" data-vma",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/044/524.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-19T08:19:14.000Z",
+      "hot": 215,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-ghjyny",
+      "title": "空中 Wi-Fi 免费用：国产大飞机新开沪澳航线，全球首架空地互联版 C919 执飞首航",
+      "desc": "<p data-vmark=\"fc43\">IT之家 12 月 19 日消息，据央视新闻报道，12 月 19 日，中国东航新开国产大飞机 C919“上海浦东 — 澳门”定期航线。首航航班 MU2007 由全球首架空地互联版 C919 客机执飞，这也标志着 C919 飞向澳门的第一条定期客运航线正式开通，国产大飞机 C919 实现港澳航点全覆盖。</p><p data-vmark=\"846c\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5d9e83a2-e911-409d",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/044/488.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-19T05:42:21.000Z",
+      "hot": 203,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-gh062l",
+      "title": "AOC“宙斯盾 Q27G4Z8”27 英寸显示器上架：2K 280Hz、支持“48 分区 AI 动态低蓝光”功能，1110 元",
+      "desc": "<p data-vmark=\"b420\">IT之家 12 月 19 日消息，AOC 现已在京东上架一款型号为“Q27G4Z8”的 27 英寸显示器，该机主打 2K 280Hz，定价为 1110 元，部分地区国补后低至 999 元。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/hagU52E\" target=\"_blank\" data-wapurl=\"https://u.jd.com/hGg5VJa\" data-iosurl=\"https://u.jd.com/h6g7f8a\" data-androidurl=\"https:",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/044/487.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-19T05:41:30.000Z",
+      "hot": 203,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
     },
     {
       "id": "rss-d3hmxs",
@@ -2002,23 +2092,6 @@
       ],
       "_score": 2,
       "verified": true
-    },
-    {
-      "id": "rss-bwm95y",
-      "title": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等",
-      "desc": "<p data-vmark=\"2179\">IT之家 12 月 5 日消息，千问 AI 眼镜官方微博 12 月 5 日宣布，千问 AI 眼镜 N1 系列开始推送 OTA 1.8.0 版本，官方称本次升级带来四大核心体验进阶，千问 AI 穿戴 App 同步更新至 1.15.0。</p><p style=\"text-align: center;\" data-vmark=\"566d\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d1eb305d-6906-45cd-a6b0-5fa26a5bd179.png\" w=\"690\" h=\"",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/037/503.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-05T09:51:17.000Z",
-      "hot": 198,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3
     }
   ]
 }
