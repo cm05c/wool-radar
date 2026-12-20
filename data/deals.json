@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-19T22:58:52.848Z",
+  "updatedAt": "2026-12-20T01:52:31.665Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 27,
+    "fetched": 26,
     "linkVerified": true
   },
   "items": [
@@ -162,40 +162,6 @@
       "_score": 5
     },
     {
-      "id": "rss-srmjqa",
-      "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
-      "desc": "<p data-vmark=\"8fca\">IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月 15 日正式上线后三天内累计下载 120 万次，<strong>日均用户 203.3 万人</strong>，活跃用户 63.1 万人。</p><p data-vmark=\"cae2\">报道称，作为该服务的特色公共功能，日均证书签发量为 15,032 份，KTX 车票预订量为 2,659 笔。</p><p data-vma",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/044/536.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-19T09:21:59.000Z",
-      "hot": 215,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-sb4pxg",
-      "title": "全系立减 1200+ 元：iPhone 18 Pro / Pro Max / Duo 京东 8758 元起",
-      "desc": "<p data-vmark=\"095d\">京东自营 iPhone 新品国补再降价，各款国补后均立减 1200+ 元，折后价格如下：</p><h2 data-vmark=\"5049\">iPhone 18 Pro Max</h2><dir><a href=\"https://u.jd.com/h1rrUmk\" target=\"_blank\" data-wapurl=\"https://u.jd.com/hGr0b8R\" data-iosurl=\"https://u.jd.com/hDr2ApO\" data-androidurl=\"https://u.jd.com/h1rSAID\" data-hosne",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/044/527.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-19T08:28:23.000Z",
-      "hot": 215,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3
-    },
-    {
       "id": "rss-dhju6k",
       "title": "[下载] 免费虚拟机软件VMware Workstation Pro 26H2版发布 增加更多系统支持",
       "desc": "",
@@ -228,6 +194,58 @@
         "蓝点网·科技资讯"
       ],
       "_score": 2
+    },
+    {
+      "id": "rss-q4az25",
+      "title": "外媒吐槽微软 Microsoft 365 Personal 订阅计划“涨价又缩水”，所谓“独家优惠价”实为两年前标准价",
+      "desc": "<p data-vmark=\"976b\">IT之家 12 月 20 日消息，外媒 Windows Latest 发文，认为微软 Microsoft 365 Personal 订阅计划近年来开始出现“涨价 + 缩水”趋势。</p><p data-vmark=\"a524\">尽管微软近期通过 Windows 11 系统向用户推送所谓 Microsoft 365 Personal“独家优惠”（Exclusive offer）首月 6.99 美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 46.9 元人民币）</span>订阅优惠，<strong>不过，这一价",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "50GB 流量",
+      "url": "https://www.ithome.com/1/044/669.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-20T01:30:24.000Z",
+      "hot": 213,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4,
+      "verified": true
+    },
+    {
+      "id": "rss-srmjqa",
+      "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
+      "desc": "<p data-vmark=\"8fca\">IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月 15 日正式上线后三天内累计下载 120 万次，<strong>日均用户 203.3 万人</strong>，活跃用户 63.1 万人。</p><p data-vmark=\"cae2\">报道称，作为该服务的特色公共功能，日均证书签发量为 15,032 份，KTX 车票预订量为 2,659 笔。</p><p data-vma",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/044/536.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-19T09:21:59.000Z",
+      "hot": 215,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-sb4pxg",
+      "title": "全系立减 1200+ 元：iPhone 18 Pro / Pro Max / Duo 京东 8758 元起",
+      "desc": "<p data-vmark=\"095d\">京东自营 iPhone 新品国补再降价，各款国补后均立减 1200+ 元，折后价格如下：</p><h2 data-vmark=\"5049\">iPhone 18 Pro Max</h2><dir><a href=\"https://u.jd.com/h1rrUmk\" target=\"_blank\" data-wapurl=\"https://u.jd.com/hGr0b8R\" data-iosurl=\"https://u.jd.com/hDr2ApO\" data-androidurl=\"https://u.jd.com/h1rSAID\" data-hosne",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/044/527.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-19T08:28:23.000Z",
+      "hot": 215,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
     },
     {
       "id": "rss-s9hc5d",
@@ -2064,42 +2082,6 @@
       "expiresAt": null,
       "publishedAt": "2026-12-06T03:59:52.000Z",
       "hot": 214,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-f7xlxb",
-      "title": "网友称自己华硕游戏本送修百思买后 4TB SSD 被调包为 1TB，已向警方报案维权",
-      "desc": "<p data-vmark=\"05f4\">IT之家 12 月 6 日消息，据外媒 Tom’s Hardware 报道，一名 Reddit 用户 Zeddexs 近日发帖称，他于 11 月 11 日将自己的 2025 款华硕 ROG Zephyrus G16 游戏本送往百思买（Best Buy）进行保修维修后，机身内一块 4TB 三星 M.2 SSD 不翼而飞。</p><p data-vmark=\"b0c2\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/bff66140-",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/037/573.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-05T23:32:51.000Z",
-      "hot": 202,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-f7dtby",
-      "title": "IT早报 1206：英伟达 CEO 黄仁勋将再赴国会作证；CR450 动车组完成设计定型；比特币创 3 年来最低价格；英特尔确认多代 CPU 存在超线程硬件缺陷...",
-      "desc": "<p data-vmark=\"7078\">“IT早报”时间，大家好，现在是 2026 年 12 月 6 日星期日，今天的重要科技资讯有：</p><h2 data-vmark=\"eef3\">1. 路透社：英伟达 CEO 黄仁勋 12 月 10 日将再赴国会作证</h2><p data-vmark=\"4a9a\">路透社 12 月 5 日发布博文，报道称英伟达首席执行官黄仁勋将于 12 月 10 日出席美国众议院情报委员会举行的闭门听证会。>> <a href=\"https://www.ithome.com/1/037/375.htm\" target=\"_blank\">查看详情</a></p><p ",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/037/572.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-05T23:21:26.000Z",
-      "hot": 202,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
