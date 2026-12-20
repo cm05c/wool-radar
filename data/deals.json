@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:49:14.200Z",
+  "updatedAt": "2026-12-20T22:19:35.737Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -111,6 +111,23 @@
       "_score": 2
     },
     {
+      "id": "rss-25zzun",
+      "title": "Epic 喜加一：《Graveyard Keeper》游戏免费领取",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 21 日消息，Epic 今日送出的游戏是《Graveyard Keeper》，<strong>限免截至 12 月 22 日 0:00</strong>。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/graveyard-keeper-fa5116\">《Graveyard Keeper》</a></p><blockquote><p data-vmark=\"0002\">建造并经营一座中世纪墓园，直面道德困境，做出值得商榷的决定。</p>",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/044/841.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-20T16:05:09.000Z",
+      "hot": 150,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4
+    },
+    {
       "id": "rss-do2fe",
       "title": "OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年",
       "desc": "<p data-vmark=\"914d\">IT之家 12 月 20 日消息，当地时间 12 月 20 日，据金融时报报道，由于亏损和支出不断膨胀，OpenAI 正面临更严苛的融资条件。</p><p data-vmark=\"830d\">OpenAI 计划到 2030 年在芯片、算力和基础设施方面投入 6,000 亿美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 4.03 万亿元人民币）</span>。截至 9 月底，其资产负债表上的现金及现金等价物约为 1,300 亿美元<span class=\"exch-money-value \">（现汇率约合 8",
@@ -177,24 +194,6 @@
         "蓝点网·科技资讯"
       ],
       "_score": 2
-    },
-    {
-      "id": "rss-25zzun",
-      "title": "Epic 喜加一：《Graveyard Keeper》游戏免费领取",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 21 日消息，Epic 今日送出的游戏是《Graveyard Keeper》，<strong>限免截至 12 月 22 日 0:00</strong>。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/graveyard-keeper-fa5116\">《Graveyard Keeper》</a></p><blockquote><p data-vmark=\"0002\">建造并经营一座中世纪墓园，直面道德困境，做出值得商榷的决定。</p>",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/044/841.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-20T16:05:09.000Z",
-      "hot": 150,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4,
-      "verified": true
     },
     {
       "id": "rss-q4az25",
