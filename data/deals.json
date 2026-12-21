@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21T01:32:49.637Z",
+  "updatedAt": "2026-12-21T07:53:59.081Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 25,
+    "fetched": 24,
     "linkVerified": true
   },
   "items": [
@@ -111,23 +111,6 @@
       "_score": 2
     },
     {
-      "id": "rss-25zzun",
-      "title": "Epic 喜加一：《Graveyard Keeper》游戏免费领取",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 21 日消息，Epic 今日送出的游戏是《Graveyard Keeper》，<strong>限免截至 12 月 22 日 0:00</strong>。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/graveyard-keeper-fa5116\">《Graveyard Keeper》</a></p><blockquote><p data-vmark=\"0002\">建造并经营一座中世纪墓园，直面道德困境，做出值得商榷的决定。</p>",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/044/841.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-20T16:05:09.000Z",
-      "hot": 150,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4
-    },
-    {
       "id": "rss-9yfv5",
       "title": "免费试用不消耗额度：ChatGPT Skydive电脑操作现已支持Plus订阅 每周1小时",
       "desc": "",
@@ -143,6 +126,77 @@
         "蓝点网·科技资讯"
       ],
       "_score": 2
+    },
+    {
+      "id": "rss-9ppegu",
+      "title": "华为鸿蒙智能手表小艺 Work 官宣上线：工作自动跑起来，支持任务实时推送",
+      "desc": "<p data-vmark=\"9701\">IT之家 12 月 21 日消息，华为终端云服务今日宣布，<strong>小艺 Work Beta 上线鸿蒙智能手表</strong>，支持抬腕工作任务自动跑起来、多设备任务同步、办公接力，任务状态也能实时推送。支持机型如下：</p><blockquote><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"3986\">HUAWEI WATCH 5 系列</p></li><li><p data-vmark=\"9033\">HUAWEI WATCH 6 系列</p></li><li><",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/045/102.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-21T07:31:59.000Z",
+      "hot": 157,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-4z8ock",
+      "title": "小米 REDMI K90 刷入 iOS 26 系统最新进展公开：隔空投送、录屏已正常，《原神》可启动",
+      "desc": "<p data-vmark=\"ddf9\">IT之家 12 月 21 日消息，B站 UP 主“iiiiol”在 19 日最新分享了小米 REDMI K90 刷入 iOS 26 系统的进展。</p><p style=\"text-align: center;\" data-vmark=\"5f94\"><iframe src=\"https://player.bilibili.com/player.html?bvid=BV1mjU7zNETp&amp;autoplay=0&amp;page=1\" class=\"ithome_video bilibili\" frameborder=\"no\" width=\"10",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/045/001.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-21T06:13:31.000Z",
+      "hot": 152,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-ezv69z",
+      "title": "买 TCL 电视送爱奇艺“终身会员”结果 12 年失效，客服称电视超出“安全使用期限”",
+      "desc": "<p data-vmark=\"d12f\">IT之家 12 月 21 日消息，据中国消费者杂志今日报道，有消费者向《中国消费者》投诉平台反映，其购买的电视机尚能正常使用，<strong>配套的视频会员权益却被以超出“安全使用期”为由终止</strong>。</p><p data-vmark=\"2b90\">报道称，2026 年 10 月的一天，许先生像往常一样打开家里的 TCL 电视观看爱奇艺平台视频时，发现陪伴了自己 12 年的“终身会员”再次失效了。他随即与 TCL 厂家沟通，但沟通无果，许先生认为自己的权益受到了损害。</p><p data-vmark=\"b6a8\">许先生于 2014 年国",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/044/904.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-21T02:30:52.000Z",
+      "hot": 201,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-25zzun",
+      "title": "Epic 喜加一：《Graveyard Keeper》游戏免费领取",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 21 日消息，Epic 今日送出的游戏是《Graveyard Keeper》，<strong>限免截至 12 月 22 日 0:00</strong>。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/graveyard-keeper-fa5116\">《Graveyard Keeper》</a></p><blockquote><p data-vmark=\"0002\">建造并经营一座中世纪墓园，直面道德困境，做出值得商榷的决定。</p>",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/044/841.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-20T16:05:09.000Z",
+      "hot": 150,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4
     },
     {
       "id": "rss-dhju6k",
@@ -1802,23 +1856,6 @@
       "verified": true
     },
     {
-      "id": "rss-so2c4w",
-      "title": "谷歌免费证书颁发机构GTS暂停ECDSA证书签发 P-256中间证书将在90天内吊销",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/155296.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-07T07:30:00.000Z",
-      "hot": 215,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2
-    },
-    {
       "id": "rss-tvmg3d",
       "title": "Steam 喜加一：铁路模拟驾驶游戏《铁道日本！限定特別版 for ZUIKI MasConPRO》下架前免费领",
       "desc": "<p data-vmark=\"4227\">IT之家 12 月 8 日消息，开发商 Sonic Powered 宣布旗下铁路模拟游戏《铁道日本！ZUIKI MasConPRO 限定特别版》将于 12 月 11 日从 Steam 商店下架，玩家可以在下架前免费领取，IT之家附领取地址（<a href=\"https://store.steampowered.com/app/4535450/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B",
@@ -1960,78 +1997,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 11,
-      "verified": true
-    },
-    {
-      "id": "rss-jurpry",
-      "title": "李开复：中国 AI 将以压倒性低价普及",
-      "desc": "<p data-vmark=\"2f89\">IT之家 12 月 7 日消息，据日经中文网今天报道，零一万物 CEO 李开复最近谈到中美 AI 竞争时表示，美国的 AI 战略就像是苹果 iPhone，中国就如同谷歌的 Android。</p><p data-vmark=\"8fcc\">IT之家从原报道获悉，李开复表示，“美国 AI 或许会像 iPhone 一样，以高利润率创造巨额利润；<strong>而中国 AI 则会像 Android 终端一样</strong>，<strong>凭借庞大的市场实现普及</strong>。”他认为，中国 AI 以规模为优势降低成本，其应用将不断扩大。</p><p d",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/038/014.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-07T07:24:02.000Z",
-      "hot": 206,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-1kkl7w",
-      "title": "1699 → 841 元：华为智能眼镜 2 国补直降，支持 AI 语音助手 + 双耳立体声 + 手势控制",
-      "desc": "<p data-vmark=\"1397\">华为智能眼镜 2 于 2023 年上市（至今无系列迭代新款），扬声器镜腿较上代更纤细，配备同向双振膜澎湃单元。</p><p data-vmark=\"81dc\">各款售价如下（京东配镜服务低至 1 元）：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"2390\"><strong>无框光学镜 / 飞行员光学镜 / 方形半框光学镜</strong>首发价 1699 元，今日 841 元。</p></li><li><p data-vmark=\"a1e7\"><strong>钛空光学镜 / 圆框光学镜<",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/037/949.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-07T06:07:23.000Z",
-      "hot": 149,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-jwf3k1",
-      "title": "梅赛德斯-奔驰推送 MB.OS 2.0.0 OTA，“车位到车位”辅助驾驶上车",
-      "desc": "<p data-vmark=\"b687\">IT之家 12 月 7 日消息，梅赛德斯-奔驰今日发布 <span class=\"link-text-start-with-http\">MB.OS</span> 2.0.0，多项功能进阶覆盖辅助驾驶与智能座舱两大核心领域。</p><p data-vmark=\"4f36\"><span class=\"link-text-start-with-http\">MB.OS</span> 2.0.0 现已率先面向<strong>全新纯电 GLC、纯电 CLA</strong> 开启 OTA 推送，实现世界模型上车，成为 Momenta 合作伙伴中首个量产交付“车位到",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/038/011.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-07T07:21:00.000Z",
-      "hot": 206,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-bae6e6",
-      "title": "荣耀推出 HONOR Life 便携式冲牙器 HKC1：提供 3 款喷头、续航达 140 天，260 元（国补后 199 元）",
-      "desc": "<p data-vmark=\"f4f3\">IT之家 12 月 7 日消息，荣耀现已在京东上架 HONOR Life 便携式冲牙器，定价为 260 元，部分地区国补后低至 199 元。</p><dir><a href=\"https://u.jd.com/maWnpeY\" target=\"_blank\" data-wapurl=\"https://u.jd.com/m6WZoDu\" data-iosurl=\"https://u.jd.com/mrWjTaO\" data-androidurl=\"https://u.jd.com/mgWJ612\" data-hosnexturl=\"https://u.j",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/037/884.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-07T03:17:27.000Z",
-      "hot": 198,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
       "verified": true
     }
   ]
