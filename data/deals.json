@@ -1,13 +1,47 @@
 {
-  "updatedAt": "2026-12-21T17:52:29.162Z",
+  "updatedAt": "2026-12-22T00:28:14.368Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 24,
+    "fetched": 25,
     "linkVerified": true
   },
   "items": [
+    {
+      "id": "rss-e7pkos",
+      "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "免费领",
+      "url": "https://www.appinn.com/idyoma/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-21T14:40:52.000Z",
+      "hot": 201,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 4
+    },
+    {
+      "id": "rss-mugkv",
+      "title": "免费虚拟机 VMware Workstation / Fusion Pro 26H2 发布｜附下载",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.appinn.com/vmware-workstation-pro-26h2-and-vmware-fusion-pro-26h2/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-21T09:22:05.000Z",
+      "hot": 209,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 2
+    },
     {
       "id": "rss-cgh61c",
       "title": "圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】",
@@ -26,6 +60,23 @@
       "_score": 4
     },
     {
+      "id": "rss-nwwa6k",
+      "title": "VMware Workstation Pro 26H2 - 最新免费虚拟机软件专业版 (中文汉化版 / 免激活)",
+      "desc": "虚拟机软件可让你在不重启电脑的情况下，在一个操作系统上同时运行多个不同的系统，譬如在 Win11 上同时运行 Ubuntu 与 Win7，用户可用于各种开发、测试或运行不同平台的软件。\nVMware Workstation Pro 26H2 中文专业版是官方免费的 Windows 虚拟机软件，同时也提供 Mac 版和 Linux！新版支持 Windows 11，支持 USB 3.1、蓝牙、支持容器、兼容 Hyper-V，支持 DirectX 11 和 OpenGL 4.3 加速，3D 游戏性能大幅提高，是测试软件和安装多系统的神器……\n「 前往查看原文.... 」异次元还有这些值得一看：Vir",
+      "channel": "异次元",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.iplaysoft.com/vmware-workstation.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-21T14:40:14.000Z",
+      "hot": 210,
+      "tags": [
+        "RSS",
+        "异次元软件·限免羊毛"
+      ],
+      "_score": 3
+    },
+    {
       "id": "rss-4935z2",
       "title": "免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖",
       "desc": "最近 AI Agent 智能体应用的赛道真的是越来越卷，各个 AI 大厂都推出自家的智能体工具来疯狂争夺办公、开发、设计等领域的生产力用户。\n阿里终于也把「千问办公」推上台前，并放了个大招：新用户安装【桌面端】随意跑一个任务，即可免费领取一个月会员！随便白嫖！不用拉好友、不用看广告、不用绑卡。还内置了 Qwen 和 DeepSeek 等模型，对 Token 额度不足用户来说，简直是雪里送炭，咱先薅为敬了……\n「 前往查看原文.... 」异次元还有这些值得一看：腾讯 WorkBuddy 免费白嫖 DeepSeek 新模型 (国产 Codex / Claude Code 替代)DeepSeek H",
@@ -41,6 +92,23 @@
         "异次元软件·限免羊毛"
       ],
       "_score": 10
+    },
+    {
+      "id": "rss-6ifs2f",
+      "title": "VMWare Fusion Pro 26H2 - 最新苹果 Mac 免费虚拟机 (支持M芯片 / Win11 ARM)",
+      "desc": "使用苹果 Mac 电脑不可避免都会遇到一些软件、硬件只能在 Windows 下使用 (如网银/行业软件/仅能兼容 IE 的网站、无 Mac 驱动的硬件等)，因此在 Mac 上安装 Win 是很有必要的。\n曾经我们可用 BootCamp 安装双系统，但如今只能使用虚拟机安装。VMWare Fusion Pro 26H1 是 Mac 下优秀高性能的虚拟机软件 (同类有 Parallels Desktop)，完美兼容最新的 macOS 和苹果 M 系列芯片，能无需重启，直接在 Mac 下同时运行 Windows 11、Linux 等多款系统……\n「 前往查看原文.... 」异次元还有这些值得一看：最",
+      "channel": "异次元",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.iplaysoft.com/vmware-fusion.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-18T20:00:13.000Z",
+      "hot": 154,
+      "tags": [
+        "RSS",
+        "异次元软件·限免羊毛"
+      ],
+      "_score": 2
     },
     {
       "id": "rss-usbcit",
@@ -111,6 +179,23 @@
       "_score": 2
     },
     {
+      "id": "rss-gqz02k",
+      "title": "Epic 喜加一：《我地麻》游戏免费领取",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 22 日消息，Epic 今日送出的游戏是《Demonic Mahjong（我在地府打麻将、我地麻）》，<strong>限免截至 12 月 23 日 0:00</strong>。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/demonic-mahjong-b2778d\">《我在地府打麻将》</a></p><p data-vmark=\"f92f\" style=\"text-align: center;\"><img src=\"https:",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/045/416.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-21T16:05:23.000Z",
+      "hot": 203,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4
+    },
+    {
       "id": "rss-9yfv5",
       "title": "免费试用不消耗额度：ChatGPT Skydive电脑操作现已支持Plus订阅 每周1小时",
       "desc": "",
@@ -128,93 +213,21 @@
       "_score": 2
     },
     {
-      "id": "rss-nwwa6k",
-      "title": "VMware Workstation Pro 26H2 - 最新免费虚拟机软件专业版 (中文汉化版 / 免激活)",
-      "desc": "虚拟机软件可让你在不重启电脑的情况下，在一个操作系统上同时运行多个不同的系统，譬如在 Win11 上同时运行 Ubuntu 与 Win7，用户可用于各种开发、测试或运行不同平台的软件。\nVMware Workstation Pro 26H2 中文专业版是官方免费的 Windows 虚拟机软件，同时也提供 Mac 版和 Linux！新版支持 Windows 11，支持 USB 3.1、蓝牙、支持容器、兼容 Hyper-V，支持 DirectX 11 和 OpenGL 4.3 加速，3D 游戏性能大幅提高，是测试软件和安装多系统的神器……\n「 前往查看原文.... 」异次元还有这些值得一看：Vir",
-      "channel": "异次元",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.iplaysoft.com/vmware-workstation.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-21T14:40:14.000Z",
-      "hot": 210,
-      "tags": [
-        "RSS",
-        "异次元软件·限免羊毛"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-6ifs2f",
-      "title": "VMWare Fusion Pro 26H2 - 最新苹果 Mac 免费虚拟机 (支持M芯片 / Win11 ARM)",
-      "desc": "使用苹果 Mac 电脑不可避免都会遇到一些软件、硬件只能在 Windows 下使用 (如网银/行业软件/仅能兼容 IE 的网站、无 Mac 驱动的硬件等)，因此在 Mac 上安装 Win 是很有必要的。\n曾经我们可用 BootCamp 安装双系统，但如今只能使用虚拟机安装。VMWare Fusion Pro 26H1 是 Mac 下优秀高性能的虚拟机软件 (同类有 Parallels Desktop)，完美兼容最新的 macOS 和苹果 M 系列芯片，能无需重启，直接在 Mac 下同时运行 Windows 11、Linux 等多款系统……\n「 前往查看原文.... 」异次元还有这些值得一看：最",
-      "channel": "异次元",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.iplaysoft.com/vmware-fusion.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-18T20:00:13.000Z",
-      "hot": 154,
-      "tags": [
-        "RSS",
-        "异次元软件·限免羊毛"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-e7pkos",
-      "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "免费领",
-      "url": "https://www.appinn.com/idyoma/",
-      "expiresAt": null,
-      "publishedAt": "2026-12-21T14:40:52.000Z",
-      "hot": 201,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 4,
-      "verified": true
-    },
-    {
-      "id": "rss-mugkv",
-      "title": "免费虚拟机 VMware Workstation / Fusion Pro 26H2 发布｜附下载",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.appinn.com/vmware-workstation-pro-26h2-and-vmware-fusion-pro-26h2/",
-      "expiresAt": null,
-      "publishedAt": "2026-12-21T09:22:05.000Z",
-      "hot": 209,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-gqz02k",
-      "title": "Epic 喜加一：《我地麻》游戏免费领取",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 22 日消息，Epic 今日送出的游戏是《Demonic Mahjong（我在地府打麻将、我地麻）》，<strong>限免截至 12 月 23 日 0:00</strong>。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/demonic-mahjong-b2778d\">《我在地府打麻将》</a></p><p data-vmark=\"f92f\" style=\"text-align: center;\"><img src=\"https:",
+      "id": "rss-frs63g",
+      "title": "马斯克和 SpaceX 开始向 920 万名美国儿童赠送股票，总价值约 28 亿美元",
+      "desc": "<p data-vmark=\"3138\">IT之家 12 月 22 日消息，据路透社报道，埃隆 · 马斯克（Elon Musk）及其旗下的 SpaceX 公司当地时间周一开始向 920 万名美国儿童的投资账户发放总价值约 28 亿美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 187.84 亿元人民币）</span>的股票。</p><p style=\"text-align: center;\" data-vmark=\"0ff3\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/6/50cd1",
       "channel": "IT之家",
       "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/045/416.htm",
+      "value": "",
+      "url": "https://www.ithome.com/1/045/438.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-21T16:05:23.000Z",
-      "hot": 203,
+      "publishedAt": "2026-12-21T23:53:50.000Z",
+      "hot": 202,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
       ],
-      "_score": 4,
+      "_score": 2,
       "verified": true
     },
     {
