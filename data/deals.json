@@ -1,13 +1,30 @@
 {
-  "updatedAt": "2026-12-22T07:01:24.955Z",
+  "updatedAt": "2026-12-22T14:57:34.018Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 28,
+    "fetched": 25,
     "linkVerified": true
   },
   "items": [
+    {
+      "id": "rss-py6xiu",
+      "title": "谷歌 Antigravity 手机版正式发布，免费用户也能用",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.appinn.com/antigravity-mobile-app/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-22T03:06:03.000Z",
+      "hot": 212,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 2
+    },
     {
       "id": "rss-e7pkos",
       "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领",
@@ -162,21 +179,55 @@
       "_score": 2
     },
     {
-      "id": "rss-py6xiu",
-      "title": "谷歌 Antigravity 手机版正式发布，免费用户也能用",
+      "id": "rss-4nlze8",
+      "title": "免费福利：Claude推出节日2x额度 即日起到1月4日用量翻倍 老用户还能免费重置1次",
       "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
+      "channel": "蓝点网",
+      "category": "资讯",
       "value": "",
-      "url": "https://www.appinn.com/antigravity-mobile-app/",
+      "url": "https://www.landian.news/archives/156451.html",
       "expiresAt": null,
-      "publishedAt": "2026-12-22T03:06:03.000Z",
-      "hot": 212,
+      "publishedAt": "2026-12-22T06:00:00.000Z",
+      "hot": 152,
       "tags": [
         "RSS",
-        "小众软件·限免频道"
+        "蓝点网·科技资讯"
       ],
-      "_score": 2,
+      "_score": 4
+    },
+    {
+      "id": "rss-hdck7v",
+      "title": "大肥鱼网页版和移动端将推出付费功能！DS免费额度用尽后可付费使用",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156319.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-22T00:30:00.000Z",
+      "hot": 204,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-ck4bq7",
+      "title": "索尼 PSN 商店开启“假日优惠”游戏促销，《羊蹄山之魂》首次打折到手价 403.28 港币",
+      "desc": "<p data-vmark=\"5eeb\">IT之家 12 月 22 日消息，索尼 PSN 港服现已开启“假日优惠”游戏促销活动，本次活动将于 1 月 20 日结束，IT之家附游戏促销活动页（<a href=\"https://store.playstation.com/zh-hans-hk/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/df5c14f5-e4cd-11f1-acfb-7aaf57713233\" target=\"_blank\"><span class=\"link-text-start-with-http\">https://store.plays",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "5 折",
+      "url": "https://www.ithome.com/1/045/952.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-22T14:05:19.000Z",
+      "hot": 199,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
       "verified": true
     },
     {
@@ -249,42 +300,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 4,
-      "verified": true
-    },
-    {
-      "id": "rss-4nlze8",
-      "title": "免费福利：Claude推出节日2x额度 即日起到1月4日用量翻倍 老用户还能免费重置1次",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/156451.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-22T06:00:00.000Z",
-      "hot": 152,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 4,
-      "verified": true
-    },
-    {
-      "id": "rss-hdck7v",
-      "title": "大肥鱼网页版和移动端将推出付费功能！DS免费额度用尽后可付费使用",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/156319.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-22T00:30:00.000Z",
-      "hot": 204,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2,
       "verified": true
     },
     {
@@ -2048,60 +2063,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-tvmg3d",
-      "title": "Steam 喜加一：铁路模拟驾驶游戏《铁道日本！限定特別版 for ZUIKI MasConPRO》下架前免费领",
-      "desc": "<p data-vmark=\"4227\">IT之家 12 月 8 日消息，开发商 Sonic Powered 宣布旗下铁路模拟游戏《铁道日本！ZUIKI MasConPRO 限定特别版》将于 12 月 11 日从 Steam 商店下架，玩家可以在下架前免费领取，IT之家附领取地址（<a href=\"https://store.steampowered.com/app/4535450/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/038/910.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-08T13:38:38.000Z",
-      "hot": 216,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-uc49w7",
-      "title": "Epic 喜加一：科幻沙盒射击游戏《Julai》免费领",
-      "desc": "<p data-vmark=\"417e\">IT之家 12 月 8 日消息，由独立开发者 LKnarrative 制作的科幻沙盒射击游戏《Julai》目前正在 Epic 商城开启限时免费领取“喜加一”活动。</p><p data-vmark=\"097c\">需要注意的是，本次限免并非 Epic 官方活动，而是由开发团队自行发起的特别促销，限免将于 12 月 15 日结束，IT之家附游戏商品页（<a href=\"https://store.epicgames.com/p/julai-03ca17\" target=\"_blank\"><span class=\"link-text-start-with-h",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/038/901.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-08T13:13:10.000Z",
-      "hot": 217,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4,
-      "verified": true
-    },
-    {
-      "id": "rss-rgty87",
-      "title": "iPhone 17 京东 4991 元，12.12 自营 PLUS 补贴后再破五千",
-      "desc": "<p data-vmark=\"c35b\">iPhone 17 手机 256G 版官网售价 6799 元，今日京东联通自营直降至 5071 元。</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"ef0f\">PLUS 会员 20:00 可 2 积分抢兑 800-80 元券：<a href=\"https://u.jd.com/mglFmUZ\" target=\"_blank\" data-wapurl=\"https://u.jd.com/m1lEvHn\" data-iosurl=\"https://u.jd.com/mGlU4go\" data-a",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/038/833.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-08T10:46:56.000Z",
-      "hot": 214,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 7,
       "verified": true
     }
   ]
