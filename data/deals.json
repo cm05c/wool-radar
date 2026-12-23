@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T15:45:25.099Z",
+  "updatedAt": "2026-12-23T21:17:52.490Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 26,
+    "fetched": 27,
     "linkVerified": true
   },
   "items": [
@@ -162,21 +162,55 @@
       "_score": 3
     },
     {
-      "id": "rss-ip65ow",
-      "title": "QQ 音乐简洁版 - 腾讯终于良心一回！(无开屏广告/移除臃肿功能)",
-      "desc": "现在很多音乐 App，包括 QQ 音乐，打开后根本不像个播放器，反而像个臃肿大杂烩：直播、商城、社区、活动入口一层接一层。你只想纯粹地听首歌，但无时不刻不被其他东西干扰。\n\nQQ 音乐 VIP 会员优惠\n网易云音乐 VIP 会员优惠\n如果你早就受够了这种臃肿体验，最近有个好消息：真正的「QQ 音乐简洁…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
-      "channel": "异次元",
-      "category": "白嫖",
+      "id": "rss-slq03i",
+      "title": "达美乐再次拿索尼开涮：今年圣诞节，或许可以给 PlayStation 送一份数字版披萨",
+      "desc": "<p data-vmark=\"aff8\">IT之家 12 月 23 日消息，达美乐英国前天在 X 平台发文，再度调侃索尼 PlayStation 停产实体光盘的计划：“<strong>今年圣诞节</strong>，<strong>或许可以给 PlayStation 送一份数字版披萨</strong>。”</p><p style=\"text-align: center;\" data-vmark=\"85ff\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/89b6bd50-e988-4495-baa8-b2884718ce83.p",
+      "channel": "IT之家",
+      "category": "资讯",
       "value": "",
-      "url": "https://www.iplaysoft.com/p/qqmusic-lite",
+      "url": "https://www.ithome.com/1/046/589.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-09T15:53:01.000Z",
-      "hot": 205,
+      "publishedAt": "2026-12-23T14:30:52.000Z",
+      "hot": 215,
       "tags": [
         "RSS",
-        "异次元软件·限免羊毛"
+        "IT之家·资讯线报"
       ],
-      "_score": 2
+      "_score": 3
+    },
+    {
+      "id": "rss-t6m6n8",
+      "title": "又一国产手机厂商推出输入法应用：荣耀灰度推送 YOYO 输入法，支持智感握姿功能",
+      "desc": "<p data-vmark=\"467c\">IT之家 12 月 23 日消息，继华为、vivo、小米后，又一国产手机厂商推出输入法应用。目前，荣耀已开启 YOYO 输入法的灰度推送。从图标来看，<strong>这款输入法主打的是语音输入功能</strong>。</p><p style=\"text-align: center;\" data-vmark=\"1d2a\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ea86109d-b863-41b2-a28f-c8ebf440fca8.jpg?x-bce-process=image/",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/046/572.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-23T13:25:49.000Z",
+      "hot": 216,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
+    },
+    {
+      "id": "rss-viqpfh",
+      "title": "领克 LYNK OS N 2.5.0 开启推送，语音助手新增方言口音的普通话识别",
+      "desc": "<p data-vmark=\"f853\">IT之家 12 月 23 日消息，领克汽车今日宣布，LYNK OS N 2.5.0 开启推送。</p><p style=\"text-align: center;\" data-vmark=\"d8fd\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/78cec2fc-e1e9-4457-b261-0fec8254a5e6.jpg\" w=\"1080\" h=\"1339\" data-vmark=\"b50e\" data-mpos=\"2,0\" data-weibo=\"0\" data-marks=\"1",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/046/524.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-23T11:13:15.000Z",
+      "hot": 218,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
     },
     {
       "id": "rss-ce0ess",
@@ -196,57 +230,21 @@
       "_score": 2
     },
     {
-      "id": "rss-slq03i",
-      "title": "达美乐再次拿索尼开涮：今年圣诞节，或许可以给 PlayStation 送一份数字版披萨",
-      "desc": "<p data-vmark=\"aff8\">IT之家 12 月 23 日消息，达美乐英国前天在 X 平台发文，再度调侃索尼 PlayStation 停产实体光盘的计划：“<strong>今年圣诞节</strong>，<strong>或许可以给 PlayStation 送一份数字版披萨</strong>。”</p><p style=\"text-align: center;\" data-vmark=\"85ff\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/89b6bd50-e988-4495-baa8-b2884718ce83.p",
+      "id": "rss-hrvveh",
+      "title": "Epic 喜加一：《Fortune Seller》游戏免费领取",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 24 日消息，Epic 今日送出的游戏是《Fortune Seller》，<strong>限免截至 12 月 25 日 0:00</strong>。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/fortune-seller-218103\">《Fortune Seller》</a></p><p style=\"text-align: center;\" data-vmark=\"efe3\"><img src=\"https://img.it",
       "channel": "IT之家",
       "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/046/589.htm",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/046/605.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-23T14:30:52.000Z",
-      "hot": 215,
+      "publishedAt": "2026-12-23T16:05:22.000Z",
+      "hot": 204,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
       ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-t6m6n8",
-      "title": "又一国产手机厂商推出输入法应用：荣耀灰度推送 YOYO 输入法，支持智感握姿功能",
-      "desc": "<p data-vmark=\"467c\">IT之家 12 月 23 日消息，继华为、vivo、小米后，又一国产手机厂商推出输入法应用。目前，荣耀已开启 YOYO 输入法的灰度推送。从图标来看，<strong>这款输入法主打的是语音输入功能</strong>。</p><p style=\"text-align: center;\" data-vmark=\"1d2a\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ea86109d-b863-41b2-a28f-c8ebf440fca8.jpg?x-bce-process=image/",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/046/572.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-23T13:25:49.000Z",
-      "hot": 216,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-viqpfh",
-      "title": "领克 LYNK OS N 2.5.0 开启推送，语音助手新增方言口音的普通话识别",
-      "desc": "<p data-vmark=\"f853\">IT之家 12 月 23 日消息，领克汽车今日宣布，LYNK OS N 2.5.0 开启推送。</p><p style=\"text-align: center;\" data-vmark=\"d8fd\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/78cec2fc-e1e9-4457-b261-0fec8254a5e6.jpg\" w=\"1080\" h=\"1339\" data-vmark=\"b50e\" data-mpos=\"2,0\" data-weibo=\"0\" data-marks=\"1",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/046/524.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-23T11:13:15.000Z",
-      "hot": 218,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
+      "_score": 4,
       "verified": true
     },
     {
