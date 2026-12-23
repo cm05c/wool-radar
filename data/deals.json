@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T07:50:16.289Z",
+  "updatedAt": "2026-12-23T15:45:25.099Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 28,
+    "fetched": 26,
     "linkVerified": true
   },
   "items": [
@@ -179,6 +179,77 @@
       "_score": 2
     },
     {
+      "id": "rss-ce0ess",
+      "title": "Grok Bot推出假期福利：即日起至1月4日 每周使用限额翻倍(至2x)",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156466.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-23T04:10:25.000Z",
+      "hot": 199,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-slq03i",
+      "title": "达美乐再次拿索尼开涮：今年圣诞节，或许可以给 PlayStation 送一份数字版披萨",
+      "desc": "<p data-vmark=\"aff8\">IT之家 12 月 23 日消息，达美乐英国前天在 X 平台发文，再度调侃索尼 PlayStation 停产实体光盘的计划：“<strong>今年圣诞节</strong>，<strong>或许可以给 PlayStation 送一份数字版披萨</strong>。”</p><p style=\"text-align: center;\" data-vmark=\"85ff\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/89b6bd50-e988-4495-baa8-b2884718ce83.p",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/046/589.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-23T14:30:52.000Z",
+      "hot": 215,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-t6m6n8",
+      "title": "又一国产手机厂商推出输入法应用：荣耀灰度推送 YOYO 输入法，支持智感握姿功能",
+      "desc": "<p data-vmark=\"467c\">IT之家 12 月 23 日消息，继华为、vivo、小米后，又一国产手机厂商推出输入法应用。目前，荣耀已开启 YOYO 输入法的灰度推送。从图标来看，<strong>这款输入法主打的是语音输入功能</strong>。</p><p style=\"text-align: center;\" data-vmark=\"1d2a\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ea86109d-b863-41b2-a28f-c8ebf440fca8.jpg?x-bce-process=image/",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/046/572.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-23T13:25:49.000Z",
+      "hot": 216,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-viqpfh",
+      "title": "领克 LYNK OS N 2.5.0 开启推送，语音助手新增方言口音的普通话识别",
+      "desc": "<p data-vmark=\"f853\">IT之家 12 月 23 日消息，领克汽车今日宣布，LYNK OS N 2.5.0 开启推送。</p><p style=\"text-align: center;\" data-vmark=\"d8fd\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/78cec2fc-e1e9-4457-b261-0fec8254a5e6.jpg\" w=\"1080\" h=\"1339\" data-vmark=\"b50e\" data-mpos=\"2,0\" data-weibo=\"0\" data-marks=\"1",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/046/524.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-23T11:13:15.000Z",
+      "hot": 218,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
       "id": "rss-26ozc7",
       "title": "小鹏 XOS 6.4.0 图灵芯片车型开启推送，行业首发 VLA 自适应减速等功能",
       "desc": "<p data-vmark=\"f0c7\">IT之家 12 月 23 日消息，小鹏集团董事长、CEO 何小鹏宣布，<strong>小鹏 XOS 6.4.0 今天正式面向图灵车型开启推送</strong>。</p><p style=\"text-align: center;\" data-vmark=\"44eb\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/6921f1c2-7949-412e-abd0-853da2a92c63.png\" w=\"958\" h=\"1786\" data-weibo=\"0\" data-snap-from=",
@@ -266,24 +337,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-ce0ess",
-      "title": "Grok Bot推出假期福利：即日起至1月4日 每周使用限额翻倍(至2x)",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/156466.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-23T04:10:25.000Z",
-      "hot": 199,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2,
       "verified": true
     },
     {
@@ -2198,42 +2251,6 @@
       "expiresAt": null,
       "publishedAt": "2026-12-10T03:53:04.000Z",
       "hot": 215,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-p28jqd",
-      "title": "比亚迪为腾势 N8 推出延期交付补偿：超 30 天未交车，每日赠送免费闪充",
-      "desc": "<p data-vmark=\"4688\">IT之家 12 月 9 日消息，腾势汽车今日发布公告，针对全新腾势 N8 推出延期交付补偿权益及等待礼。补偿方案以锁单时间为起算点，对超出约定周期仍未交付的订单按日或按期给予权益。</p><p data-vmark=\"cb57\">免费闪充权益的规则为：自锁单之日起超过 30 天未交车，每延期一天交付即赠送一天免费闪充权益。</p><p style=\"text-align: center;\" data-vmark=\"ccf2\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/623cb93",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/039/544.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-09T15:12:31.000Z",
-      "hot": 212,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 6,
-      "verified": true
-    },
-    {
-      "id": "rss-omaiiw",
-      "title": "Nothing Phone (3) 手机新增隔空投送支持，可与苹果 iPhone 等设备互传文件",
-      "desc": "<p data-vmark=\"1fb6\">IT之家 12 月 9 日消息，Nothing 近日在官方社区确认，Nothing Phone (3) 手机现已获得隔空投送互联功能，软件更新计划从今天（12 月 9 日）开始陆续推送。</p><p style=\"text-align: center;\" data-vmark=\"8bd9\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d99088eb-2ebc-4686-aae6-dd40c4c030b8.png\" w=\"782\" h=\"610\" data-weibo=\"0\" cla",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/039/536.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-09T14:48:22.000Z",
-      "hot": 211,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
