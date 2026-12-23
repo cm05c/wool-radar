@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T01:19:49.292Z",
+  "updatedAt": "2026-12-23T07:50:16.289Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 29,
+    "fetched": 28,
     "linkVerified": true
   },
   "items": [
@@ -177,6 +177,114 @@
         "异次元软件·限免羊毛"
       ],
       "_score": 2
+    },
+    {
+      "id": "rss-26ozc7",
+      "title": "小鹏 XOS 6.4.0 图灵芯片车型开启推送，行业首发 VLA 自适应减速等功能",
+      "desc": "<p data-vmark=\"f0c7\">IT之家 12 月 23 日消息，小鹏集团董事长、CEO 何小鹏宣布，<strong>小鹏 XOS 6.4.0 今天正式面向图灵车型开启推送</strong>。</p><p style=\"text-align: center;\" data-vmark=\"44eb\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/6921f1c2-7949-412e-abd0-853da2a92c63.png\" w=\"958\" h=\"1786\" data-weibo=\"0\" data-snap-from=",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/046/272.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-23T07:17:40.000Z",
+      "hot": 150,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-4jx3b6",
+      "title": "1T 版 8159 元 12 期免息：华为 Pura X View 阔直板手机京东信用卡大额立减",
+      "desc": "<p data-vmark=\"c09d\">华为 Pura X View 阔直板手机官方定价 5999 元起，12GB+1TB 定价 8499 元（学生会员 8399 元）。</p><p data-vmark=\"252a\">今日 1T 版下单使用<strong>信用卡</strong>付款，有大额优惠，例如农业银行支持<strong>立减 240 元</strong> + 12 期免息、中国银行支持立减 150 元 + 12 期免息等等，小伙伴们可试试看。</p><p data-vmark=\"4944\">叠加大额优惠后，1T 版实付 8259 元（学生会员 8159 元）+ 12 期免息：</p",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/046/222.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-23T06:58:51.000Z",
+      "hot": 152,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 5,
+      "verified": true
+    },
+    {
+      "id": "rss-fu91t1",
+      "title": "41 年微软元老应用告别纯免费：Win11 版记事本和画图竖起登录 / 付费高墙",
+      "desc": "<p data-vmark=\"c176\">IT之家 12 月 23 日消息，科技媒体 Windows Latest 昨日（12 月 22 日）发布博文，指出在 Windows 11 系统上，<strong>微软抬高画图和记事本两款预装应用门槛，多数 AI 工具需要登录微软账户，其中不少还需订阅付费套餐。</strong></p><p data-vmark=\"4e52\">该媒体指出自 1985 年 11 月 Windows 1.0 问世以来，画图和记事本一直是系统自带的免费工具，使用时无需登录账户。<strong>但时隔 41 年，这两款经典应用在引入 AI 功能后，已愈发变味。</strong",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/046/197.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-23T06:20:47.000Z",
+      "hot": 202,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-uj74mf",
+      "title": "上海将发放词元补贴，出台一揽子政策支持 OPC（初创微型企业）创新创业",
+      "desc": "<p data-vmark=\"838f\">IT之家 12 月 23 日消息，上海市政府办公厅今天（23 日）发布《关于加快人工智能驱动创新创业生态建设的实施意见》，上海市经济信息化委同步印发“沪十条”配套措施。</p><p data-vmark=\"266d\">据了解，随着大模型与各类 AI 工具能力不断成熟，“超级个体”凭借对行业的深度理解和 AI 工具调用编排能力，让极小团队实现产品研发到市场运营全流程管理成为可能，OPC（初创微型企业）正不断涌现，成为创新创业新形态。</p><p data-vmark=\"7bb5\">此次政策的核心导向之一，是将更多政策服务、要素资源向社区汇聚，做强社区这个",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/046/096.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-23T03:15:22.000Z",
+      "hot": 217,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-iarxc6",
+      "title": "AI 威胁华尔街职场新人饭碗，银行考虑削减分析师招聘规模",
+      "desc": "<p data-vmark=\"e405\">IT之家 12 月 23 日消息，据《商业内幕》当地时间 22 日报道，AI 对华尔街职场新人饭碗的威胁越来越大。</p><p data-vmark=\"b45d\">AI 平台 Rogo 提供的调查数据显示，越来越多的银行高管预计，未来几年银行<strong>招收的分析师会越来越少</strong>。而这一预测的背景，是越来越多原本交给华尔街新人的工作<strong>开始由 AI 接手</strong>。</p><p data-vmark=\"d48f\">Rogo 的合作伙伴包括投行、私募股权投资公司等 500 多家金融机构。11 月，Rogo 对 20 ",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/046/141.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-23T03:43:50.000Z",
+      "hot": 205,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-ce0ess",
+      "title": "Grok Bot推出假期福利：即日起至1月4日 每周使用限额翻倍(至2x)",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156466.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-23T04:10:25.000Z",
+      "hot": 199,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2,
+      "verified": true
     },
     {
       "id": "rss-akn2l9",
@@ -2126,24 +2234,6 @@
       "expiresAt": null,
       "publishedAt": "2026-12-09T14:48:22.000Z",
       "hot": 211,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-n8lzcz",
-      "title": "特斯拉 2026 假日更新海外即将推送：FSD V15 扩大覆盖，Grok 登陆英特尔车型",
-      "desc": "<p data-vmark=\"524d\">IT之家 12 月 9 日消息，特斯拉的 2026 假日更新即将推出。特斯拉当地时间 12 月 8 日在社交平台 X 上公布了完整的功能清单，并表示该版本即将开始推送。今年的更新将 FSD V15 带给更多车主，把 Grok 带到基于英特尔芯片的车辆上，并新增了贴花编辑器、重新打造的圣诞老人模式，以及特斯拉游戏厅（Tesla Arcade）中的一款全新 Roadster 游戏。</p><p style=\"text-align: center;\" data-vmark=\"6d33\"><img src=\"https://img.ithome.com/new",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/039/058.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-09T02:58:14.000Z",
-      "hot": 210,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
