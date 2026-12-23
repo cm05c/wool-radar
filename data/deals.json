@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-22T20:50:25.241Z",
+  "updatedAt": "2026-12-23T01:19:49.292Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 28,
+    "fetched": 29,
     "linkVerified": true
   },
   "items": [
@@ -179,6 +179,57 @@
       "_score": 2
     },
     {
+      "id": "rss-akn2l9",
+      "title": "Epic 喜加一：《抓抓地牢》游戏免费领取",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库，<strong>限时 24 小时</strong>。下一款免费游戏将于 12 月 24 日公布。</p><p style=\"text-align: center;\" data-vmark=\"21d0\"><a href=\"https://weibo.com/8288076216/Rxb8Ytu9D?refer_flag=1001030103_\" class=\"ithome_super_player\" ta",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/045/998.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-22T16:05:18.000Z",
+      "hot": 197,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4
+    },
+    {
+      "id": "rss-al6v6m",
+      "title": "谷歌集中清退部分 AI Pro 违规订阅用户，黑五 99 美元优惠购买后也遭退款",
+      "desc": "<p data-vmark=\"c4b4\">IT之家 12 月 22 日消息，今日有大量用户反馈称，谷歌开始集中取消部分用户的 Google AI Pro 订阅，并通过原支付渠道自动退款。有用户咨询客服后得到的解释是，如果账号实际使用地区与付款资料所在地区不一致即可能触发风控机制。</p><p data-vmark=\"df9d\">据蓝点网及部分网友反馈，从 12 月 22 日起，部分此前通过黑五优惠开通 Google AI Pro 的用户陆续收到谷歌发送的自动退款邮件。邮件称，用户的 Google AI Pro 订阅已被取消，此前支付的款项将通过原支付渠道退还。不过，谷歌在退款邮件中没有明确说明",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/045/997.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-22T15:57:13.000Z",
+      "hot": 197,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4
+    },
+    {
+      "id": "rss-cg9rko",
+      "title": "Steam 周销榜：《流放之路 2》领跑全球，《星露谷物语》登顶国区、《黑神话：悟空》再上榜",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 22 日消息，Steam 平台现公布了最新一周游戏销量排行榜（IT之家注：2026 年 12 月 15 日 - 2026 年 12 月 22 日，剔除免费游戏），《流放之路 2》登顶全球榜。</p><p data-vmark=\"1770\">同期首发的即时战略游戏《Defilade》直接冲入全球前三，国区方面《星露谷物语》凭借 40% 折扣飙升 67 位登顶。</p><p data-vmark=\"0001\">全球榜单：</p><ul class=\"medium-size list-paddingleft-2\"><li><p data-",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/045/959.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-22T14:33:25.000Z",
+      "hot": 199,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2
+    },
+    {
       "id": "rss-ck4bq7",
       "title": "索尼 PSN 商店开启“假日优惠”游戏促销，《羊蹄山之魂》首次打折到手价 403.28 港币",
       "desc": "<p data-vmark=\"5eeb\">IT之家 12 月 22 日消息，索尼 PSN 港服现已开启“假日优惠”游戏促销活动，本次活动将于 1 月 20 日结束，IT之家附游戏促销活动页（<a href=\"https://store.playstation.com/zh-hans-hk/view/7bbceafe-bfa8-11ee-b375-5e45f4e139ac/df5c14f5-e4cd-11f1-acfb-7aaf57713233\" target=\"_blank\"><span class=\"link-text-start-with-http\">https://store.plays",
@@ -213,6 +264,42 @@
       "_score": 4
     },
     {
+      "id": "rss-xwpnr8",
+      "title": "特斯拉 FSD 登陆瑞士，欧洲已覆盖 13 国、明年 1 月有望在欧盟全面推送",
+      "desc": "<p data-vmark=\"9bff\">IT之家 12 月 23 日消息，特斯拉已开始向瑞士车主推送 FSD（监督版）辅助驾驶系统，该系统在欧洲市场被命名为 Tesla Assisted Driving（TAD，特斯拉辅助驾驶）。</p><p style=\"text-align: center;\" data-vmark=\"a282\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/03917a84-c5f5-4e20-b83c-61cc8feb23c1.jpg?x-bce-process=image/format,f_auto",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/046/022.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-22T23:44:15.000Z",
+      "hot": 220,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-xxt8xy",
+      "title": "美法官叫停纽约市外卖配送员保护新规，亚马逊、Uber 等获阶段性胜诉",
+      "desc": "<p data-vmark=\"9861\">IT之家 12 月 23 日消息，据路透社报道，美国一名联邦法官日前裁定，暂时阻止纽约市实施一项旨在保护配送员权益的新法规。<strong>该法规要求外卖及快递配送平台必须有正当理由才能停用配送员的账号</strong>。</p><p style=\"text-align: center;\" data-vmark=\"3ef2\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3ade9b27-cdd1-41bb-b071-dac4aeb65acd.jpg?x-bce-process=ima",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/046/020.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-22T23:40:02.000Z",
+      "hot": 220,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
       "id": "rss-hdck7v",
       "title": "大肥鱼网页版和移动端将推出付费功能！DS免费额度用尽后可付费使用",
       "desc": "",
@@ -228,60 +315,6 @@
         "蓝点网·科技资讯"
       ],
       "_score": 2
-    },
-    {
-      "id": "rss-akn2l9",
-      "title": "Epic 喜加一：《抓抓地牢》游戏免费领取",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库，<strong>限时 24 小时</strong>。下一款免费游戏将于 12 月 24 日公布。</p><p style=\"text-align: center;\" data-vmark=\"21d0\"><a href=\"https://weibo.com/8288076216/Rxb8Ytu9D?refer_flag=1001030103_\" class=\"ithome_super_player\" ta",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/045/998.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-22T16:05:18.000Z",
-      "hot": 197,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4,
-      "verified": true
-    },
-    {
-      "id": "rss-al6v6m",
-      "title": "谷歌集中清退部分 AI Pro 违规订阅用户，黑五 99 美元优惠购买后也遭退款",
-      "desc": "<p data-vmark=\"c4b4\">IT之家 12 月 22 日消息，今日有大量用户反馈称，谷歌开始集中取消部分用户的 Google AI Pro 订阅，并通过原支付渠道自动退款。有用户咨询客服后得到的解释是，如果账号实际使用地区与付款资料所在地区不一致即可能触发风控机制。</p><p data-vmark=\"df9d\">据蓝点网及部分网友反馈，从 12 月 22 日起，部分此前通过黑五优惠开通 Google AI Pro 的用户陆续收到谷歌发送的自动退款邮件。邮件称，用户的 Google AI Pro 订阅已被取消，此前支付的款项将通过原支付渠道退还。不过，谷歌在退款邮件中没有明确说明",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/045/997.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-22T15:57:13.000Z",
-      "hot": 197,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4,
-      "verified": true
-    },
-    {
-      "id": "rss-cg9rko",
-      "title": "Steam 周销榜：《流放之路 2》领跑全球，《星露谷物语》登顶国区、《黑神话：悟空》再上榜",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 22 日消息，Steam 平台现公布了最新一周游戏销量排行榜（IT之家注：2026 年 12 月 15 日 - 2026 年 12 月 22 日，剔除免费游戏），《流放之路 2》登顶全球榜。</p><p data-vmark=\"1770\">同期首发的即时战略游戏《Defilade》直接冲入全球前三，国区方面《星露谷物语》凭借 40% 折扣飙升 67 位登顶。</p><p data-vmark=\"0001\">全球榜单：</p><ul class=\"medium-size list-paddingleft-2\"><li><p data-",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/045/959.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-22T14:33:25.000Z",
-      "hot": 199,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
     },
     {
       "id": "rss-eepae4",
