@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:17:52.490Z",
+  "updatedAt": "2026-12-24T01:54:06.999Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -162,6 +162,23 @@
       "_score": 3
     },
     {
+      "id": "rss-hrvveh",
+      "title": "Epic 喜加一：《Fortune Seller》游戏免费领取",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 24 日消息，Epic 今日送出的游戏是《Fortune Seller》，<strong>限免截至 12 月 25 日 0:00</strong>。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/fortune-seller-218103\">《Fortune Seller》</a></p><p style=\"text-align: center;\" data-vmark=\"efe3\"><img src=\"https://img.it",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/046/605.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-23T16:05:22.000Z",
+      "hot": 204,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4
+    },
+    {
       "id": "rss-slq03i",
       "title": "达美乐再次拿索尼开涮：今年圣诞节，或许可以给 PlayStation 送一份数字版披萨",
       "desc": "<p data-vmark=\"aff8\">IT之家 12 月 23 日消息，达美乐英国前天在 X 平台发文，再度调侃索尼 PlayStation 停产实体光盘的计划：“<strong>今年圣诞节</strong>，<strong>或许可以给 PlayStation 送一份数字版披萨</strong>。”</p><p style=\"text-align: center;\" data-vmark=\"85ff\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/89b6bd50-e988-4495-baa8-b2884718ce83.p",
@@ -177,6 +194,59 @@
         "IT之家·资讯线报"
       ],
       "_score": 3
+    },
+    {
+      "id": "rss-ce0ess",
+      "title": "Grok Bot推出假期福利：即日起至1月4日 每周使用限额翻倍(至2x)",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156466.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-23T04:10:25.000Z",
+      "hot": 199,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-fxwk75",
+      "title": "特斯拉 TAD（原 FSD）在德国获批并开启推送，月订阅费 99 欧元",
+      "desc": "<p data-vmark=\"7275\">IT之家 12 月 24 日消息，据外媒 Drive Tesla 美国东部时间 12 月 22 日报道，在欧盟成员国投票支持特斯拉辅助驾驶系统在欧盟全境使用一周后，特斯拉已开始向德国车主推送 Tesla Assisted Driving（TAD，原名 FSD）。</p><p style=\"text-align: center;\" data-vmark=\"2f5d\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/627cb4ce-98aa-40a9-beee-3080cc2ba0fb.j",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/046/641.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-24T00:53:13.000Z",
+      "hot": 202,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-hau90a",
+      "title": "SpaceX、马斯克股票赠送计划带动特朗普儿童投资账户申领，48 小时内新增 230 万个",
+      "desc": "<p data-vmark=\"9dcb\">IT之家 12 月 24 日消息，美国东部时间 12 月 23 日下午 1 时 39 分（北京时间 12 月 24 日凌晨 2 时 39 分），SpaceX CEO 埃隆 · 马斯克（Elon Musk）在 X 平台发文，呼吁美国家长为孩子认领“特朗普账户”（Trump Accounts），以领取免费赠送的 SpaceX 股票。</p><p style=\"text-align: center;\" data-vmark=\"bd07\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ec2d",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/046/615.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-23T23:09:04.000Z",
+      "hot": 204,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4,
+      "verified": true
     },
     {
       "id": "rss-t6m6n8",
@@ -211,41 +281,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3
-    },
-    {
-      "id": "rss-ce0ess",
-      "title": "Grok Bot推出假期福利：即日起至1月4日 每周使用限额翻倍(至2x)",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/156466.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-23T04:10:25.000Z",
-      "hot": 199,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-hrvveh",
-      "title": "Epic 喜加一：《Fortune Seller》游戏免费领取",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 24 日消息，Epic 今日送出的游戏是《Fortune Seller》，<strong>限免截至 12 月 25 日 0:00</strong>。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/fortune-seller-218103\">《Fortune Seller》</a></p><p style=\"text-align: center;\" data-vmark=\"efe3\"><img src=\"https://img.it",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/046/605.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-23T16:05:22.000Z",
-      "hot": 204,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4,
-      "verified": true
     },
     {
       "id": "rss-26ozc7",
