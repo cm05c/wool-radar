@@ -1,64 +1,13 @@
 {
-  "updatedAt": "2026-12-24T08:46:34.274Z",
+  "updatedAt": "2026-12-24T16:26:21.022Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 28,
+    "fetched": 25,
     "linkVerified": true
   },
   "items": [
-    {
-      "id": "rss-py6xiu",
-      "title": "谷歌 Antigravity 手机版正式发布，免费用户也能用",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.appinn.com/antigravity-mobile-app/",
-      "expiresAt": null,
-      "publishedAt": "2026-12-22T03:06:03.000Z",
-      "hot": 212,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-e7pkos",
-      "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "免费领",
-      "url": "https://www.appinn.com/idyoma/",
-      "expiresAt": null,
-      "publishedAt": "2026-12-21T14:40:52.000Z",
-      "hot": 201,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 4
-    },
-    {
-      "id": "rss-mugkv",
-      "title": "免费虚拟机 VMware Workstation / Fusion Pro 26H2 发布｜附下载",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.appinn.com/vmware-workstation-pro-26h2-and-vmware-fusion-pro-26h2/",
-      "expiresAt": null,
-      "publishedAt": "2026-12-21T09:22:05.000Z",
-      "hot": 209,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 2
-    },
     {
       "id": "rss-nwwa6k",
       "title": "VMware Workstation Pro 26H2 - 最新免费虚拟机软件专业版 (中文汉化版 / 免激活)",
@@ -162,6 +111,162 @@
       "_score": 3
     },
     {
+      "id": "rss-o60hnz",
+      "title": "全球首发！亚洲诚信开始免费提供后量子默克尔树证书(MTC) 用于早期部署测试",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156551.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-24T07:08:23.000Z",
+      "hot": 211,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-d9z6li",
+      "title": "Codex可能即将重置额度，但不清楚是直接重置还是赠送重置卡",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156549.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-24T06:00:00.000Z",
+      "hot": 200,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-csxk7b",
+      "title": "庆祝假期：MiniMax完成1次额度重置+额外赠送1张重置卡",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156548.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-24T05:30:00.000Z",
+      "hot": 199,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-fnvqpn",
+      "title": "Fences 7 最新版激活码优惠！永久解决 Windows 桌面图标杂乱",
+      "desc": "Windows 桌面时间用久了，各种文件、图片、应用的快捷方式等图标越堆越多，下载的文件随手一放，临时资料也不敢乱删，导致电脑桌面很容易变成“灾难现场”。\n\n每次想找个东西，都得在一堆图标里翻半天。难道只能隔三差五手动整理，才能让桌面长期保持整洁吗？来试试 Fences 7 吧！这是一款专门…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
+      "channel": "异次元",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.iplaysoft.com/p/fences7",
+      "expiresAt": null,
+      "publishedAt": "2026-12-24T15:04:18.000Z",
+      "hot": 202,
+      "tags": [
+        "RSS",
+        "异次元软件·限免羊毛"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-xyzhpe",
+      "title": "三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新",
+      "desc": "<p data-vmark=\"9674\">IT之家 12 月 24 日消息，三星 Galaxy S24 系列国行版 12 月 23 日迎来 One UI 9.0 大版本更新，覆盖中国内地地区在售机型，更新说明显示，本次升级涵盖盖乐世 AI、快捷面板、隐私安全、三星健康、Bixby、辅助功能等板块。</p><h3 data-vmark=\"cf16\">IT之家附更新详情如下：</h3><p data-vmark=\"d973\"><strong>盖乐世 AI</strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"88b6\">聚焦重",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/047/232.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-24T15:23:41.000Z",
+      "hot": 220,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-yuvk4c",
+      "title": "449 元 Nothing CMF Buds Pro 2 耳机国行发售：50 dB 混合主动降噪，双驱动声学、43h 续航",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 24 日消息，CMF by Nothing Buds Pro 2 已在京东开售，提供深灰、浅灰、橙色、蓝色四种配色，定价为 449 元，晒单返 20 元红包。</p><dir><a href=\"https://u.jd.com/hDl7p5d\" target=\"_blank\" data-wapurl=\"https://u.jd.com/hDlRjg0\" data-iosurl=\"https://u.jd.com/hglYNOm\" data-androidurl=\"https://u.jd.com/h1lcSoE\" data-hosn",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/047/216.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-24T14:17:39.000Z",
+      "hot": 221,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-py6xiu",
+      "title": "谷歌 Antigravity 手机版正式发布，免费用户也能用",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.appinn.com/antigravity-mobile-app/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-22T03:06:03.000Z",
+      "hot": 212,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-e7pkos",
+      "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "免费领",
+      "url": "https://www.appinn.com/idyoma/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-21T14:40:52.000Z",
+      "hot": 201,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 4
+    },
+    {
+      "id": "rss-mugkv",
+      "title": "免费虚拟机 VMware Workstation / Fusion Pro 26H2 发布｜附下载",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.appinn.com/vmware-workstation-pro-26h2-and-vmware-fusion-pro-26h2/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-21T09:22:05.000Z",
+      "hot": 209,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 2
+    },
+    {
       "id": "rss-rofug7",
       "title": "美国东北大学研究：若游戏厂商用 AI 偷懒省钱，大多数玩家看得出也不买账",
       "desc": "<p data-vmark=\"ba31\">IT之家 12 月 24 日消息，据外媒 GamesRadar+ 今天（24 日）上午报道，美国东北大学进行了一项学术研究，对 Steam 平台上的 508192 条英文评测展开定性分析，并从中选取 600 条进行主题分析。结果发现，如果开发者使用 AI 生成内容是<strong>为了节省开发成本，而非满足玩家需求</strong>，大多数受调查玩家都能很快看出来，并对此心生反感。</p><p data-vmark=\"9444\">研究人员玛赫萨 · 巴扎兹和塞思 · 库珀考察了 Steam 平台上游戏采用生成式 AI 的情况，选取另一种经过数十年发展、",
@@ -213,60 +318,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-o60hnz",
-      "title": "全球首发！亚洲诚信开始免费提供后量子默克尔树证书(MTC) 用于早期部署测试",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/156551.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-24T07:08:23.000Z",
-      "hot": 211,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-csxk7b",
-      "title": "庆祝假期：MiniMax完成1次额度重置+额外赠送1张重置卡",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/156548.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-24T05:30:00.000Z",
-      "hot": 199,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-d9z6li",
-      "title": "Codex可能即将重置额度，但不清楚是直接重置还是赠送重置卡",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/156549.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-24T06:00:00.000Z",
-      "hot": 200,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2,
       "verified": true
     },
     {
@@ -2326,24 +2377,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-lcw7f3",
-      "title": "Epic 游戏商城 2026 圣诞 15 连送第一弹：育碧《碧海黑帆》豪华版免费领",
-      "desc": "<p data-vmark=\"99b4\">IT之家 12 月 10 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，首款神秘游戏现已揭晓，为育碧《<a href=\"https://store.epicgames.com/p/skull-and-bones--deluxe-edition\" target=\"_blank\" title=\"碧海黑帆\">碧海黑帆</a>》豪华版，中国区除外（Epic 所有育碧游戏都锁国区）。</p><p data-vmark=\"4603\" style=\"text-align: center;\"><img src=\"https://img.it",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/040/191.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-10T15:36:09.000Z",
-      "hot": 208,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 5,
       "verified": true
     },
     {
