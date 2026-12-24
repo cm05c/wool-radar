@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-24T01:54:06.999Z",
+  "updatedAt": "2026-12-24T08:46:34.274Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 27,
+    "fetched": 28,
     "linkVerified": true
   },
   "items": [
@@ -160,6 +160,114 @@
         "异次元软件·限免羊毛"
       ],
       "_score": 3
+    },
+    {
+      "id": "rss-rofug7",
+      "title": "美国东北大学研究：若游戏厂商用 AI 偷懒省钱，大多数玩家看得出也不买账",
+      "desc": "<p data-vmark=\"ba31\">IT之家 12 月 24 日消息，据外媒 GamesRadar+ 今天（24 日）上午报道，美国东北大学进行了一项学术研究，对 Steam 平台上的 508192 条英文评测展开定性分析，并从中选取 600 条进行主题分析。结果发现，如果开发者使用 AI 生成内容是<strong>为了节省开发成本，而非满足玩家需求</strong>，大多数受调查玩家都能很快看出来，并对此心生反感。</p><p data-vmark=\"9444\">研究人员玛赫萨 · 巴扎兹和塞思 · 库珀考察了 Steam 平台上游戏采用生成式 AI 的情况，选取另一种经过数十年发展、",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/046/935.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-24T07:21:51.000Z",
+      "hot": 214,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-17ke5e",
+      "title": "美国警方试用 AI 转录工具，查错花的时间比省下的还多",
+      "desc": "<p data-vmark=\"5076\">IT之家 12 月 24 日消息，据英国《金融时报》当地时间 12 月 23 日报道，负责监督英格兰和威尔士警方使用人工智能技术的机构透露，美国警方在一次 AI 转录软件试验中发现，<strong>警员检查转录错误所花费的时间，甚至超过了使用这款软件节省的时间。</strong></p><p style=\"text-align: center;\" data-vmark=\"a3b2\"><img src=\"https://img.ithome.com/newsuploadfiles/2025/11/49e3c3c3-5ece-4eb9-bb3b-fc680",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/046/798.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-24T04:41:16.000Z",
+      "hot": 149,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-chwcn9",
+      "title": "腾讯 WorkBuddy 接入混元 Hy4.1 flash 模型，限时免费",
+      "desc": "<p data-vmark=\"270e\">IT之家 12 月 24 日消息，腾讯混元今日发布新一代 flash 模型 Hy4.1 flash，Workbuddy 已首发接入，<strong>限时免费至 2027 年 1 月 31 日</strong>。</p><p data-vmark=\"4741\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e1a1d63a-aa9b-4b37-a748-acc51f668f5f.png\" w=\"1016\" h=\"1106\" data",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/046/823.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-24T06:44:06.000Z",
+      "hot": 199,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-o60hnz",
+      "title": "全球首发！亚洲诚信开始免费提供后量子默克尔树证书(MTC) 用于早期部署测试",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156551.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-24T07:08:23.000Z",
+      "hot": 211,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-csxk7b",
+      "title": "庆祝假期：MiniMax完成1次额度重置+额外赠送1张重置卡",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156548.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-24T05:30:00.000Z",
+      "hot": 199,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-d9z6li",
+      "title": "Codex可能即将重置额度，但不清楚是直接重置还是赠送重置卡",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156549.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-24T06:00:00.000Z",
+      "hot": 200,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2,
+      "verified": true
     },
     {
       "id": "rss-hrvveh",
@@ -2185,23 +2293,6 @@
       "verified": true
     },
     {
-      "id": "rss-rjlodi",
-      "title": "Claude团队建议开发者使用内置命令审计和清理智能体规则 可以提高效率和节省成本",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/155537.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-10T06:00:00.000Z",
-      "hot": 214,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2
-    },
-    {
       "id": "rss-xnil2s",
       "title": "华为首款动态血糖仪“维感 G1”开售：16 天持续监测，限时优惠价 299 元",
       "desc": "<p data-vmark=\"55e0\">IT之家 12 月 11 日消息，华为首款动态血糖仪“华为维感 G1”今日 10:08 正式开售，建议零售价 329 元，<strong>限时优惠价 299 元</strong>。</p><p style=\"text-align: center;\" data-vmark=\"b3e9\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/eb0763ac-9e91-462f-a107-cf11ce2fba0a.jpg?x-bce-process=image/format,f_auto\" w=\"",
@@ -2266,24 +2357,6 @@
       "expiresAt": null,
       "publishedAt": "2026-12-11T00:46:03.000Z",
       "hot": 220,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-sywhtu",
-      "title": "特斯拉已向员工推送 FSD V15.1，Cybertruck、Model 3 获支持",
-      "desc": "<p data-vmark=\"7575\">IT之家 12 月 10 日消息，FSD v15 的推送范围将不再局限于 Model Y。特斯拉似乎已开始向内部员工推送 FSD v15.1 版本，并且该版本已经出现在了 Cybertruck 上。</p><p style=\"text-align: center;\" data-vmark=\"5a8d\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/c4999618-20a6-4857-affc-a0a56885f33d.jpg?x-bce-process=image/format,f_",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/039/691.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-10T03:53:04.000Z",
-      "hot": 215,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
