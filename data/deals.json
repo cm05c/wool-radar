@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:31:40.169Z",
+  "updatedAt": "2026-12-25T01:48:49.075Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -128,6 +128,23 @@
       "_score": 3
     },
     {
+      "id": "rss-xvoq58",
+      "title": "Epic 圣诞喜加一：原价 165 元《星之海：日落版》游戏免费领",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 25 日消息，Epic 官方宣布，2026 年圣诞夜神秘免费游戏为<a target=\"_blank\" href=\"https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97\">《星之海：日落版》（Sea of Stars: Sunset Edition）</a>。</p><p data-vmark=\"f454\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/047/238.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-24T16:05:17.000Z",
+      "hot": 220,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
+    },
+    {
       "id": "rss-xyzhpe",
       "title": "三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新",
       "desc": "<p data-vmark=\"9674\">IT之家 12 月 24 日消息，三星 Galaxy S24 系列国行版 12 月 23 日迎来 One UI 9.0 大版本更新，覆盖中国内地地区在售机型，更新说明显示，本次升级涵盖盖乐世 AI、快捷面板、隐私安全、三星健康、Bixby、辅助功能等板块。</p><h3 data-vmark=\"cf16\">IT之家附更新详情如下：</h3><p data-vmark=\"d973\"><strong>盖乐世 AI</strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"88b6\">聚焦重",
@@ -211,24 +228,6 @@
         "蓝点网·科技资讯"
       ],
       "_score": 2
-    },
-    {
-      "id": "rss-xvoq58",
-      "title": "Epic 圣诞喜加一：原价 165 元《星之海：日落版》游戏免费领",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 25 日消息，Epic 官方宣布，2026 年圣诞夜神秘免费游戏为<a target=\"_blank\" href=\"https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97\">《星之海：日落版》（Sea of Stars: Sunset Edition）</a>。</p><p data-vmark=\"f454\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/047/238.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-24T16:05:17.000Z",
-      "hot": 220,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
     },
     {
       "id": "rss-py6xiu",
@@ -2351,60 +2350,6 @@
       "expiresAt": null,
       "publishedAt": "2026-12-11T09:49:17.000Z",
       "hot": 208,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-xnil2s",
-      "title": "华为首款动态血糖仪“维感 G1”开售：16 天持续监测，限时优惠价 299 元",
-      "desc": "<p data-vmark=\"55e0\">IT之家 12 月 11 日消息，华为首款动态血糖仪“华为维感 G1”今日 10:08 正式开售，建议零售价 329 元，<strong>限时优惠价 299 元</strong>。</p><p style=\"text-align: center;\" data-vmark=\"b3e9\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/eb0763ac-9e91-462f-a107-cf11ce2fba0a.jpg?x-bce-process=image/format,f_auto\" w=\"",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/040/240.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-11T00:55:32.000Z",
-      "hot": 220,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-w8dpw7",
-      "title": "谷歌为 Fitbit Air 无屏健身手环推送更新：新增 12 种运动模式、引入游泳心率监测功能",
-      "desc": "<p data-vmark=\"6122\">IT之家 12 月 11 日消息，谷歌现已为旗下无屏健身手环 Fitbit Air 推送软件更新，新增羽毛球、棒球、篮球、拳击、板球、曲棍球、美式橄榄球、山地自行车、板式网球、匹克球、橄榄球和足球 12 种运动，进一步扩大设备的运动场景覆盖范围。</p><p style=\"text-align: center;\" data-vmark=\"d6b4\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/2a413406-34c9-487d-a0fe-f82c2a902990.png\" w=\"1",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/040/210.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-10T23:10:10.000Z",
-      "hot": 219,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-x9rq8r",
-      "title": "小鹏汽车 XOS 6.4.0 开启推送，首批双 Orin 车型升级第二代 VLA Lite 蒸馏版",
-      "desc": "<p data-vmark=\"51b4\">IT之家 12 月 11 日消息，小鹏汽车今日宣布，XOS 6.4.0 开启推送，<strong>首批双 Orin 车型升级第二代 VLA Lite 蒸馏版</strong>。</p><p style=\"text-align: center;\" data-vmark=\"7141\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a592e4a1-8def-44c5-a726-f95a23832699.jpg?x-bce-process=image/format,f_auto\" w=\"14",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/040/236.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-11T00:46:03.000Z",
-      "hot": 220,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
