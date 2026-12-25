@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:48:49.075Z",
+  "updatedAt": "2026-12-25T08:56:51.512Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -128,57 +128,6 @@
       "_score": 3
     },
     {
-      "id": "rss-xvoq58",
-      "title": "Epic 圣诞喜加一：原价 165 元《星之海：日落版》游戏免费领",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 25 日消息，Epic 官方宣布，2026 年圣诞夜神秘免费游戏为<a target=\"_blank\" href=\"https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97\">《星之海：日落版》（Sea of Stars: Sunset Edition）</a>。</p><p data-vmark=\"f454\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/047/238.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-24T16:05:17.000Z",
-      "hot": 220,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3
-    },
-    {
-      "id": "rss-xyzhpe",
-      "title": "三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新",
-      "desc": "<p data-vmark=\"9674\">IT之家 12 月 24 日消息，三星 Galaxy S24 系列国行版 12 月 23 日迎来 One UI 9.0 大版本更新，覆盖中国内地地区在售机型，更新说明显示，本次升级涵盖盖乐世 AI、快捷面板、隐私安全、三星健康、Bixby、辅助功能等板块。</p><h3 data-vmark=\"cf16\">IT之家附更新详情如下：</h3><p data-vmark=\"d973\"><strong>盖乐世 AI</strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"88b6\">聚焦重",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/047/232.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-24T15:23:41.000Z",
-      "hot": 220,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-yuvk4c",
-      "title": "449 元 Nothing CMF Buds Pro 2 耳机国行发售：50 dB 混合主动降噪，双驱动声学、43h 续航",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 24 日消息，CMF by Nothing Buds Pro 2 已在京东开售，提供深灰、浅灰、橙色、蓝色四种配色，定价为 449 元，晒单返 20 元红包。</p><dir><a href=\"https://u.jd.com/hDl7p5d\" target=\"_blank\" data-wapurl=\"https://u.jd.com/hDlRjg0\" data-iosurl=\"https://u.jd.com/hglYNOm\" data-androidurl=\"https://u.jd.com/h1lcSoE\" data-hosn",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/047/216.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-24T14:17:39.000Z",
-      "hot": 221,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2
-    },
-    {
       "id": "rss-o60hnz",
       "title": "全球首发！亚洲诚信开始免费提供后量子默克尔树证书(MTC) 用于早期部署测试",
       "desc": "",
@@ -226,6 +175,111 @@
       "tags": [
         "RSS",
         "蓝点网·科技资讯"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-5ims9n",
+      "title": "北汽星钽 5X 燃油版车型正式上市，官方指导价 10.99-12.49 万元",
+      "desc": "<p data-vmark=\"3433\">IT之家 12 月 25 日消息，北京越野旗下全新中大型 SUV 星钽 5X 燃油版今日正式上市。新车搭载 2.0T 发动机，最大功率 187kW，<strong>官方指导价 10.99-12.49 万元</strong>，叠加 3000 元置换补贴后，限时焕新价 10.69 万元起。</p><p data-vmark=\"2b07\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/6b2886de-d544-4cde-8c89-b5",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/047/415.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-25T05:12:40.000Z",
+      "hot": 153,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-urkewj",
+      "title": "Vercel Token Pass AI订阅送上假期福利：重置用户已使用额度",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156564.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-25T06:30:00.000Z",
+      "hot": 217,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 4,
+      "verified": true
+    },
+    {
+      "id": "rss-vpnnox",
+      "title": "DMIT送出假期福利：2张月流量重置卡 每次可以恢复套餐额度的20%",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156562.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-25T05:30:00.000Z",
+      "hot": 218,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 4,
+      "verified": true
+    },
+    {
+      "id": "rss-xvoq58",
+      "title": "Epic 圣诞喜加一：原价 165 元《星之海：日落版》游戏免费领",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 25 日消息，Epic 官方宣布，2026 年圣诞夜神秘免费游戏为<a target=\"_blank\" href=\"https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97\">《星之海：日落版》（Sea of Stars: Sunset Edition）</a>。</p><p data-vmark=\"f454\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/047/238.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-24T16:05:17.000Z",
+      "hot": 220,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
+    },
+    {
+      "id": "rss-xyzhpe",
+      "title": "三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新",
+      "desc": "<p data-vmark=\"9674\">IT之家 12 月 24 日消息，三星 Galaxy S24 系列国行版 12 月 23 日迎来 One UI 9.0 大版本更新，覆盖中国内地地区在售机型，更新说明显示，本次升级涵盖盖乐世 AI、快捷面板、隐私安全、三星健康、Bixby、辅助功能等板块。</p><h3 data-vmark=\"cf16\">IT之家附更新详情如下：</h3><p data-vmark=\"d973\"><strong>盖乐世 AI</strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"88b6\">聚焦重",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/047/232.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-24T15:23:41.000Z",
+      "hot": 220,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-yuvk4c",
+      "title": "449 元 Nothing CMF Buds Pro 2 耳机国行发售：50 dB 混合主动降噪，双驱动声学、43h 续航",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 24 日消息，CMF by Nothing Buds Pro 2 已在京东开售，提供深灰、浅灰、橙色、蓝色四种配色，定价为 449 元，晒单返 20 元红包。</p><dir><a href=\"https://u.jd.com/hDl7p5d\" target=\"_blank\" data-wapurl=\"https://u.jd.com/hDlRjg0\" data-iosurl=\"https://u.jd.com/hglYNOm\" data-androidurl=\"https://u.jd.com/h1lcSoE\" data-hosn",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/047/216.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-24T14:17:39.000Z",
+      "hot": 221,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
       ],
       "_score": 2
     },
@@ -2195,23 +2249,6 @@
       ],
       "_score": 2,
       "verified": true
-    },
-    {
-      "id": "rss-lqm1gf",
-      "title": "赛博领鸡蛋：1年免费 .cv 顶级域名",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.appinn.com/eggs-1year-cv-domain/",
-      "expiresAt": null,
-      "publishedAt": "2026-12-11T02:39:33.000Z",
-      "hot": 208,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 2
     },
     {
       "id": "rss-usbciu",
