@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:42:14.219Z",
+  "updatedAt": "2026-12-26T23:01:56.861Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -109,6 +109,57 @@
         "异次元软件·限免羊毛"
       ],
       "_score": 2
+    },
+    {
+      "id": "rss-ky68v",
+      "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 27 日消息，Epic 今日送出的游戏是《UNBEATABLE》，原价 98 元，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 28 日公布。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/unbeatable-e0ea49\">《UNBEATABLE》</a></p><p style=\"text-align: center;\" data-vmark=\"db07\"><img src=\"https://img.ith",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/047/992.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T16:05:18.000Z",
+      "hot": 207,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4
+    },
+    {
+      "id": "rss-jul25",
+      "title": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元",
+      "desc": "<p data-vmark=\"7a1f\">IT之家 12 月 26 日消息，华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80 Pro、Mate 80 Pro Max 和 Mate 80 RS 非凡大师四款机型，售价 4199 元至 9999 元。</p><p data-vmark=\"4de9\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/aa740cf5-fb13-4362-b2d7-aa13db00f015",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/047/990.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T15:34:17.000Z",
+      "hot": 206,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-77beu",
+      "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
+      "desc": "<p data-vmark=\"5e1c\">IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。</p><h3 data-vmark=\"86fb\">IT之家整理如下：</h3><p data-vmark=\"ae02\"><strong>系统</strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"69aa\">新增录屏批注功能，录屏时支持实时手写、",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/047/988.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T15:03:12.000Z",
+      "hot": 155,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
     },
     {
       "id": "rss-qvxdk",
@@ -262,60 +313,6 @@
         "蓝点网·科技资讯"
       ],
       "_score": 2
-    },
-    {
-      "id": "rss-ky68v",
-      "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 27 日消息，Epic 今日送出的游戏是《UNBEATABLE》，原价 98 元，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 28 日公布。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/unbeatable-e0ea49\">《UNBEATABLE》</a></p><p style=\"text-align: center;\" data-vmark=\"db07\"><img src=\"https://img.ith",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/047/992.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-26T16:05:18.000Z",
-      "hot": 207,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4,
-      "verified": true
-    },
-    {
-      "id": "rss-jul25",
-      "title": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元",
-      "desc": "<p data-vmark=\"7a1f\">IT之家 12 月 26 日消息，华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80 Pro、Mate 80 Pro Max 和 Mate 80 RS 非凡大师四款机型，售价 4199 元至 9999 元。</p><p data-vmark=\"4de9\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/aa740cf5-fb13-4362-b2d7-aa13db00f015",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/047/990.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-26T15:34:17.000Z",
-      "hot": 206,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-77beu",
-      "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
-      "desc": "<p data-vmark=\"5e1c\">IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。</p><h3 data-vmark=\"86fb\">IT之家整理如下：</h3><p data-vmark=\"ae02\"><strong>系统</strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"69aa\">新增录屏批注功能，录屏时支持实时手写、",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/047/988.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-26T15:03:12.000Z",
-      "hot": 155,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
     },
     {
       "id": "rss-ehqrek",
