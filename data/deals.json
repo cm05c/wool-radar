@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-25T21:36:10.823Z",
+  "updatedAt": "2026-12-26T01:45:18.310Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 28,
+    "fetched": 30,
     "linkVerified": true
   },
   "items": [
@@ -128,6 +128,23 @@
       "_score": 3
     },
     {
+      "id": "rss-u6fgsf",
+      "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/deathloop\">《DEATHLOOP》</a></p><p data-vmark=\"0002\">IT之家附《死亡循环》游戏简介：</p><p data-vmark=\"2440\" style=\"text-align: center;\"><img sr",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/047/763.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-25T16:05:15.000Z",
+      "hot": 217,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4
+    },
+    {
       "id": "rss-unh36m",
       "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
       "desc": "<p data-vmark=\"f0f6\">IT之家 12 月 25 日消息，Perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1,000 美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 6,689 元人民币）</span>。</p><p data-vmark=\"eadf\">这部分额度独立于用户常规套餐额度之外，不会占用原有套餐权益，并将于 2027 年 1 月 2 日到期。</p><p data-vmark=\"ef85\" style=\"text-align: center;\"><img src=\"",
@@ -138,23 +155,6 @@
       "expiresAt": null,
       "publishedAt": "2026-12-25T14:46:30.000Z",
       "hot": 217,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3
-    },
-    {
-      "id": "rss-nupkrs",
-      "title": "低价网购 SIM 卡扫码后被骗 3 万元？山西警方破获一起诈骗案，5 人落网",
-      "desc": "<p data-vmark=\"b172\">IT之家 12 月 25 日消息，据央视新闻今日报道，山西怀仁市公安局破获一起电信网络诈骗案件，抓获 5 名犯罪嫌疑人。</p><p data-vmark=\"351f\">IT之家从节目中获悉，该团伙在网上低价销售电话卡，并在卡身张贴诈骗二维码，诱骗被害人扫码填写个人信息，进而转走存款。</p><p data-vmark=\"a7f2\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/7b8236e0-79d8-4cb4-b93b-8a",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/047/616.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-25T09:33:07.000Z",
-      "hot": 210,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
@@ -247,22 +247,75 @@
       "_score": 2
     },
     {
-      "id": "rss-u6fgsf",
-      "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/deathloop\">《DEATHLOOP》</a></p><p data-vmark=\"0002\">IT之家附《死亡循环》游戏简介：</p><p data-vmark=\"2440\" style=\"text-align: center;\"><img sr",
+      "id": "rss-srallu",
+      "title": "Steam 喜加一：2D 像素风心理恐怖游戏《deep rabbit hole》下架前免费领",
+      "desc": "<p data-vmark=\"72fa\">IT之家 12 月 26 日消息，独立游戏开发者 Slow step 制作的 2D 像素风心理恐怖游戏《deep rabbit hole》于 12 月 23 日发布公告，宣布游戏计划近期从 Steam 商店下架，玩家可以在游戏下架前限时免费领取，IT之家附游戏商品页（<a target=\"_blank\" href=\"https://store.steampowered.com/app/5301870/deep_rabbit_hole/\"><span class=\"link-text-start-with-http\">https://store.stea",
       "channel": "IT之家",
       "category": "资讯",
       "value": "免费领",
-      "url": "https://www.ithome.com/1/047/763.htm",
+      "url": "https://www.ithome.com/1/047/793.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-25T16:05:15.000Z",
-      "hot": 217,
+      "publishedAt": "2026-12-26T01:20:26.000Z",
+      "hot": 215,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
       ],
-      "_score": 4,
+      "_score": 3,
       "verified": true
+    },
+    {
+      "id": "rss-t9ft6r",
+      "title": "Steam 喜加一：农场生存游戏《Simple Farm》下架前免费领",
+      "desc": "<p data-vmark=\"d034\">IT之家 12 月 26 日消息，独立开发者 Charmeager 于 12 月 23 日宣布其早年制作的农场生存游戏《Simple Farm》将于近期从 Steam 商店下架，玩家可以在游戏下架前免费领取。IT之家附游戏商品页（<a href=\"https://store.steampowered.com/app/1264900/Simple_Farm/\" target=\"_blank\"><span class=\"link-text-start-with-http\">https://store.steampowered.com/app/1264900",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/047/781.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T00:17:03.000Z",
+      "hot": 216,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-tm32u2",
+      "title": "GOG 喜加一：奇幻风格点击冒险游戏《Memoria》免费领",
+      "desc": "<p data-vmark=\"6a18\">IT之家 12 月 26 日消息，GOG 现已开启奇幻点击冒险游戏《Memoria》免费领取“喜加一”活动，玩家可以在北京时间 2026 年 12 月 28 日 22:00 前免费领取，IT之家附游戏商品页（<a href=\"https://www.gog.com/en/game/memoria\" target=\"_blank\"><span class=\"link-text-start-with-http\">https://www.gog.com/en/game/memoria</span></a>）。</p><p data-vmark=\"828e\">",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/047/779.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T00:11:20.000Z",
+      "hot": 216,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-nupkrs",
+      "title": "低价网购 SIM 卡扫码后被骗 3 万元？山西警方破获一起诈骗案，5 人落网",
+      "desc": "<p data-vmark=\"b172\">IT之家 12 月 25 日消息，据央视新闻今日报道，山西怀仁市公安局破获一起电信网络诈骗案件，抓获 5 名犯罪嫌疑人。</p><p data-vmark=\"351f\">IT之家从节目中获悉，该团伙在网上低价销售电话卡，并在卡身张贴诈骗二维码，诱骗被害人扫码填写个人信息，进而转走存款。</p><p data-vmark=\"a7f2\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/7b8236e0-79d8-4cb4-b93b-8a",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/047/616.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-25T09:33:07.000Z",
+      "hot": 210,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
     },
     {
       "id": "rss-5ims9n",
