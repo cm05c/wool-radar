@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:45:18.310Z",
+  "updatedAt": "2026-12-26T08:35:46.919Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -8,6 +8,23 @@
     "linkVerified": true
   },
   "items": [
+    {
+      "id": "rss-4935z2",
+      "title": "免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖",
+      "desc": "最近 AI Agent 智能体应用的赛道真的是越来越卷，各个 AI 大厂都推出自家的智能体工具来疯狂争夺办公、开发、设计等领域的生产力用户。\n阿里终于也把「千问办公」推上台前，并放了个大招：新用户安装【桌面端】随意跑一个任务，即可免费领取一个月会员！随便白嫖！不用拉好友、不用看广告、不用绑卡。还内置了 Qwen 和 DeepSeek 等模型，对 Token 额度不足用户来说，简直是雪里送炭，咱先薅为敬了……\n「 前往查看原文.... 」异次元还有这些值得一看：腾讯 WorkBuddy 免费白嫖 DeepSeek 新模型 (国产 Codex / Claude Code 替代)DeepSeek H",
+      "channel": "异次元",
+      "category": "白嫖",
+      "value": "免费领",
+      "url": "https://www.iplaysoft.com/qwenwork.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-20T07:58:54.000Z",
+      "hot": 152,
+      "tags": [
+        "RSS",
+        "异次元软件·限免羊毛"
+      ],
+      "_score": 10
+    },
     {
       "id": "rss-fnvqpn",
       "title": "Fences 7 最新版激活码优惠！永久解决 Windows 桌面图标杂乱",
@@ -41,23 +58,6 @@
         "异次元软件·限免羊毛"
       ],
       "_score": 3
-    },
-    {
-      "id": "rss-4935z2",
-      "title": "免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖",
-      "desc": "最近 AI Agent 智能体应用的赛道真的是越来越卷，各个 AI 大厂都推出自家的智能体工具来疯狂争夺办公、开发、设计等领域的生产力用户。\n阿里终于也把「千问办公」推上台前，并放了个大招：新用户安装【桌面端】随意跑一个任务，即可免费领取一个月会员！随便白嫖！不用拉好友、不用看广告、不用绑卡。还内置了 Qwen 和 DeepSeek 等模型，对 Token 额度不足用户来说，简直是雪里送炭，咱先薅为敬了……\n「 前往查看原文.... 」异次元还有这些值得一看：腾讯 WorkBuddy 免费白嫖 DeepSeek 新模型 (国产 Codex / Claude Code 替代)DeepSeek H",
-      "channel": "异次元",
-      "category": "白嫖",
-      "value": "免费领",
-      "url": "https://www.iplaysoft.com/qwenwork.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-20T07:58:54.000Z",
-      "hot": 152,
-      "tags": [
-        "RSS",
-        "异次元软件·限免羊毛"
-      ],
-      "_score": 10
     },
     {
       "id": "rss-6ifs2f",
@@ -124,40 +124,6 @@
       "tags": [
         "RSS",
         "异次元软件·限免羊毛"
-      ],
-      "_score": 3
-    },
-    {
-      "id": "rss-u6fgsf",
-      "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/deathloop\">《DEATHLOOP》</a></p><p data-vmark=\"0002\">IT之家附《死亡循环》游戏简介：</p><p data-vmark=\"2440\" style=\"text-align: center;\"><img sr",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/047/763.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-25T16:05:15.000Z",
-      "hot": 217,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4
-    },
-    {
-      "id": "rss-unh36m",
-      "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
-      "desc": "<p data-vmark=\"f0f6\">IT之家 12 月 25 日消息，Perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1,000 美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 6,689 元人民币）</span>。</p><p data-vmark=\"eadf\">这部分额度独立于用户常规套餐额度之外，不会占用原有套餐权益，并将于 2027 年 1 月 2 日到期。</p><p data-vmark=\"ef85\" style=\"text-align: center;\"><img src=\"",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/047/753.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-25T14:46:30.000Z",
-      "hot": 217,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
       ],
       "_score": 3
     },
@@ -245,6 +211,130 @@
         "蓝点网·科技资讯"
       ],
       "_score": 2
+    },
+    {
+      "id": "rss-w1uwyy",
+      "title": "赛博领鸡蛋：GOG 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "免费领",
+      "url": "https://www.appinn.com/gog-memoria-free/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T07:26:01.000Z",
+      "hot": 219,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-e1sq73",
+      "title": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉 Cybercab 铺路",
+      "desc": "<p data-vmark=\"163a\">IT之家 12 月 26 日消息，日本国土交通省于 12 月 25 日宣布修订《道路运送车辆安全标准》，符合条件的无人驾驶车辆可不再配备方向盘、踏板和后视镜等装置，相关规定自 12 月 27 日起适用。这为特斯拉 Cybercab 一类车型进入日本市场扫除了硬件方面的一项重要法规障碍。</p><p style=\"text-align: center;\" data-vmark=\"7420\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/78174c37-6b45-4a53-8204-db",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/047/895.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T07:29:25.000Z",
+      "hot": 201,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-ehqrek",
+      "title": "惠科全彩电子纸及 MLED 玻璃基背板生产线项目点亮",
+      "desc": "<p data-vmark=\"b25f\">IT之家 12 月 26 日消息，12 月 26 日，惠科全彩电子纸及 MLED 玻璃基背板项目产线在四川省绵阳市涪城区正式点亮。</p><p data-vmark=\"2413\">据介绍，从商超货架上的电子价签到会议桌上的电子桌牌，电子纸借助环境光呈现文字和图像，具有功耗低、强光下可读等特点。</p><p style=\"text-align: center;\" data-vmark=\"5ad3\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1f7abe91-4a80-4c90-b8b",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/047/887.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T07:02:50.000Z",
+      "hot": 201,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-f235cx",
+      "title": "iOS 27.3.1 已部分修复：苹果隔空投送“零点击”漏洞被披露",
+      "desc": "<p data-vmark=\"44f1\">IT之家 12 月 26 日消息，安全研究团队 Calif 于 12 月 24 日发布研究，称苹果近日修复的 TLS 漏洞（CVE-2026-114015）不仅能用于窃听网络流量，<strong>还能被用来攻击隔空投送（AirDrop），苹果公司在 iOS 27.3.1 版本中已部分修复。</strong></p><p data-vmark=\"2906\">根据该团队分享的攻击演示，无需受害者操作，攻击者把恶意文件发到 iPhone 上并让它自动打开，即使隔空投送设置为默认的“仅限联系人”也无济于事。</p><p data-vmark=\"c68f\" st",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/047/871.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T06:06:05.000Z",
+      "hot": 202,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-hergqj",
+      "title": "Epic 喜加一：第一人称心理恐怖游戏《The Seven Enchantments》免费领",
+      "desc": "<p data-vmark=\"2521\">IT之家 12 月 26 日消息，Epic 游戏商城现已开启第一人称心理恐怖游戏《The Seven Enchantments》限时免费领取“喜加一”活动，<strong>玩家可以在北京时间 2026 年 12 月 30 日凌晨 4:02 前免费领取</strong>，IT之家附游戏商品页（<a href=\"https://store.epicgames.com/p/the-seven-enchantments-374db8\" target=\"_blank\"><span class=\"link-text-start-with-http\">https:/",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/047/822.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T03:45:10.000Z",
+      "hot": 204,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-u6fgsf",
+      "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 26 日消息，Epic 今日送出的游戏是《死亡循环》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 27 日公布。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/deathloop\">《DEATHLOOP》</a></p><p data-vmark=\"0002\">IT之家附《死亡循环》游戏简介：</p><p data-vmark=\"2440\" style=\"text-align: center;\"><img sr",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/047/763.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-25T16:05:15.000Z",
+      "hot": 217,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4
+    },
+    {
+      "id": "rss-unh36m",
+      "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
+      "desc": "<p data-vmark=\"f0f6\">IT之家 12 月 25 日消息，Perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1,000 美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 6,689 元人民币）</span>。</p><p data-vmark=\"eadf\">这部分额度独立于用户常规套餐额度之外，不会占用原有套餐权益，并将于 2027 年 1 月 2 日到期。</p><p data-vmark=\"ef85\" style=\"text-align: center;\"><img src=\"",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/047/753.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-25T14:46:30.000Z",
+      "hot": 217,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
     },
     {
       "id": "rss-srallu",
@@ -2419,42 +2509,6 @@
       "expiresAt": null,
       "publishedAt": "2026-12-12T08:57:00.000Z",
       "hot": 152,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4,
-      "verified": true
-    },
-    {
-      "id": "rss-7ign3y",
-      "title": "Steam 喜加二：《消逝的光芒》系列游戏两款付费 DLC 限时免费领",
-      "desc": "<p data-vmark=\"a90f\">IT之家 12 月 12 日消息，Techland 开发的僵尸生存动作游戏《消逝的光芒》（Dying Light）系列推出跨平台限时免费活动，两款原本需要付费购买的 DLC 现已开放免费领取，覆盖 Steam、Epic Games Store、PlayStation 和 XBOXX 平台，分别为《消逝的光芒》“Hellraid”包以及《消逝的光芒：困兽》的“动作巨星”必备包。</p><p style=\"text-align: center;\" data-vmark=\"d8e9\"><img src=\"https://img.ithome.com/news",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "5 折",
-      "url": "https://www.ithome.com/1/040/903.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-12T06:20:13.000Z",
-      "hot": 155,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-iehy6f",
-      "title": "Steam 喜加一：休闲跑酷游戏《Farmer Pug Dash》转付费前免费领",
-      "desc": "<p data-vmark=\"1d60\">IT之家 12 月 12 日消息，由 OneTonSkeleton 开发并发行的休闲跑酷游戏《Farmer Pug Dash》将于 2026 年 12 月 24 日起结束免费游玩，转为付费游戏，售价为 2.99 美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 20 元人民币）</span>。玩家只需在转为付费前将游戏添加至 Steam 游戏库，即可永久保留。IT之家附游戏商品页（<a href=\"https://store.steampowered.com/app/1221830/Farmer_Pug_Das",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/040/883.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-12T04:16:17.000Z",
-      "hot": 205,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
