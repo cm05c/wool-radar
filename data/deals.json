@@ -1,13 +1,30 @@
 {
-  "updatedAt": "2026-12-26T08:35:46.919Z",
+  "updatedAt": "2026-12-26T15:16:05.014Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 30,
+    "fetched": 31,
     "linkVerified": true
   },
   "items": [
+    {
+      "id": "rss-w1uwyy",
+      "title": "赛博领鸡蛋：GOG 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "免费领",
+      "url": "https://www.appinn.com/gog-memoria-free/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T07:26:01.000Z",
+      "hot": 219,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 2
+    },
     {
       "id": "rss-4935z2",
       "title": "免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖",
@@ -128,6 +145,40 @@
       "_score": 3
     },
     {
+      "id": "rss-e1sq73",
+      "title": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉 Cybercab 铺路",
+      "desc": "<p data-vmark=\"163a\">IT之家 12 月 26 日消息，日本国土交通省于 12 月 25 日宣布修订《道路运送车辆安全标准》，符合条件的无人驾驶车辆可不再配备方向盘、踏板和后视镜等装置，相关规定自 12 月 27 日起适用。这为特斯拉 Cybercab 一类车型进入日本市场扫除了硬件方面的一项重要法规障碍。</p><p style=\"text-align: center;\" data-vmark=\"7420\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/78174c37-6b45-4a53-8204-db",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/047/895.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T07:29:25.000Z",
+      "hot": 201,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-ehqrek",
+      "title": "惠科全彩电子纸及 MLED 玻璃基背板生产线项目点亮",
+      "desc": "<p data-vmark=\"b25f\">IT之家 12 月 26 日消息，12 月 26 日，惠科全彩电子纸及 MLED 玻璃基背板项目产线在四川省绵阳市涪城区正式点亮。</p><p data-vmark=\"2413\">据介绍，从商超货架上的电子价签到会议桌上的电子桌牌，电子纸借助环境光呈现文字和图像，具有功耗低、强光下可读等特点。</p><p style=\"text-align: center;\" data-vmark=\"5ad3\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1f7abe91-4a80-4c90-b8b",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/047/887.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T07:02:50.000Z",
+      "hot": 201,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2
+    },
+    {
       "id": "rss-urkewj",
       "title": "Vercel Token Pass AI订阅送上假期福利：重置用户已使用额度",
       "desc": "",
@@ -213,34 +264,34 @@
       "_score": 2
     },
     {
-      "id": "rss-w1uwyy",
-      "title": "赛博领鸡蛋：GOG 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "免费领",
-      "url": "https://www.appinn.com/gog-memoria-free/",
-      "expiresAt": null,
-      "publishedAt": "2026-12-26T07:26:01.000Z",
-      "hot": 219,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-e1sq73",
-      "title": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板，为引入特斯拉 Cybercab 铺路",
-      "desc": "<p data-vmark=\"163a\">IT之家 12 月 26 日消息，日本国土交通省于 12 月 25 日宣布修订《道路运送车辆安全标准》，符合条件的无人驾驶车辆可不再配备方向盘、踏板和后视镜等装置，相关规定自 12 月 27 日起适用。这为特斯拉 Cybercab 一类车型进入日本市场扫除了硬件方面的一项重要法规障碍。</p><p style=\"text-align: center;\" data-vmark=\"7420\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/78174c37-6b45-4a53-8204-db",
+      "id": "rss-qvxdk",
+      "title": "长城全新坦克 300 首次 OTA 开启推送：新增苹果 CarPlay、数字钥匙等",
+      "desc": "<p data-vmark=\"5c99\">IT之家 12 月 26 日消息，长城全新坦克 300 今日面向国内车主开启首次 OTA 推送，本次升级围绕 AI 座舱、苹果生态互联、电池管理与车机交互展开，Master Agent 智慧语音大模型正式上车。</p><p data-vmark=\"99d3\">IT之家从官方海报获悉，Master Agent 智慧语音大模型带来三项能力升级：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"ca07\"><strong>复杂出行智能规划</strong>：支持模糊地名识别、多途经点串联导航，行程可",
       "channel": "IT之家",
       "category": "资讯",
       "value": "",
-      "url": "https://www.ithome.com/1/047/895.htm",
+      "url": "https://www.ithome.com/1/047/968.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-26T07:29:25.000Z",
-      "hot": 201,
+      "publishedAt": "2026-12-26T11:39:24.000Z",
+      "hot": 213,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-uqhj3",
+      "title": "TCL Q10N 系列 SQD-Mini LED 电视发售：55~98 英寸 7999~31499 元",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 26 日消息，TCL Q10N 及 Q10N Pro 系列 SQD-Mini LED 电视现已在京东上架，IT之家汇总价格如下：</p><h3 data-vmark=\"5e86\">TCL Q10N</h3><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"ca3c\">98 英寸：首发价 24999 元，叠加国补后 23499 元，叠加 500 元券后 22999 元</p></li><li><p data-vmark=\"742f\">85 英寸：首发价 15999 元，叠加国补后 1",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/047/961.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T10:45:05.000Z",
+      "hot": 217,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
@@ -249,21 +300,21 @@
       "verified": true
     },
     {
-      "id": "rss-ehqrek",
-      "title": "惠科全彩电子纸及 MLED 玻璃基背板生产线项目点亮",
-      "desc": "<p data-vmark=\"b25f\">IT之家 12 月 26 日消息，12 月 26 日，惠科全彩电子纸及 MLED 玻璃基背板项目产线在四川省绵阳市涪城区正式点亮。</p><p data-vmark=\"2413\">据介绍，从商超货架上的电子价签到会议桌上的电子桌牌，电子纸借助环境光呈现文字和图像，具有功耗低、强光下可读等特点。</p><p style=\"text-align: center;\" data-vmark=\"5ad3\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/1f7abe91-4a80-4c90-b8b",
+      "id": "rss-2opsqf",
+      "title": "华为 Pura X View 阔直板推送鸿蒙 HarmonyOS 7.0.0.136 SP8 版本：新增轮班制闹钟、智感畅行模式等",
+      "desc": "<p data-vmark=\"504c\">IT之家 12 月 26 日消息，华为 Pura X View 阔直板等机型推送鸿蒙 HarmonyOS 7.0.0.136 SP8 版本，本次更新时钟支持轮班制闹钟，可根据班次设置闹钟，同时新增智感畅行模式。</p><h3 data-vmark=\"b76f\">IT之家整理如下：</h3><p data-vmark=\"b0d5\"><strong>时钟</strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"3b2b\">新增轮班制闹钟，支持根据不同班次情况自定义闹钟，起床闹钟设置更便捷",
       "channel": "IT之家",
       "category": "资讯",
       "value": "",
-      "url": "https://www.ithome.com/1/047/887.htm",
+      "url": "https://www.ithome.com/1/047/925.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-26T07:02:50.000Z",
-      "hot": 201,
+      "publishedAt": "2026-12-26T08:57:03.000Z",
+      "hot": 150,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
       ],
-      "_score": 2,
+      "_score": 3,
       "verified": true
     },
     {
@@ -2212,23 +2263,6 @@
       "verified": true
     },
     {
-      "id": "rss-kepnuj",
-      "title": "腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.appinn.com/tencent-cloud-261212/",
-      "expiresAt": null,
-      "publishedAt": "2026-12-12T08:54:27.000Z",
-      "hot": 207,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 4
-    },
-    {
       "id": "rss-jw8cn4",
       "title": "iOS / iPadOS 27.3 推送：中国用户迎来 Apple 智能首秀，阿里千问成苹果 AI 入华关键伙伴",
       "desc": "<p data-vmark=\"0000\">IT之家 12 月 15 日消息，苹果公司今天（12 月 15 日）发布公告，宣布伴随着今日发布的 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 软件更新，<strong>苹果面向中国 &nbsp;iPhone、iPad 和 Mac 用户带来首批 Apple 智能体验。</strong></p><p style=\"text-align: center;\" data-vmark=\"ff62\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f2",
@@ -2427,42 +2461,6 @@
       "verified": true
     },
     {
-      "id": "rss-usbciu",
-      "title": "腾讯云双 12 秒杀开启！58 元/年超低价 VPS 服务器，还免费送 .xyz 域名",
-      "desc": "一年一度的腾讯云双 12 秒杀、阿里云双 12 大促终于来了！如果你最近正好想搞台 VPS 服务器搭建个人网站、跑跑 Docker 开源项目，或者给小程序找个后台，这波活动真的很难不心动。\n\n平时动辄大几百上千的 VPS 云服务器，这次直接打到了地板价，最低一年只要 58 元，折合下来一个月连杯奶茶钱都不到…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
-      "channel": "异次元",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.iplaysoft.com/news/6670",
-      "expiresAt": null,
-      "publishedAt": "2026-12-12T14:37:06.000Z",
-      "hot": 217,
-      "tags": [
-        "RSS",
-        "异次元软件·限免羊毛"
-      ],
-      "_score": 10,
-      "verified": true
-    },
-    {
-      "id": "rss-pgznet",
-      "title": "微软停止向 Win10 用户推送 Microsoft 365 新功能，并计划回滚至 2608 版",
-      "desc": "<p data-vmark=\"e7ff\">IT之家 12 月 12 日消息，微软计划将部分运行 Windows 10、Windows Server 2019 和 Windows Server 2022 的设备上的 Microsoft 365 Apps 回滚至 2608 版。</p><p data-vmark=\"7620\">该版本是微软针对上述操作系统提供功能更新的最后一个版本，此后将不再获得新功能，但仍会继续接收安全更新。</p><p data-vmark=\"a37c\">根据微软发布的 Microsoft 365 管理中心通知，部分设备上的 Microsoft 365 Apps 已经更新至高于",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/041/048.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-12T14:40:06.000Z",
-      "hot": 212,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
       "id": "rss-nlcyfe",
       "title": "自动“喜加一”：开发者推出 Free Game Claimer 浏览器扩展，可自动领取各大平台限免游戏",
       "desc": "<p data-vmark=\"ebd3\">IT之家 12 月 13 日消息，据外媒 VideoCardz 报道称，一位 GitHub 用户 spin311 开发了一款自动化浏览器扩展程序 Free Game Claimer，可以自动领取各大平台免费“喜加一”游戏，支持 Chrome 及 &nbsp;Firefox &nbsp;使用。</p><p data-vmark=\"adb0\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f2b59992-c240-45df-aaf7",
@@ -2496,24 +2494,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-45hwki",
-      "title": "郑州日产猎电 E6 皮卡开启预售，长平货箱版 14.78 万元起",
-      "desc": "<p data-vmark=\"0b43\">IT之家 12 月 12 日消息，郑州日产旗下纯电皮卡猎电 E6 长平货箱版已于 12 月 7 日开启预售，预售价 14.78 万元起。预售期间支付 1000 元订金可抵扣 2000 元购车款，官方同步公布 8000 元现金优惠、2 年 8 万元零息金融方案、首任非营运车主电池终身质保及赠送充电桩等权益。</p><p data-vmark=\"878e\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/801f2b8c-5914-42",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/040/976.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-12T08:57:00.000Z",
-      "hot": 152,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4,
       "verified": true
     }
   ]
