@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:31:58.583Z",
+  "updatedAt": "2026-12-27T09:26:18.436Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -111,74 +111,6 @@
       "_score": 2
     },
     {
-      "id": "rss-ky68v",
-      "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 27 日消息，Epic 今日送出的游戏是《UNBEATABLE》，原价 98 元，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 28 日公布。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/unbeatable-e0ea49\">《UNBEATABLE》</a></p><p style=\"text-align: center;\" data-vmark=\"db07\"><img src=\"https://img.ith",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/047/992.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-26T16:05:18.000Z",
-      "hot": 207,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4
-    },
-    {
-      "id": "rss-jul25",
-      "title": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元",
-      "desc": "<p data-vmark=\"7a1f\">IT之家 12 月 26 日消息，华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80 Pro、Mate 80 Pro Max 和 Mate 80 RS 非凡大师四款机型，售价 4199 元至 9999 元。</p><p data-vmark=\"4de9\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/aa740cf5-fb13-4362-b2d7-aa13db00f015",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/047/990.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-26T15:34:17.000Z",
-      "hot": 206,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-77beu",
-      "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
-      "desc": "<p data-vmark=\"5e1c\">IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。</p><h3 data-vmark=\"86fb\">IT之家整理如下：</h3><p data-vmark=\"ae02\"><strong>系统</strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"69aa\">新增录屏批注功能，录屏时支持实时手写、",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/047/988.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-26T15:03:12.000Z",
-      "hot": 155,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3
-    },
-    {
-      "id": "rss-qvxdk",
-      "title": "长城全新坦克 300 首次 OTA 开启推送：新增苹果 CarPlay、数字钥匙等",
-      "desc": "<p data-vmark=\"5c99\">IT之家 12 月 26 日消息，长城全新坦克 300 今日面向国内车主开启首次 OTA 推送，本次升级围绕 AI 座舱、苹果生态互联、电池管理与车机交互展开，Master Agent 智慧语音大模型正式上车。</p><p data-vmark=\"99d3\">IT之家从官方海报获悉，Master Agent 智慧语音大模型带来三项能力升级：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"ca07\"><strong>复杂出行智能规划</strong>：支持模糊地名识别、多途经点串联导航，行程可",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/047/968.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-26T11:39:24.000Z",
-      "hot": 213,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3
-    },
-    {
       "id": "rss-urkewj",
       "title": "Vercel Token Pass AI订阅送上假期福利：重置用户已使用额度",
       "desc": "",
@@ -262,6 +194,146 @@
         "蓝点网·科技资讯"
       ],
       "_score": 2
+    },
+    {
+      "id": "rss-4lwu04",
+      "title": "贝尔金推出 10000mAh 半固态 60W 移动电源：2C+1A，到手价 435.1 元",
+      "desc": "<p data-vmark=\"dd0b\">IT之家 12 月 27 日消息，贝尔金推出 10000mAh 半固态 60W 快充移动电源，现已开售，标价 539 元，到手价 435.1 元。</p><p style=\"text-align: center;\" data-vmark=\"8662\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e4ea9ff7-6e3e-44dd-b187-2558c1d1457b.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1321\" da",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/048/196.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-27T08:51:50.000Z",
+      "hot": 152,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-55pfd4",
+      "title": "腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间",
+      "desc": "<p data-vmark=\"bbc9\">IT之家 12 月 27 日消息，据IT之家网友反馈，腾讯网盘内测名额今日开始发放，免费用户提供 5GB 空间，升级为 Buddy One 会员，存储容量将提升至 1024GB。</p><p data-vmark=\"a0b0\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/931804da-6372-48f0-9d79-e9fc2802da03.jpg\" w=\"1080\" h=\"1422\" data-vmark=\"9f52\" da",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/048/181.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-27T08:13:58.000Z",
+      "hot": 153,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-63so5i",
+      "title": "特斯拉 FSD v15.2 北美推送，支持点选停车位及通过 Grok 语音启动辅助驾驶",
+      "desc": "<p data-vmark=\"fcb0\">IT之家 12 月 27 日消息，据特斯拉软件追踪平台 Teslascope 以及科技媒体 Not a Tesla App 报道，特斯拉已于美国当地时间 12 月 25 日开始向早期体验用户推送版本号为 2026.44.25.15 的软件更新，其中包含最新的 FSD (Supervised) v15.2。此前，特斯拉官方 X 账号已于美国当地时间 12 月 24 日提前预览了新版本的点选泊车特性，员工车辆则在平安夜率先收到测试版本。</p><p style=\"text-align: center;\" data-vmark=\"a250\"><img src",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/048/161.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-27T07:12:36.000Z",
+      "hot": 154,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-8vbfjv",
+      "title": "AOC 推出“Q27G41HE”27 英寸显示器：2K 210Hz 超频，841 元（国补后 799 元）",
+      "desc": "<p data-vmark=\"1f98\">IT之家 12 月 27 日消息，AOC 现已在京东上架型号为“Q27G41HE”的 27 英寸显示器，该机主打 2K 210Hz 超频，定价为 841 元，部分地区国补后低至 799 元。</p><p style=\"text-align: center;\" data-vmark=\"c778\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/08998542-083e-436a-85d6-ea66235a309e.png\" w=\"620\" h=\"912\" data-weibo=\"0\" c",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/048/106.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-27T05:35:17.000Z",
+      "hot": 156,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-ky68v",
+      "title": "Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 27 日消息，Epic 今日送出的游戏是《UNBEATABLE》，原价 98 元，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 28 日公布。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/unbeatable-e0ea49\">《UNBEATABLE》</a></p><p style=\"text-align: center;\" data-vmark=\"db07\"><img src=\"https://img.ith",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/047/992.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T16:05:18.000Z",
+      "hot": 207,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4
+    },
+    {
+      "id": "rss-jul25",
+      "title": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元",
+      "desc": "<p data-vmark=\"7a1f\">IT之家 12 月 26 日消息，华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80 Pro、Mate 80 Pro Max 和 Mate 80 RS 非凡大师四款机型，售价 4199 元至 9999 元。</p><p data-vmark=\"4de9\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/aa740cf5-fb13-4362-b2d7-aa13db00f015",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/047/990.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T15:34:17.000Z",
+      "hot": 206,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-77beu",
+      "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
+      "desc": "<p data-vmark=\"5e1c\">IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。</p><h3 data-vmark=\"86fb\">IT之家整理如下：</h3><p data-vmark=\"ae02\"><strong>系统</strong></p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"69aa\">新增录屏批注功能，录屏时支持实时手写、",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/047/988.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T15:03:12.000Z",
+      "hot": 155,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
+    },
+    {
+      "id": "rss-qvxdk",
+      "title": "长城全新坦克 300 首次 OTA 开启推送：新增苹果 CarPlay、数字钥匙等",
+      "desc": "<p data-vmark=\"5c99\">IT之家 12 月 26 日消息，长城全新坦克 300 今日面向国内车主开启首次 OTA 推送，本次升级围绕 AI 座舱、苹果生态互联、电池管理与车机交互展开，Master Agent 智慧语音大模型正式上车。</p><p data-vmark=\"99d3\">IT之家从官方海报获悉，Master Agent 智慧语音大模型带来三项能力升级：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"ca07\"><strong>复杂出行智能规划</strong>：支持模糊地名识别、多途经点串联导航，行程可",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/047/968.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T11:39:24.000Z",
+      "hot": 213,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
     },
     {
       "id": "rss-uqhj3",
@@ -2395,78 +2467,6 @@
       "expiresAt": null,
       "publishedAt": "2026-12-14T01:12:18.000Z",
       "hot": 204,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-8wevm0",
-      "title": "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%",
-      "desc": "<p data-vmark=\"eb61\">IT之家 12 月 13 日消息，MiniMax 今日表示，近期部分用户反馈了 M Plan 中的 MiniMax M4 消耗速度问题。官方认为，目前解决这个问题的实质是提供不同价格档位的模型选择。但是太多的选择又会造成效果的割裂。</p><blockquote><p data-vmark=\"6c9b\"><strong>鉴于 DeepSeek Flash 是目前国产最好的 Flash 模型</strong>，即日起，M Plan 订阅套餐除了自有模型，<strong>也正式支持自部署的 DeepSeek Flash 模型</strong>，用户可在 M",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/041/188.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-13T08:34:13.000Z",
-      "hot": 156,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-8h0mzw",
-      "title": "腾讯 WorkBuddy：教师认证奖励从 1000 积分升级至 2000 积分",
-      "desc": "<p data-vmark=\"2e6e\">IT之家 12 月 13 日消息，今年 9 月，腾讯 WorkBuddy 推出教师积分福利，通过“中国教师”小程序完成认证的各级各类学校在职教师，即可免费领取 1000 积分。</p><p data-vmark=\"50ba\">腾讯 WorkBuddy 今日宣布，即日起，<strong>认证奖励将从 1000 积分升级至 2000 积分</strong>，同时活动计划将持续至 2027 年 3 月 31 日，具体以活动页面为准。<strong>首次领取限量 100 万份</strong>，先到先得。</p><p data-vmark=\"cedd\">IT之",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/041/195.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-13T09:07:08.000Z",
-      "hot": 156,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-8j7tdc",
-      "title": "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器",
-      "desc": "<p data-vmark=\"3532\">IT之家 12 月 13 日消息，铁威马 F2-213 两盘位 NAS 现已在京东开售，<strong>补贴到手价约 1439.1 元</strong>。该产品采用八核处理器，最高可扩容至 64TB。</p><p data-vmark=\"36cd\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/ccd1499d-8e1f-471b-957c-f2476ad81bd4.jpg\" w=\"923\" h=\"1574\" data-weibo",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/041/191.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-13T08:52:37.000Z",
-      "hot": 156,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 6,
-      "verified": true
-    },
-    {
-      "id": "rss-8z5ukt",
-      "title": "长城魏牌 V8X/V9X 纯电版提前至下周上市：考虑用户用车时间和补贴申领等情况",
-      "desc": "<p data-vmark=\"3799\">IT之家 12 月 13 日消息，今日，长城魏牌执行副总经理谭健对外发文透露，魏牌 V8X EV、V9X EV 上市节奏将提前，新车确定于下周正式上市，具体上市日期等待官方团队后续预告。</p><p style=\"text-align: center;\" data-vmark=\"4ec9\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3ccfe8f3-1378-4b59-a740-23565bd4dc8f.png\" w=\"750\" h=\"466\" data-snap-from=\"%7",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/041/183.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-13T08:05:35.000Z",
-      "hot": 156,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
