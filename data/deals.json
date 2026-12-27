@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27T09:26:18.436Z",
+  "updatedAt": "2026-12-27T16:37:39.753Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 30,
+    "fetched": 29,
     "linkVerified": true
   },
   "items": [
@@ -94,21 +94,38 @@
       "_score": 2
     },
     {
-      "id": "rss-usbcit",
-      "title": "双 12 大促 6 折起！Fences 7 / Start11 / Unfold / Groupy 等…",
-      "desc": "一年一度正版软件应用双 12 年终打折大促特惠现已开启！本次活动荔枝精选了数十款软件，涵盖桌面整理、系统美化、文件预览和搜索等实用功能。\n\n其中，Fences 7 和 Start11 刚刚迎来大版本更新，现在入手新版还能享受折扣优惠。Mac 用户也可以看看 Unfold 和 Scherlokk 等热门软件。还有 Mountain Duck 挂载网…… 「 前往查看原文.... 」异次元首页  |  微信公众号  |  关注微博  |  软件精选  |  软件激活码折扣]]>",
-      "channel": "异次元",
-      "category": "白嫖",
-      "value": "6 折",
-      "url": "https://www.iplaysoft.com/news/6671",
+      "id": "rss-4lwu04",
+      "title": "贝尔金推出 10000mAh 半固态 60W 移动电源：2C+1A，到手价 435.1 元",
+      "desc": "<p data-vmark=\"dd0b\">IT之家 12 月 27 日消息，贝尔金推出 10000mAh 半固态 60W 快充移动电源，现已开售，标价 539 元，到手价 435.1 元。</p><p style=\"text-align: center;\" data-vmark=\"8662\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e4ea9ff7-6e3e-44dd-b187-2558c1d1457b.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1321\" da",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/048/196.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-13T14:27:40.000Z",
-      "hot": 217,
+      "publishedAt": "2026-12-27T08:51:50.000Z",
+      "hot": 152,
       "tags": [
         "RSS",
-        "异次元软件·限免羊毛"
+        "IT之家·资讯线报"
       ],
-      "_score": 2
+      "_score": 3
+    },
+    {
+      "id": "rss-55pfd4",
+      "title": "腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间",
+      "desc": "<p data-vmark=\"bbc9\">IT之家 12 月 27 日消息，据IT之家网友反馈，腾讯网盘内测名额今日开始发放，免费用户提供 5GB 空间，升级为 Buddy One 会员，存储容量将提升至 1024GB。</p><p data-vmark=\"a0b0\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/931804da-6372-48f0-9d79-e9fc2802da03.jpg\" w=\"1080\" h=\"1422\" data-vmark=\"9f52\" da",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/048/181.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-27T08:13:58.000Z",
+      "hot": 153,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
     },
     {
       "id": "rss-urkewj",
@@ -196,39 +213,39 @@
       "_score": 2
     },
     {
-      "id": "rss-4lwu04",
-      "title": "贝尔金推出 10000mAh 半固态 60W 移动电源：2C+1A，到手价 435.1 元",
-      "desc": "<p data-vmark=\"dd0b\">IT之家 12 月 27 日消息，贝尔金推出 10000mAh 半固态 60W 快充移动电源，现已开售，标价 539 元，到手价 435.1 元。</p><p style=\"text-align: center;\" data-vmark=\"8662\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e4ea9ff7-6e3e-44dd-b187-2558c1d1457b.jpg?x-bce-process=image/format,f_auto\" w=\"1440\" h=\"1321\" da",
-      "channel": "IT之家",
-      "category": "资讯",
+      "id": "rss-1w75qw",
+      "title": "HandBrake 官方绿色中文版 - 开源免费视频格式转换/压缩转码压制工具 (跨平台)",
+      "desc": "无论是下载高清电影，还是用手机录制的视频，很多时候文件体积都非常巨大。收藏保存或分享时会比较麻烦，因此常备一款真正好用的免费视频压缩压制/格式转换软件是很有必要的。\n网上视频处理工具非常繁多，收费免费的一大堆，很多人根本不知道怎么选。而在尝试过的软件中，我认为 Handbrake 可能是最好的开源免费跨平台视频压缩和格式转换软件了！作为一款万能视频转码压制工具 (压片/转换格式)，它不仅免费，还跨平台支持 Win、Mac、Linux 系统……\n「 前往查看原文.... 」异次元还有这些值得一看：Apowersoft 视频编辑王 - 快速分割/剪辑/合并/缩放/裁剪/加马赛克等多轨道编辑器Gil",
+      "channel": "异次元",
+      "category": "白嫖",
       "value": "",
-      "url": "https://www.ithome.com/1/048/196.htm",
+      "url": "https://www.iplaysoft.com/handbrake.html",
       "expiresAt": null,
-      "publishedAt": "2026-12-27T08:51:50.000Z",
-      "hot": 152,
+      "publishedAt": "2026-12-27T12:10:08.000Z",
+      "hot": 149,
       "tags": [
         "RSS",
-        "IT之家·资讯线报"
+        "异次元软件·限免羊毛"
       ],
       "_score": 3,
       "verified": true
     },
     {
-      "id": "rss-55pfd4",
-      "title": "腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间",
-      "desc": "<p data-vmark=\"bbc9\">IT之家 12 月 27 日消息，据IT之家网友反馈，腾讯网盘内测名额今日开始发放，免费用户提供 5GB 空间，升级为 Buddy One 会员，存储容量将提升至 1024GB。</p><p data-vmark=\"a0b0\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/931804da-6372-48f0-9d79-e9fc2802da03.jpg\" w=\"1080\" h=\"1422\" data-vmark=\"9f52\" da",
+      "id": "rss-6r63gk",
+      "title": "比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用",
+      "desc": "<p data-vmark=\"c247\">IT之家 12 月 27 日消息，在今晚举行的比亚迪智能化发布会上，比亚迪正式发布了天神之眼 C 城市领航（视觉版），<strong>即日起开启分批 OTA 推送，覆盖 300 万用户，并承诺终身免费。</strong></p><p style=\"text-align: center;\" data-vmark=\"ba65\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/bdda2543-7bfc-427b-b319-6aa368667219.jpg?x-bce-process=imag",
       "channel": "IT之家",
       "category": "资讯",
       "value": "",
-      "url": "https://www.ithome.com/1/048/181.htm",
+      "url": "https://www.ithome.com/1/048/226.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-27T08:13:58.000Z",
-      "hot": 153,
+      "publishedAt": "2026-12-27T11:52:59.000Z",
+      "hot": 154,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
       ],
-      "_score": 3,
+      "_score": 6,
       "verified": true
     },
     {
