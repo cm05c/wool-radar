@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28T00:59:56.142Z",
+  "updatedAt": "2026-12-28T08:01:24.593Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 28,
+    "fetched": 26,
     "linkVerified": true
   },
   "items": [
@@ -111,40 +111,6 @@
       "_score": 2
     },
     {
-      "id": "rss-8ncl1c",
-      "title": "Epic 喜加一：《纪念碑谷 3》游戏免费领取",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 28 日消息，Epic 今日送出的游戏是《<strong>纪念碑谷 3</strong>》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 29 日公布。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/monument-valley-3-e8f642\">《纪念碑谷 3》</a></p><p style=\"text-align: center;\" data-vmark=\"c248\"><img src=\"https:/",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/048/266.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-27T16:05:26.000Z",
-      "hot": 156,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4
-    },
-    {
-      "id": "rss-6r63gk",
-      "title": "比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用",
-      "desc": "<p data-vmark=\"c247\">IT之家 12 月 27 日消息，在今晚举行的比亚迪智能化发布会上，比亚迪正式发布了天神之眼 C 城市领航（视觉版），<strong>即日起开启分批 OTA 推送，覆盖 300 万用户，并承诺终身免费。</strong></p><p style=\"text-align: center;\" data-vmark=\"ba65\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/bdda2543-7bfc-427b-b319-6aa368667219.jpg?x-bce-process=imag",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/048/226.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-27T11:52:59.000Z",
-      "hot": 154,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 6
-    },
-    {
       "id": "rss-urkewj",
       "title": "Vercel Token Pass AI订阅送上假期福利：重置用户已使用额度",
       "desc": "",
@@ -177,6 +143,94 @@
         "蓝点网·科技资讯"
       ],
       "_score": 4
+    },
+    {
+      "id": "rss-x0ywhq",
+      "title": "三星 Galaxy S23 Ultra 国行版推送 One UI 9.0 版本：盖乐世 AI 升级，三星健康焕新",
+      "desc": "<p data-vmark=\"375e\">IT之家 12 月 28 日消息，三星 Galaxy S23 系列国行版今日迎来 One UI 9.0 大版本更新，覆盖中国内地地区在售机型，更新说明显示，本次升级涵盖盖乐世 AI、快捷面板、隐私安全、三星健康、Bixby、辅助功能等板块。</p><p style=\"text-align: center;\" data-vmark=\"657d\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e3805b4b-d11c-47f5-8da6-20892a947107.jpg\" w=\"720\"",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/048/466.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-28T07:28:00.000Z",
+      "hot": 220,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-59v66f",
+      "title": "赛博领鸡蛋：Epic 免费送《纪念碑谷 3》，仅限 24 小时",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.appinn.com/epic-monument-valley-3-free/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-28T02:55:46.000Z",
+      "hot": 153,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 4,
+      "verified": true
+    },
+    {
+      "id": "rss-ozush1",
+      "title": "谷歌反重力现已支持将应用部署到GCP 符合条件的用户可免费上线10个应用",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156715.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-28T01:00:00.000Z",
+      "hot": 211,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-8ncl1c",
+      "title": "Epic 喜加一：《纪念碑谷 3》游戏免费领取",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 28 日消息，Epic 今日送出的游戏是《<strong>纪念碑谷 3</strong>》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 29 日公布。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/monument-valley-3-e8f642\">《纪念碑谷 3》</a></p><p style=\"text-align: center;\" data-vmark=\"c248\"><img src=\"https:/",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/048/266.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-27T16:05:26.000Z",
+      "hot": 156,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4
+    },
+    {
+      "id": "rss-6r63gk",
+      "title": "比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用",
+      "desc": "<p data-vmark=\"c247\">IT之家 12 月 27 日消息，在今晚举行的比亚迪智能化发布会上，比亚迪正式发布了天神之眼 C 城市领航（视觉版），<strong>即日起开启分批 OTA 推送，覆盖 300 万用户，并承诺终身免费。</strong></p><p style=\"text-align: center;\" data-vmark=\"ba65\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/bdda2543-7bfc-427b-b319-6aa368667219.jpg?x-bce-process=imag",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/048/226.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-27T11:52:59.000Z",
+      "hot": 154,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 6
     },
     {
       "id": "rss-o60hnz",
@@ -2468,42 +2522,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-ifsuie",
-      "title": "特斯拉 2026 假日更新北美推送：AI4 车型迎来 FSD V15.1.1",
-      "desc": "<p data-vmark=\"3172\">IT之家 12 月 14 日消息，当地时间 12 月 13 日，特斯拉的 2026 年假日更新已正式开始向北美 AI4 车辆推送，并且附带 FSD V15.1.1 版本。</p><p style=\"text-align: center;\" data-vmark=\"d5a6\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d6406afc-90ba-423c-aa65-be5fc153d268.jpg\" w=\"900\" h=\"360\" data-vmark=\"41aa\" data-wei",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/041/340.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-14T01:36:53.000Z",
-      "hot": 205,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-h4ijhc",
-      "title": "曝奥迪 A6L 汽车经销商端降至 26 万元起，月销不足 5000 辆",
-      "desc": "<p data-vmark=\"a069\">IT之家 12 月 14 日消息，据蓝鲸新闻 12 月 13 日报道，<strong>目前经销商端 A6L 最低 26 万元起</strong>。</p><p data-vmark=\"994a\">懂车帝显示，2026 款奥迪 A6L 40 TFSI 豪华动感型补贴后 26.71 万元起，汽车之家同一车型报价 26.96 万元起，置换价格低至 25.66 万元。</p><p data-vmark=\"6a9b\">IT之家注意到，该车型指导价为 42.79 万元，<strong>报道中的价格较指导价优惠约 16 万元</strong>。</p><p data",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/041/317.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-14T01:12:18.000Z",
-      "hot": 204,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
       "verified": true
     }
   ]
