@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:56:25.912Z",
+  "updatedAt": "2026-12-29T23:30:13.557Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -94,6 +94,159 @@
       "_score": 2
     },
     {
+      "id": "rss-6pzup4",
+      "title": "Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 30 日消息，Epic 今日送出的游戏是《岛屿生存者》（The Survivalists），支持中文。<strong>一旦领取永久入库，限时 24 小时</strong>。下一款免费游戏将于 12 月 31 日公布。</p><p data-vmark=\"0001\">领取链接：《<a target=\"_blank\" href=\"https://store.epicgames.com/zh-CN/p/the-survivalists-a43bfc\">岛屿生存者</a>》</p><p data-vmark=\"12a3\" style=\"te",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/049/438.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-29T16:05:36.000Z",
+      "hot": 154,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4
+    },
+    {
+      "id": "rss-68y8ax",
+      "title": "蔚来 Banyan 榕 4.0.0 开启推送：更新超 40 项功能，世界模型 NWM 3.0 正式上车",
+      "desc": "<p data-vmark=\"c675\">IT之家 12 月 29 日消息，蔚来宣布为当前 Banyan 榕 3.5.0 及以上的 ES6、EC7、ET7、ES8、ET5、ET5T 车主开启 Banyan 榕 4.0.0 CN 版本的分批次推送（EC6 与 ES7 因备案流程尚未启动）。</p><p data-vmark=\"e939\">这是 Banyan 榕智能系统的第 44 个版本，覆盖智能辅助驾驶与智能座舱两大板块，新增及优化功能超过 40 项。</p><p data-vmark=\"e606\" style=\"text-align: center;\"><img src=\"https://im",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/049/428.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-29T14:47:58.000Z",
+      "hot": 154,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
+    },
+    {
+      "id": "rss-68efpk",
+      "title": "韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方",
+      "desc": "<p data-vmark=\"d8be\">IT之家 12 月 29 日消息，据韩国《朝鲜日报》（Chosun Ilbo）当地时间 12 月 29 日报道，韩国警方已逮捕并将 30 名涉嫌在美国大学入学考试中进行有组织作弊的人员移送检方，涉案人员包括留学机构院长、中间人、考生及家长。</p><p style=\"text-align: center;\" data-vmark=\"0ff8\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8ee13322-f0fe-4fa8-afb5-d8e95f4a3331.jpg?x-bce-pr",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/049/427.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-29T14:43:03.000Z",
+      "hot": 154,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
+    },
+    {
+      "id": "rss-67auiu",
+      "title": "Steam 新一周游戏销量榜公布：《流放之路 2》连冠全球，《双人成行》登顶国区",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 29 日消息，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 12 月 22 日 - 2026 年 12 月 29 日，无免费游戏），《流放之路 2》蝉联全球付费游戏榜首，国区榜单则由 -80% 折扣的《双人成行》登顶，《逃离塔科夫》本期在双榜均大幅攀升。</p><p data-vmark=\"0001\">全球榜单：</p><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"0002\">《流放之路 2》</p></li><li><p data-vm",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/049/425.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-29T14:31:06.000Z",
+      "hot": 154,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-65ngqr",
+      "title": "Epic 喜加一：休闲动作游戏《Two Skateboards Driving Simulator》免费领",
+      "desc": "<p data-vmark=\"aa6a\">IT之家 12 月 29 日消息，由 Atomic Fabrik 开发并发行的休闲动作游戏《Two Skateboards Driving Simulator》现已在 Epic 游戏商城开放免费领取。</p><p data-vmark=\"4f8e\">需要注意的是，本次限免并非 Epic 官方活动，而是由开发团队自行发起的特别促销，限免将于北京时间 2027 年 1 月 11 日上午 7 点结束，IT之家附游戏商品页（<a href=\"https://store.epicgames.com/p/two-skateboards-driving-simula",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/049/422.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-29T14:24:15.000Z",
+      "hot": 154,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4
+    },
+    {
+      "id": "rss-64jvk1",
+      "title": "Steam 喜加一：多人派对游戏《果冻碰碰乐》下架前免费领",
+      "desc": "<p data-vmark=\"1386\">IT之家 12 月 29 日消息，开发团队 JellyPangPang 宣布旗下多人派对游戏《果冻碰碰乐（Pop! JellyPangPang）》将从 2027 年 1 月 5 日起下架，玩家可以在游戏下架前免费领取，IT之家附 Steam 商品页（<a href=\"https://store.steampowered.com/app/5396440/%E6%9E%9C%E5%86%BB%E7%A2%B0%E7%A2%B0%E4%B9%90_Pop_JellyPangPang/\" target=\"_blank\"><span class=\"link-te",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/049/420.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-29T14:18:44.000Z",
+      "hot": 154,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
+    },
+    {
+      "id": "rss-5rwlwq",
+      "title": "Epic 喜加一：原价 9 元恐怖游戏《Together After Dark》再度免费领",
+      "desc": "<p data-vmark=\"766d\">IT之家 12 月 29 日消息，开发商 ALMNHALI 旗下心理恐怖游戏《Together After Dark》在 Epic 游戏商城再度开启限时免费“喜加一”领取活动，活动将持续至北京时间明年 1 月 2 日，游戏在国区定价为 9 元，IT之家附游戏商品页（<a href=\"https://store.epicgames.com/p/together-after-dark-fa0ce0?lang\" target=\"_blank\"><span class=\"link-text-start-with-http\">https://store.epic",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/049/418.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-29T14:06:58.000Z",
+      "hot": 153,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
+    },
+    {
+      "id": "rss-58nt53",
+      "title": "量产电车纽北圈速第一：53.99 万元起比亚迪腾势 Z 正式上市",
+      "desc": "<p data-vmark=\"e8ec\">IT之家 12 月 29 日消息，比亚迪腾势 Z 今日正式上市（今年 7 月开启预售，预售价 68 万元起），至高独享终身免费闪充权益，全系赠送智能家用充电桩。IT之家汇总价格如下：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"0939\">Coupe 硬顶版：53.99 万元，零百 2.25s，碳纤维车顶，250L 后备箱</p></li><li><p data-vmark=\"510a\">Spider 敞篷版：60.99 万元，电动软顶 + 蓝牙遥控开关篷，动力 1604ps</p></l",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/049/404.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-29T13:13:19.000Z",
+      "hot": 153,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-5l6bjy",
+      "title": "VAXEE 推出 XE V3 Wireless (8K) 鼠标：左右非对称外形，1190 元",
+      "desc": "<p data-vmark=\"c06d\">IT之家 12 月 29 日消息，外设品牌 VAXEE 今日推出了 XE V3 Wireless (8K) 鼠标。这一型号在延续 XE 系列宽大背部曲线的同时非对称地调整了左右两侧曲线，<strong>将发力点从掌心延伸至指尖</strong>，进一步提升操控灵活性。</p><p data-vmark=\"501e\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e1fd6702-1105-45bf-bce1-a44bb2f0426",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/049/388.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-29T12:09:12.000Z",
+      "hot": 153,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2
+    },
+    {
       "id": "rss-uvtcvv",
       "title": "X向所有免费用户开放长文章发布功能 不过免费账号发文无法获得收益",
       "desc": "",
@@ -126,168 +279,6 @@
         "蓝点网·科技资讯"
       ],
       "_score": 2
-    },
-    {
-      "id": "rss-6pzup4",
-      "title": "Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 30 日消息，Epic 今日送出的游戏是《岛屿生存者》（The Survivalists），支持中文。<strong>一旦领取永久入库，限时 24 小时</strong>。下一款免费游戏将于 12 月 31 日公布。</p><p data-vmark=\"0001\">领取链接：《<a target=\"_blank\" href=\"https://store.epicgames.com/zh-CN/p/the-survivalists-a43bfc\">岛屿生存者</a>》</p><p data-vmark=\"12a3\" style=\"te",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/049/438.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-29T16:05:36.000Z",
-      "hot": 154,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4,
-      "verified": true
-    },
-    {
-      "id": "rss-68y8ax",
-      "title": "蔚来 Banyan 榕 4.0.0 开启推送：更新超 40 项功能，世界模型 NWM 3.0 正式上车",
-      "desc": "<p data-vmark=\"c675\">IT之家 12 月 29 日消息，蔚来宣布为当前 Banyan 榕 3.5.0 及以上的 ES6、EC7、ET7、ES8、ET5、ET5T 车主开启 Banyan 榕 4.0.0 CN 版本的分批次推送（EC6 与 ES7 因备案流程尚未启动）。</p><p data-vmark=\"e939\">这是 Banyan 榕智能系统的第 44 个版本，覆盖智能辅助驾驶与智能座舱两大板块，新增及优化功能超过 40 项。</p><p data-vmark=\"e606\" style=\"text-align: center;\"><img src=\"https://im",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/049/428.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-29T14:47:58.000Z",
-      "hot": 154,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-67auiu",
-      "title": "Steam 新一周游戏销量榜公布：《流放之路 2》连冠全球，《双人成行》登顶国区",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 29 日消息，Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 12 月 22 日 - 2026 年 12 月 29 日，无免费游戏），《流放之路 2》蝉联全球付费游戏榜首，国区榜单则由 -80% 折扣的《双人成行》登顶，《逃离塔科夫》本期在双榜均大幅攀升。</p><p data-vmark=\"0001\">全球榜单：</p><ul class=\"medium-size list-paddingleft-2\"><li><p data-vmark=\"0002\">《流放之路 2》</p></li><li><p data-vm",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/049/425.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-29T14:31:06.000Z",
-      "hot": 154,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-64jvk1",
-      "title": "Steam 喜加一：多人派对游戏《果冻碰碰乐》下架前免费领",
-      "desc": "<p data-vmark=\"1386\">IT之家 12 月 29 日消息，开发团队 JellyPangPang 宣布旗下多人派对游戏《果冻碰碰乐（Pop! JellyPangPang）》将从 2027 年 1 月 5 日起下架，玩家可以在游戏下架前免费领取，IT之家附 Steam 商品页（<a href=\"https://store.steampowered.com/app/5396440/%E6%9E%9C%E5%86%BB%E7%A2%B0%E7%A2%B0%E4%B9%90_Pop_JellyPangPang/\" target=\"_blank\"><span class=\"link-te",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/049/420.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-29T14:18:44.000Z",
-      "hot": 154,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-68efpk",
-      "title": "韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方",
-      "desc": "<p data-vmark=\"d8be\">IT之家 12 月 29 日消息，据韩国《朝鲜日报》（Chosun Ilbo）当地时间 12 月 29 日报道，韩国警方已逮捕并将 30 名涉嫌在美国大学入学考试中进行有组织作弊的人员移送检方，涉案人员包括留学机构院长、中间人、考生及家长。</p><p style=\"text-align: center;\" data-vmark=\"0ff8\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/8ee13322-f0fe-4fa8-afb5-d8e95f4a3331.jpg?x-bce-pr",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/049/427.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-29T14:43:03.000Z",
-      "hot": 154,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-65ngqr",
-      "title": "Epic 喜加一：休闲动作游戏《Two Skateboards Driving Simulator》免费领",
-      "desc": "<p data-vmark=\"aa6a\">IT之家 12 月 29 日消息，由 Atomic Fabrik 开发并发行的休闲动作游戏《Two Skateboards Driving Simulator》现已在 Epic 游戏商城开放免费领取。</p><p data-vmark=\"4f8e\">需要注意的是，本次限免并非 Epic 官方活动，而是由开发团队自行发起的特别促销，限免将于北京时间 2027 年 1 月 11 日上午 7 点结束，IT之家附游戏商品页（<a href=\"https://store.epicgames.com/p/two-skateboards-driving-simula",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/049/422.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-29T14:24:15.000Z",
-      "hot": 154,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4,
-      "verified": true
-    },
-    {
-      "id": "rss-5rwlwq",
-      "title": "Epic 喜加一：原价 9 元恐怖游戏《Together After Dark》再度免费领",
-      "desc": "<p data-vmark=\"766d\">IT之家 12 月 29 日消息，开发商 ALMNHALI 旗下心理恐怖游戏《Together After Dark》在 Epic 游戏商城再度开启限时免费“喜加一”领取活动，活动将持续至北京时间明年 1 月 2 日，游戏在国区定价为 9 元，IT之家附游戏商品页（<a href=\"https://store.epicgames.com/p/together-after-dark-fa0ce0?lang\" target=\"_blank\"><span class=\"link-text-start-with-http\">https://store.epic",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/049/418.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-29T14:06:58.000Z",
-      "hot": 153,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-58nt53",
-      "title": "量产电车纽北圈速第一：53.99 万元起比亚迪腾势 Z 正式上市",
-      "desc": "<p data-vmark=\"e8ec\">IT之家 12 月 29 日消息，比亚迪腾势 Z 今日正式上市（今年 7 月开启预售，预售价 68 万元起），至高独享终身免费闪充权益，全系赠送智能家用充电桩。IT之家汇总价格如下：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"0939\">Coupe 硬顶版：53.99 万元，零百 2.25s，碳纤维车顶，250L 后备箱</p></li><li><p data-vmark=\"510a\">Spider 敞篷版：60.99 万元，电动软顶 + 蓝牙遥控开关篷，动力 1604ps</p></l",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/049/404.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-29T13:13:19.000Z",
-      "hot": 153,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-5l6bjy",
-      "title": "VAXEE 推出 XE V3 Wireless (8K) 鼠标：左右非对称外形，1190 元",
-      "desc": "<p data-vmark=\"c06d\">IT之家 12 月 29 日消息，外设品牌 VAXEE 今日推出了 XE V3 Wireless (8K) 鼠标。这一型号在延续 XE 系列宽大背部曲线的同时非对称地调整了左右两侧曲线，<strong>将发力点从掌心延伸至指尖</strong>，进一步提升操控灵活性。</p><p data-vmark=\"501e\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/e1fd6702-1105-45bf-bce1-a44bb2f0426",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/049/388.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-29T12:09:12.000Z",
-      "hot": 153,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
-      "verified": true
     },
     {
       "id": "rss-z2d8qw",
