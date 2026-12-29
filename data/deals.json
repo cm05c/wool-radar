@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28T18:57:13.263Z",
+  "updatedAt": "2026-12-29T02:21:54.390Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 28,
+    "fetched": 27,
     "linkVerified": true
   },
   "items": [
@@ -111,6 +111,40 @@
       "_score": 2
     },
     {
+      "id": "rss-n8n5gm",
+      "title": "Epic 喜加一：原价 198 元《异形：隔离》游戏免费领取",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 29 日消息，Epic 今日送出的游戏是《异形：隔离（Alien: Isolation）》，原价 198 元，游戏不支持中文，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 30 日公布。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/alien-isolation\">《Alien: Isolation》</a></p><p data-vmark=\"d60d\" style=\"text-align: center;\"",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/048/811.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-28T16:05:10.000Z",
+      "hot": 210,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4
+    },
+    {
+      "id": "rss-bw40lb",
+      "title": "OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本",
+      "desc": "<p data-vmark=\"3e60\">IT之家 12 月 28 日消息，据英国《金融时报》当地时间 12 月 28 日报道，多名 OpenAI 投资者表示，如果该公司希望明年以超过 1 万亿美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 6.69 万亿元人民币）</span>的估值成功上市，就必须削减成本，并证明自己有能力将庞大的用户群转化为收入。</p><p style=\"text-align: center;\" data-vmark=\"45e9\"><img src=\"https://img.ithome.com/newsuploadfile",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/048/782.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-28T14:25:36.000Z",
+      "hot": 198,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2
+    },
+    {
       "id": "rss-ozush1",
       "title": "谷歌反重力现已支持将应用部署到GCP 符合条件的用户可免费上线10个应用",
       "desc": "",
@@ -162,21 +196,21 @@
       "_score": 4
     },
     {
-      "id": "rss-n8n5gm",
-      "title": "Epic 喜加一：原价 198 元《异形：隔离》游戏免费领取",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 29 日消息，Epic 今日送出的游戏是《异形：隔离（Alien: Isolation）》，原价 198 元，游戏不支持中文，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 30 日公布。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/alien-isolation\">《Alien: Isolation》</a></p><p data-vmark=\"d60d\" style=\"text-align: center;\"",
+      "id": "rss-pnin7o",
+      "title": "广汽昊铂埃安回应 i60 车型后备箱渗水：极少数偶发，元旦起免费检修",
+      "desc": "<p data-vmark=\"3106\">IT之家 12 月 29 日消息，广汽集团昊铂埃安 BU 产品总经理凌新新昨日发布视频，回应用户近期关心的埃安 i60 后备箱支撑点渗水问题。</p><p style=\"text-align: center;\" data-vmark=\"aa10\"><a href=\"https://weibo.com/8291855055/Ry1LNjLSE\" class=\"ithome_super_player\" target=\"_blank\" data-subs=\"[{\"label\":\"中文\",\"language\":\"zh\",\"default\":true,\"src\"",
       "channel": "IT之家",
       "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/048/811.htm",
+      "value": "",
+      "url": "https://www.ithome.com/1/048/864.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-28T16:05:10.000Z",
-      "hot": 210,
+      "publishedAt": "2026-12-29T01:41:47.000Z",
+      "hot": 212,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
       ],
-      "_score": 4,
+      "_score": 2,
       "verified": true
     },
     {
@@ -195,24 +229,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-bw40lb",
-      "title": "OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本",
-      "desc": "<p data-vmark=\"3e60\">IT之家 12 月 28 日消息，据英国《金融时报》当地时间 12 月 28 日报道，多名 OpenAI 投资者表示，如果该公司希望明年以超过 1 万亿美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 6.69 万亿元人民币）</span>的估值成功上市，就必须削减成本，并证明自己有能力将庞大的用户群转化为收入。</p><p style=\"text-align: center;\" data-vmark=\"45e9\"><img src=\"https://img.ithome.com/newsuploadfile",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/048/782.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-28T14:25:36.000Z",
-      "hot": 198,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
       "verified": true
     },
     {
@@ -2466,24 +2482,6 @@
       "tags": [
         "RSS",
         "蓝点网·科技资讯"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-jw8cn4",
-      "title": "iOS / iPadOS 27.3 推送：中国用户迎来 Apple 智能首秀，阿里千问成苹果 AI 入华关键伙伴",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 15 日消息，苹果公司今天（12 月 15 日）发布公告，宣布伴随着今日发布的 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 软件更新，<strong>苹果面向中国 &nbsp;iPhone、iPad 和 Mac 用户带来首批 Apple 智能体验。</strong></p><p style=\"text-align: center;\" data-vmark=\"ff62\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/f2",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/041/823.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-14T22:00:52.000Z",
-      "hot": 206,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
       ],
       "_score": 2,
       "verified": true
