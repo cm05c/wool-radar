@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-29T02:21:54.390Z",
+  "updatedAt": "2026-12-29T10:00:03.607Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 27,
+    "fetched": 25,
     "linkVerified": true
   },
   "items": [
@@ -24,23 +24,6 @@
         "小众软件·限免频道"
       ],
       "_score": 4
-    },
-    {
-      "id": "rss-w1uwyy",
-      "title": "赛博领鸡蛋：GOG 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "免费领",
-      "url": "https://www.appinn.com/gog-memoria-free/",
-      "expiresAt": null,
-      "publishedAt": "2026-12-26T07:26:01.000Z",
-      "hot": 219,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 2
     },
     {
       "id": "rss-1w75qw",
@@ -111,6 +94,112 @@
       "_score": 2
     },
     {
+      "id": "rss-ozush1",
+      "title": "谷歌反重力现已支持将应用部署到GCP 符合条件的用户可免费上线10个应用",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156715.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-28T01:00:00.000Z",
+      "hot": 211,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-z2d8qw",
+      "title": "阿米巴 Ferra 机箱国行上市：独特磁流体展示模块、支持 360mm 冷排，1280 元",
+      "desc": "<p data-vmark=\"3e33\">IT之家 12 月 29 日消息，制造商 AMIIBA 阿米巴现已推出一款 Ferra 机箱，该产品提供黑白双色可选，<strong>定价为 1280 元</strong>。</p><p style=\"text-align: center;\" data-vmark=\"7b4c\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/69a2dd52-55cb-4704-a303-d13f11db69b0.jpg\" w=\"1072\" h=\"810\" data-weibo=\"0\" class=\"n",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/049/180.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-29T08:05:33.000Z",
+      "hot": 222,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-kg3udc",
+      "title": "马斯克否认 SpaceX 享英伟达芯片特殊折扣：我们和其他客户价格一样",
+      "desc": "<p data-vmark=\"6902\">IT之家 12 月 29 日消息，美国东部时间 12 月 29 日凌晨 0 时 33 分（北京时间今日 13 时 33 分），SpaceX 首席执行官埃隆 · 马斯克（Elon Musk）在 X 平台发文，回应有关英伟达向 SpaceX 提供特殊采购优惠的报道。</p><p data-vmark=\"b0bb\">马斯克在回复雅虎财经的帖文时表示：“<strong>据我所知，我们支付的价格和其他客户一样。英伟达在保持定价一致性方面非常严格。</strong>”</p><p style=\"text-align: center;\" data-vmark=\"09",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/049/067.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-29T06:22:54.000Z",
+      "hot": 207,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-w6du2o",
+      "title": "特斯拉 FSD 加速全球扩张：瑞典上线推送，沙特即将成为中东首个落地国",
+      "desc": "<p data-vmark=\"1572\">IT之家 12 月 29 日消息，据 Not a Tesla App 报道，随着新年临近，特斯拉正在加快 FSD（Supervised，监督版）的全球扩张步伐。<strong>瑞典成为最新落地该系统的欧洲国家，而沙特阿拉伯则有望成为中东地区首个迎来 FSD（Supervised）的国家。</strong></p><p style=\"text-align: center;\" data-vmark=\"f4d3\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/04d4e77a-102c-41",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/049/100.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-29T06:58:28.000Z",
+      "hot": 219,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-uvtcvv",
+      "title": "X向所有免费用户开放长文章发布功能 不过免费账号发文无法获得收益",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156726.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-29T04:00:00.000Z",
+      "hot": 217,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-w1uwyy",
+      "title": "赛博领鸡蛋：GOG 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "免费领",
+      "url": "https://www.appinn.com/gog-memoria-free/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-26T07:26:01.000Z",
+      "hot": 219,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 2
+    },
+    {
       "id": "rss-n8n5gm",
       "title": "Epic 喜加一：原价 198 元《异形：隔离》游戏免费领取",
       "desc": "<p data-vmark=\"0000\">IT之家 12 月 29 日消息，Epic 今日送出的游戏是《异形：隔离（Alien: Isolation）》，原价 198 元，游戏不支持中文，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 30 日公布。</p><p data-vmark=\"0001\">领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/alien-isolation\">《Alien: Isolation》</a></p><p data-vmark=\"d60d\" style=\"text-align: center;\"",
@@ -141,23 +230,6 @@
       "tags": [
         "RSS",
         "IT之家·资讯线报"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-ozush1",
-      "title": "谷歌反重力现已支持将应用部署到GCP 符合条件的用户可免费上线10个应用",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/156715.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-28T01:00:00.000Z",
-      "hot": 211,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
       ],
       "_score": 2
     },
@@ -2448,42 +2520,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 4,
-      "verified": true
-    },
-    {
-      "id": "rss-goo2xh",
-      "title": "谷歌推出免费的Gemini智能体 可以代用户购物、致电商家和管理日程等",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/155840.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-15T05:30:00.000Z",
-      "hot": 203,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-s1r0e5",
-      "title": "韩国将推出免费全民AI服务 为韩国民众免费提供基于韩国本土模型的AI助手",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/155837.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-15T04:00:00.000Z",
-      "hot": 215,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2,
       "verified": true
     }
   ]
