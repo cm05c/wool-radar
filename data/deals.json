@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-30T03:43:42.062Z",
+  "updatedAt": "2026-12-30T11:49:00.939Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 24,
+    "fetched": 25,
     "linkVerified": true
   },
   "items": [
@@ -94,6 +94,95 @@
       "_score": 2
     },
     {
+      "id": "rss-uvtcvv",
+      "title": "X向所有免费用户开放长文章发布功能 不过免费账号发文无法获得收益",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156726.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-29T04:00:00.000Z",
+      "hot": 217,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-9u3od7",
+      "title": "微信聊天截图打码新方式：给每个人换上专属头像｜ Maskable 送码",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.appinn.com/maskable/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-30T07:46:04.000Z",
+      "hot": 157,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-bvhkf8",
+      "title": "需 31 日激活签收：iPhone 18 Pro / Pro Max / Duo 手机国补立减 500 元",
+      "desc": "<p data-vmark=\"095d\">2026 年线上国补需在 <strong>12 月 31 日 24:00 前完成激活签收并开票</strong>，京东数码国补主会场：<a href=\"https://u.jd.com/tntcVuJ\" target=\"_blank\" data-wapurl=\"https://u.jd.com/tntlBiN\" data-iosurl=\"https://u.jd.com/t3tekzA\" data-androidurl=\"https://u.jd.com/t3tHF9L\" data-hosnexturl=\"https://u.jd.com/tPtVjs",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/049/995.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-30T10:56:03.000Z",
+      "hot": 198,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4,
+      "verified": true
+    },
+    {
+      "id": "rss-7mmrgu",
+      "title": "欧洲汽车巨头 Stellantis 再卖项目“回血”，三星 SDI 万亿韩元完全收购合资电池制造商 StarPlus Energy",
+      "desc": "<p data-vmark=\"9ac3\">IT之家 12 月 30 日消息，据路透社今日报道，一份监管文件显示，在合资协议终止后，三星 SDI 计划以约 1.08 万亿韩元<span class=\"exch-money-value\">（IT之家注：现汇率约合 53.99 亿元人民币）</span>现金，<strong>收购欧洲汽车巨头 Stellantis 在双方美国电池合资企业 StarPlus Energy 中所持有的 49% 股份</strong>。</p><p data-vmark=\"9ede\">此次收购完成后，三星 SDI 在 StarPlus Energy 的持股比例将<stron",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/049/906.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-30T09:13:45.000Z",
+      "hot": 155,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-82102y",
+      "title": "消息称意大利因担忧算力需求有限放弃投标欧盟 AI 超级工厂补贴",
+      "desc": "<p data-vmark=\"69d8\">IT之家 12 月 30 日消息，彭博社当地时间昨日报道称，<strong>意大利政府与企业组成的财团已放弃投标欧盟 AI 超级工厂补贴计划</strong>，原因是担忧欧洲有限的算力需求不足以证明投资建设的合理性。</p><p data-vmark=\"6c24\">欧盟委员会今年 7 月末宣布将通过欧盟和成员国政府向 7 座 AI 超级工厂数据中心提供合计 100 亿欧元<span class=\"exch-money-value\">（IT之家注：现汇率约合 711.43 亿元人民币）</span>的补贴。</p><p data-vmark=\"1e31\"",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/049/913.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-30T09:16:37.000Z",
+      "hot": 156,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
       "id": "rss-6pzup4",
       "title": "Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时",
       "desc": "<p data-vmark=\"0000\">IT之家 12 月 30 日消息，Epic 今日送出的游戏是《岛屿生存者》（The Survivalists），支持中文。<strong>一旦领取永久入库，限时 24 小时</strong>。下一款免费游戏将于 12 月 31 日公布。</p><p data-vmark=\"0001\">领取链接：《<a target=\"_blank\" href=\"https://store.epicgames.com/zh-CN/p/the-survivalists-a43bfc\">岛屿生存者</a>》</p><p data-vmark=\"12a3\" style=\"te",
@@ -126,23 +215,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3
-    },
-    {
-      "id": "rss-uvtcvv",
-      "title": "X向所有免费用户开放长文章发布功能 不过免费账号发文无法获得收益",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/156726.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-29T04:00:00.000Z",
-      "hot": 217,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2
     },
     {
       "id": "rss-8l2r36",
@@ -1883,23 +1955,6 @@
       "_score": 3
     },
     {
-      "id": "rss-daynou",
-      "title": "不用 iCloud，将 iPhone 无线备份到 NAS：开源免费的 iPhone Backup for QNAP",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.appinn.com/iphone-backup-for-qnap/",
-      "expiresAt": null,
-      "publishedAt": "2026-12-16T07:04:29.000Z",
-      "hot": 200,
-      "tags": [
-        "RSS",
-        "小众软件·限免频道"
-      ],
-      "_score": 2
-    },
-    {
       "id": "rss-ghjyny",
       "title": "空中 Wi-Fi 免费用：国产大飞机新开沪澳航线，全球首架空地互联版 C919 执飞首航",
       "desc": "<p data-vmark=\"fc43\">IT之家 12 月 19 日消息，据央视新闻报道，12 月 19 日，中国东航新开国产大飞机 C919“上海浦东 — 澳门”定期航线。首航航班 MU2007 由全球首架空地互联版 C919 客机执飞，这也标志着 C919 飞向澳门的第一条定期客运航线正式开通，国产大飞机 C919 实现港澳航点全覆盖。</p><p data-vmark=\"846c\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5d9e83a2-e911-409d",
@@ -2389,23 +2444,6 @@
       "_score": 2
     },
     {
-      "id": "rss-m4gz56",
-      "title": "谷歌向免费用户开放Gemini电脑操作功能 Mac可在后台自动执行任务",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/156006.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-16T08:00:00.000Z",
-      "hot": 209,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2
-    },
-    {
       "id": "rss-4ky56f",
       "title": "盖瑞模组《Garry's Mod》正统续作《s&box》转为免费，Steam Deck 游玩帧率暴涨 76%",
       "desc": "<p data-vmark=\"71e4\">IT之家 12 月 17 日消息，Facepunch Studios 现已将盖瑞模组《Garry's Mod》正统续作《s&amp;box》转为免费游玩，并推出一系列调整。（商店页：<a href=\"https://store.steampowered.com/app/590830/sbox/\" target=\"_blank\"><span class=\"link-text-start-with-http\">https://store.steampowered.com/app/590830/sbox/</span></a>）</p><p data-vma",
@@ -2529,41 +2567,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-ja78s0",
-      "title": "免费证书颁发机构ZeroSSL完成中间证书切换 接下来将默认签发P-384证书",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/156000.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-16T05:00:00.000Z",
-      "hot": 206,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-ykwq4d",
-      "title": "最高节省 10 亿美元：曝三星 Galaxy S28 全系手机全球统一 Exynos 2800 芯片",
-      "desc": "<p data-vmark=\"6a21\">IT之家 12 月 16 日消息，消息源 Lanzuk (@yeux1122) 今天（12 月 16 日）在 Naver 博客上发帖，爆料称三星正考虑统一全球市场的 Galaxy S28 系列手机芯片，<strong>均采用自研 Exynos 2800 芯片，不再按地区混用 Exynos 与骁龙平台。</strong></p><p data-vmark=\"c2a9\">报道称自 Galaxy S23 系列全面采用骁龙以来，三星旗舰线中 Exynos 的占比一直在逐步回升，而三星 Galaxy S28、S28+、S28 Pro 和 S28 Ultra 四款",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/042/687.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-16T06:01:16.000Z",
-      "hot": 221,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
       "verified": true
     }
   ]
