@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:49:00.939Z",
+  "updatedAt": "2026-12-30T19:27:15.640Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -8,6 +8,23 @@
     "linkVerified": true
   },
   "items": [
+    {
+      "id": "rss-9u3od7",
+      "title": "微信聊天截图打码新方式：给每个人换上专属头像｜ Maskable 送码",
+      "desc": "",
+      "channel": "小众软件",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.appinn.com/maskable/",
+      "expiresAt": null,
+      "publishedAt": "2026-12-30T07:46:04.000Z",
+      "hot": 157,
+      "tags": [
+        "RSS",
+        "小众软件·限免频道"
+      ],
+      "_score": 2
+    },
     {
       "id": "rss-59v66f",
       "title": "赛博领鸡蛋：Epic 免费送《纪念碑谷 3》，仅限 24 小时",
@@ -94,6 +111,23 @@
       "_score": 2
     },
     {
+      "id": "rss-bvhkf8",
+      "title": "需 31 日激活签收：iPhone 18 Pro / Pro Max / Duo 手机国补立减 500 元",
+      "desc": "<p data-vmark=\"095d\">2026 年线上国补需在 <strong>12 月 31 日 24:00 前完成激活签收并开票</strong>，京东数码国补主会场：<a href=\"https://u.jd.com/tntcVuJ\" target=\"_blank\" data-wapurl=\"https://u.jd.com/tntlBiN\" data-iosurl=\"https://u.jd.com/t3tekzA\" data-androidurl=\"https://u.jd.com/t3tHF9L\" data-hosnexturl=\"https://u.jd.com/tPtVjs",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/049/995.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-30T10:56:03.000Z",
+      "hot": 198,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4
+    },
+    {
       "id": "rss-uvtcvv",
       "title": "X向所有免费用户开放长文章发布功能 不过免费账号发文无法获得收益",
       "desc": "",
@@ -111,34 +145,34 @@
       "_score": 2
     },
     {
-      "id": "rss-9u3od7",
-      "title": "微信聊天截图打码新方式：给每个人换上专属头像｜ Maskable 送码",
-      "desc": "",
-      "channel": "小众软件",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.appinn.com/maskable/",
+      "id": "rss-20wvtd",
+      "title": "Epic 喜加一：类魂冒险游戏《蟹蟹寻宝奇遇》免费领，限时 24 小时",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 31 日消息，Epic 今日送出的是类魂冒险游戏《蟹蟹寻宝奇遇》（Another Crab's Treasure），支持中文。一旦领取永久入库，<strong>限时 24 小时</strong>。下一款免费游戏将于 1 月 1 日公布。</p><p style=\"text-align: center;\" data-vmark=\"f8f2\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d24da57a-4960-458f-987d-382d0a90c91e.jpg?",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/050/062.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-30T07:46:04.000Z",
-      "hot": 157,
+      "publishedAt": "2026-12-30T16:05:28.000Z",
+      "hot": 150,
       "tags": [
         "RSS",
-        "小众软件·限免频道"
+        "IT之家·资讯线报"
       ],
-      "_score": 2,
+      "_score": 4,
       "verified": true
     },
     {
-      "id": "rss-bvhkf8",
-      "title": "需 31 日激活签收：iPhone 18 Pro / Pro Max / Duo 手机国补立减 500 元",
-      "desc": "<p data-vmark=\"095d\">2026 年线上国补需在 <strong>12 月 31 日 24:00 前完成激活签收并开票</strong>，京东数码国补主会场：<a href=\"https://u.jd.com/tntcVuJ\" target=\"_blank\" data-wapurl=\"https://u.jd.com/tntlBiN\" data-iosurl=\"https://u.jd.com/t3tekzA\" data-androidurl=\"https://u.jd.com/t3tHF9L\" data-hosnexturl=\"https://u.jd.com/tPtVjs",
+      "id": "rss-ls0ms",
+      "title": "手机国补退出后地方接力：武汉“光谷钜惠”仍覆盖手机 3C 与智能家居，每件 15% 最高 500 元",
+      "desc": "<p data-vmark=\"f4a2\">IT之家 12 月 30 日消息，根据国家发改委、财政部 12 月 28 日联合印发的通知，手机、冰箱、电视等品类退出全国统一补贴范围，中央资金转向新能源车、燃气安全改造、适老化改造等更具针对性的方向。在此背景下，地方消费券开始承接部分品类的补贴功能。</p><p data-vmark=\"0775\">有网友发现，武汉东湖高新区商务外事局早在 12 月 18 日就印发通知，公布了 2027 年“光谷钜惠”线上零售消费券方案。</p><p data-vmark=\"dbc8\">2027 年“光谷钜惠”仍会对 3C 数码品类按产品实际销售价格不超过 15% 给",
       "channel": "IT之家",
       "category": "资讯",
       "value": "0 元",
-      "url": "https://www.ithome.com/1/049/995.htm",
+      "url": "https://www.ithome.com/1/050/032.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-30T10:56:03.000Z",
-      "hot": 198,
+      "publishedAt": "2026-12-30T13:42:47.000Z",
+      "hot": 208,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
