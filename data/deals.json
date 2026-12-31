@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:22:31.168Z",
+  "updatedAt": "2026-12-31T15:44:41.572Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -94,6 +94,77 @@
       "_score": 2
     },
     {
+      "id": "rss-jkuwev",
+      "title": "稀宇科技将在2027年1月15日下线M2.x模型兼容入口 将赠送用户重置卡作为补偿",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156810.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-31T01:00:00.000Z",
+      "hot": 206,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-s7a248",
+      "title": "启动仅 0.12 秒！“秒开”看图工具 ViewRS ！小巧免费开源跨平台 (Win/Mac/Linux)",
+      "desc": "电脑上一堆壁纸、摄影照片、工作素材，每天要重复打开几十遍，但经常都需要等待加载，非常烦人。明明现在电脑性能已经很强，但「看图」这个简单的需求，居然没多少软件能做得好。\nWindows 11 自带的“照片”应用安装后占用 881MB 空间，打开一张 JPG 吃掉 140 MB 内存，堪比一个虚拟机了。ViewRS 是一款轻量小巧+速度飞快的看图软件！Win、macOS 和 Linux 都能用。免费开源无广告，看图不仅能“秒开”，也支持一张张翻页文件夹和幻灯片播放……\n「 前往查看原文.... 」异次元还有这些值得一看：快到离谱！voidImageViewer 比图片还小的免费“极速看图”神器 (",
+      "channel": "异次元",
+      "category": "白嫖",
+      "value": "",
+      "url": "https://www.iplaysoft.com/viewrs.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-31T11:16:14.000Z",
+      "hot": 215,
+      "tags": [
+        "RSS",
+        "异次元软件·限免羊毛"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-im8hyy",
+      "title": "历经 57 天维权、美光售后方案两度升级，用户送保 2TB SATA 固态硬盘最终换回 4TB PCIe 5.0 旗舰盘",
+      "desc": "<p data-vmark=\"14ef\">IT之家 12 月 31 日消息，据 Tom's Hardware 今日报道，一名德国用户将其故障的英睿达 MX500 2TB 固态硬盘寄给美光申请保修，经过漫长等待后，最终收到了一块价值约 750 欧元<span class=\"exch-money-value \">（IT之家注：现汇率约合 5,309 元人民币）</span>的 4TB 英睿达 T710。</p><p style=\"text-align: center;\" data-vmark=\"fde1\"><img src=\"https://img.ithome.com/newsuploadfil",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/050/654.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-31T13:22:04.000Z",
+      "hot": 205,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
+      "id": "rss-2h1ys9",
+      "title": "特斯拉北美推送 FSD v15.2.1 更新，重点优化车速与泊车体验",
+      "desc": "<p data-vmark=\"d4ba\">IT之家 12 月 31 日消息，据 Tesla North 当地时间 2026 年 12 月 30 日报道，<strong>特斯拉北美已开始推送 FSD（Supervised，监督版）v15.2.1 更新</strong>，此次升级对应软件版本号 2026.44.25.16，主要解决此前车主反映的车辆行驶过慢和泊车不顺畅的问题。</p><p style=\"text-align: center;\" data-vmark=\"fbaa\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/883",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/050/521.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-31T09:36:21.000Z",
+      "hot": 150,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
       "id": "rss-oxwqay",
       "title": "1980 元，深光 AF 55mm F2.0 富士 GFX 卡口中画幅镜头首销",
       "desc": "<p data-vmark=\"49b8\">IT之家 12 月 31 日消息，深光影像中画幅镜头 AF 55mm F2.0 GFX 今日正式开售，日常零售价 2480 元，<strong>首销（12.31-1.15）</strong><strong>到手价 1980 元</strong>。</p><p style=\"text-align: center;\" data-vmark=\"7a6e\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/5a6f2003-9c4d-456c-b79b-0b6d510133dc.jpg?x-bce",
@@ -127,24 +198,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 5,
-      "verified": true
-    },
-    {
-      "id": "rss-jkuwev",
-      "title": "稀宇科技将在2027年1月15日下线M2.x模型兼容入口 将赠送用户重置卡作为补偿",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/156810.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-31T01:00:00.000Z",
-      "hot": 206,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2,
       "verified": true
     },
     {
@@ -2340,40 +2393,6 @@
       "verified": true
     },
     {
-      "id": "rss-jag0l6",
-      "title": "澎湃 OS 4.0.100.1 Beta 测试版推送，小米 18 Fold「传奇一瞬」、「调色盘」上线",
-      "desc": "<p data-vmark=\"7bf8\">IT之家 12 月 17 日消息，<a target=\"_blank\" href=\"https://www.ithome.com/1/043/641.htm\">小米澎湃 OS 4.0.100.1 Beta 测试版已推送</a>，新增录屏上岛、信号堆叠、应用多音量改版、三方密码管理器、相册切换浏览顺序等，更新机型包括 <span class=\"hot-topic\" data-topic-logo=\"//pimg.ithome.com/products/2026/09/08/692bcdbe-047f-436b-860a-93f370069a1c.png?",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/043/782.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-17T15:37:23.000Z",
-      "hot": 206,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3
-    },
-    {
-      "id": "rss-j9cfeg",
-      "title": "Epic 游戏商城 2026 圣诞 15 连送第二弹：《沙石镇时光》24 小时内免费领，Steam 国区 98 元",
-      "desc": "<p data-vmark=\"3499\">IT之家 12 月 17 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，第二款神秘游戏现已揭晓，为《<a href=\"https://store.epicgames.com/p/my-time-at-sandrock\" target=\"_blank\">沙石镇时光</a>》，24 小时（IT之家注：12 月 18 日 0 时至 24 时）免费领取。</p><p data-vmark=\"8751\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsu",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/043/780.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-17T15:28:19.000Z",
-      "hot": 206,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 5
-    },
-    {
       "id": "rss-jdqs5c",
       "title": "Steam 2026 冬季特卖正式开启：数千款游戏大幅折扣，同步启动第十届 Steam 大奖终选投票",
       "desc": "<p data-vmark=\"0000\">IT之家 12 月 18 日消息，Valve 正式开启 <strong>Steam 2026 冬季特卖。</strong>与此同时，<strong>第十届 Steam 大奖</strong>终选投票也同步启动，玩家可在特卖期间为各奖项入围作品投票。IT之家附 Steam 官方活动页面（<a target=\"_blank\" href=\"https://store.steampowered.com/\"><span class=\"link-text-start-with-http\">https://store.steampowered.com/</span>",
@@ -2438,180 +2457,6 @@
       "expiresAt": null,
       "publishedAt": "2026-12-17T16:05:12.000Z",
       "hot": 206,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-hu7k7v",
-      "title": "Epic 喜加一：心理恐怖游戏《亡灵信使》免费领取",
-      "desc": "<p data-vmark=\"aefa\">IT之家 12 月 17 日消息，第一人称心理恐怖游戏《亡灵信使》（Courier of the Dead）现已在 Epic 开启限时免费领活动，<strong>本次活动持续至 2027 年 1 月 4 日</strong>。（链接：<a href=\"https://store.epicgames.com/p/courier-of-the-dead-a4dcd9\" target=\"_blank\" title=\"https://store.epicgames.com/p/courier-of-the-dead-a4dcd9\"><span class=\"l",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/043/750.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-17T14:19:21.000Z",
-      "hot": 204,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3
-    },
-    {
-      "id": "rss-hh0hz7",
-      "title": "Galaxy S26 系列国行版推送 One UI 9.0，三星宣布更多机型将陆续获得更新",
-      "desc": "<p data-vmark=\"2a7b\">IT之家 12 月 17 日消息，三星 Galaxy S26 系列国行版机型今日正式推送 One UI 9.0 大版本，<a target=\"_blank\" href=\"https://www.ithome.com/1/043/573.htm\">带来了盖乐世 AI、三星健康、Bixby 等多项功能升级</a>。</p><p data-vmark=\"1ade\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/2/ed59fe99-7517-",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/043/747.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-17T14:15:04.000Z",
-      "hot": 204,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3
-    },
-    {
-      "id": "rss-gwo40u",
-      "title": "微软为 Surface Laptop Ultra 笔记本推送固件更新，修复意外重启问题",
-      "desc": "<p data-vmark=\"c344\">IT之家 12 月 17 日消息，微软现已为 Surface Laptop Ultra 笔记本推送固件更新，版本号为 200.0.13.0，<strong>修复设备可能频繁意外重启的问题</strong>。</p><p data-vmark=\"3ccc\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3aca3d1a-b1d6-4ed4-9ba2-570819e38584.png\" w=\"1280\" h=\"720\" data-we",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/043/731.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-17T12:34:49.000Z",
-      "hot": 203,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3
-    },
-    {
-      "id": "rss-ggq2td",
-      "title": "支持全国补贴：华为 Mate80 Pro Max 风驰版 16+512G 京东 5501 元",
-      "desc": "<p data-vmark=\"c891\">华为 Mate80 Pro Max 风驰版今年 3 月开售，搭载隐藏式无感出风设计，16GB+512GB 版定价 8499 元。</p><p data-vmark=\"41b0\">前两天京东 5499 元大促国补限地区，<strong>今日 5501 元国补不限地区</strong>（高 2 元但<strong>加赠 59 元磁吸支架</strong>）。</p><dir><a href=\"https://u.jd.com/hazvZ3R\" target=\"_blank\" data-wapurl=\"https://u.jd.com/hDz2Txw\" da",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/043/723.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-17T11:55:54.000Z",
-      "hot": 203,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 5
-    },
-    {
-      "id": "rss-gf2p1a",
-      "title": "一加 Turbo 7 Pro 手机发布：第五代骁龙 8 处理器、185Hz 游戏高刷，国补价 3199 元起",
-      "desc": "<p data-vmark=\"1d9d\">IT之家 12 月 17 日消息，一加 Turbo 7 系列手机发布，首先登场的是 Pro 版机型，国补价 3199 元起，即刻开启预售，12 月 18 日 10:00 正式开售，购买新机可获得《一人之下》联名限量礼盒。</p><p data-vmark=\"1086\">IT之家附价格如下：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"c65a\">12GB+256GB 版零售价 4299 元，首销优惠 + 平台补贴价 3699 元，国补到手价 3199 元</p></li><li><p da",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/043/720.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-17T11:43:34.000Z",
-      "hot": 203,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-1tfds2",
-      "title": "京东超级 18 今晚 20:00 点开启：荣耀 Magic 8 Pro Air 手机 5599 → 3048 元",
-      "desc": "<p data-vmark=\"b3dc\"><strong>京东</strong>“超级 18” S 级大促仅限 12 月 17 日 20 点～ 18 日 24 点，<strong>可领 200-20 元全品类叠加券</strong> + 白条 3 期免息券：<a href=\"https://u.jd.com/hgqXNfe\" target=\"_blank\" data-wapurl=\"https://u.jd.com/h1qmvSS\" data-iosurl=\"https://u.jd.com/haqfIsK\" data-androidurl=\"https://u.jd.com/haq4leZ\"",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/043/625.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-17T09:43:14.000Z",
-      "hot": 149,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-4ky56f",
-      "title": "盖瑞模组《Garry's Mod》正统续作《s&box》转为免费，Steam Deck 游玩帧率暴涨 76%",
-      "desc": "<p data-vmark=\"71e4\">IT之家 12 月 17 日消息，Facepunch Studios 现已将盖瑞模组《Garry's Mod》正统续作《s&amp;box》转为免费游玩，并推出一系列调整。（商店页：<a href=\"https://store.steampowered.com/app/590830/sbox/\" target=\"_blank\"><span class=\"link-text-start-with-http\">https://store.steampowered.com/app/590830/sbox/</span></a>）</p><p data-vma",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/043/680.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-17T11:03:06.000Z",
-      "hot": 152,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-2s2f5t",
-      "title": "特斯拉 TAD 辅助驾驶套件 2027 年 3 月 31 日前可免费转移至新车，覆盖 Model S/3/X/Y",
-      "desc": "<p data-vmark=\"f361\">IT之家 12 月 17 日消息，特斯拉中国推出辅助驾驶套件限时转移活动。已花费 6.4 万元购买该套件的老车主，在 2027 年 3 月 31 日（含）之前提车，符合规则即可将套件免费转移至特斯拉新车。</p><p data-vmark=\"cb0b\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/3c1fbb45-942d-4aed-a6f4-809ebd2695a3.jpg?x-bce-process=image/resize",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/043/646.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-17T10:24:33.000Z",
-      "hot": 150,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-2tpsxw",
-      "title": "马斯克“超级应用”关键一步：X Money 面向全美用户免费开放",
-      "desc": "<p data-vmark=\"2503\">IT之家 12 月 17 日消息，当地时间 12 月 16 日，马斯克旗下数字金融服务 X Money 正式面向美国所有用户开放，包括免费用户。</p><p data-vmark=\"4e77\">X Money 于今年 7 月正式启动，但仅向 X Premium 和 Premium+ 付费订阅用户开放。此次扩大开放范围后，美国符合条件的普通用户也可以注册使用该服务。</p><p style=\"text-align: center;\" data-vmark=\"bd2c\"><img src=\"https://img.ithome.com/newsupload",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/043/649.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-17T10:37:29.000Z",
-      "hot": 150,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-2pbg70",
-      "title": "小米推送澎湃 OS 4.0.100.1 Beta 测试版升级：录屏上岛、双卡信号堆叠等功能上线",
-      "desc": "<p data-vmark=\"47b9\">IT之家 12 月 17 日消息，据用户反馈，小米澎湃 <strong>OS 4.0.100.1 Beta</strong> 测试版升级已推送，新增录屏上岛、信号堆叠、应用多音量改版、三方密码管理器、相册切换浏览顺序等，更新机型包括 <span class=\"hot-topic\" data-topic-logo=\"//pimg.ithome.com/products/2026/09/08/692bcdbe-047f-436b-860a-93f370069a1c.png?x-bce-process=image/format,f_auto\" data-to",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/043/641.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-17T10:10:00.000Z",
-      "hot": 150,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
