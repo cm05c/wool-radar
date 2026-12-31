@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:27:15.640Z",
+  "updatedAt": "2026-12-31T00:39:30.247Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -111,16 +111,33 @@
       "_score": 2
     },
     {
-      "id": "rss-bvhkf8",
-      "title": "需 31 日激活签收：iPhone 18 Pro / Pro Max / Duo 手机国补立减 500 元",
-      "desc": "<p data-vmark=\"095d\">2026 年线上国补需在 <strong>12 月 31 日 24:00 前完成激活签收并开票</strong>，京东数码国补主会场：<a href=\"https://u.jd.com/tntcVuJ\" target=\"_blank\" data-wapurl=\"https://u.jd.com/tntlBiN\" data-iosurl=\"https://u.jd.com/t3tekzA\" data-androidurl=\"https://u.jd.com/t3tHF9L\" data-hosnexturl=\"https://u.jd.com/tPtVjs",
+      "id": "rss-20wvtd",
+      "title": "Epic 喜加一：类魂冒险游戏《蟹蟹寻宝奇遇》免费领，限时 24 小时",
+      "desc": "<p data-vmark=\"0000\">IT之家 12 月 31 日消息，Epic 今日送出的是类魂冒险游戏《蟹蟹寻宝奇遇》（Another Crab's Treasure），支持中文。一旦领取永久入库，<strong>限时 24 小时</strong>。下一款免费游戏将于 1 月 1 日公布。</p><p style=\"text-align: center;\" data-vmark=\"f8f2\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d24da57a-4960-458f-987d-382d0a90c91e.jpg?",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/050/062.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-30T16:05:28.000Z",
+      "hot": 150,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4
+    },
+    {
+      "id": "rss-ls0ms",
+      "title": "手机国补退出后地方接力：武汉“光谷钜惠”仍覆盖手机 3C 与智能家居，每件 15% 最高 500 元",
+      "desc": "<p data-vmark=\"f4a2\">IT之家 12 月 30 日消息，根据国家发改委、财政部 12 月 28 日联合印发的通知，手机、冰箱、电视等品类退出全国统一补贴范围，中央资金转向新能源车、燃气安全改造、适老化改造等更具针对性的方向。在此背景下，地方消费券开始承接部分品类的补贴功能。</p><p data-vmark=\"0775\">有网友发现，武汉东湖高新区商务外事局早在 12 月 18 日就印发通知，公布了 2027 年“光谷钜惠”线上零售消费券方案。</p><p data-vmark=\"dbc8\">2027 年“光谷钜惠”仍会对 3C 数码品类按产品实际销售价格不超过 15% 给",
       "channel": "IT之家",
       "category": "资讯",
       "value": "0 元",
-      "url": "https://www.ithome.com/1/049/995.htm",
+      "url": "https://www.ithome.com/1/050/032.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-30T10:56:03.000Z",
-      "hot": 198,
+      "publishedAt": "2026-12-30T13:42:47.000Z",
+      "hot": 208,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
@@ -145,40 +162,39 @@
       "_score": 2
     },
     {
-      "id": "rss-20wvtd",
-      "title": "Epic 喜加一：类魂冒险游戏《蟹蟹寻宝奇遇》免费领，限时 24 小时",
-      "desc": "<p data-vmark=\"0000\">IT之家 12 月 31 日消息，Epic 今日送出的是类魂冒险游戏《蟹蟹寻宝奇遇》（Another Crab's Treasure），支持中文。一旦领取永久入库，<strong>限时 24 小时</strong>。下一款免费游戏将于 1 月 1 日公布。</p><p style=\"text-align: center;\" data-vmark=\"f8f2\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/d24da57a-4960-458f-987d-382d0a90c91e.jpg?",
+      "id": "rss-2hepm7",
+      "title": "IT早报 1231：2027 首批国补资金下达；曝微信 iOS 灰测云备份聊天记录功能；谷歌承认两款最强 Gemini 4 模型被盗；格力推出家用冰箱十年免费包修服务...",
+      "desc": "<p data-vmark=\"bec0\">“IT早报”时间，大家好，现在是 2026 年 12 月 31 日星期四，今天的重要科技资讯有：</p><h2 data-vmark=\"1c7b\">1. 400 亿元！2027 年第一批“国补”资金正式下达</h2><p data-vmark=\"4f7f\">近日，国家发展改革委会同有关部门，下达 2027 年第一批超长期特别国债支持设备更新项目清单，共安排约 490 亿元资金支持住宅老旧电梯、工业、交通运输、教育、医疗、检验检测等方面约 2500 个项目；下达 2027 年第一批 400 亿元超长期特别国债支持消费品以旧换新资金，支持地方抓紧启动实施 ",
       "channel": "IT之家",
       "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/050/062.htm",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/050/071.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-30T16:05:28.000Z",
+      "publishedAt": "2026-12-30T23:24:48.000Z",
       "hot": 150,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
       ],
-      "_score": 4,
+      "_score": 2,
       "verified": true
     },
     {
-      "id": "rss-ls0ms",
-      "title": "手机国补退出后地方接力：武汉“光谷钜惠”仍覆盖手机 3C 与智能家居，每件 15% 最高 500 元",
-      "desc": "<p data-vmark=\"f4a2\">IT之家 12 月 30 日消息，根据国家发改委、财政部 12 月 28 日联合印发的通知，手机、冰箱、电视等品类退出全国统一补贴范围，中央资金转向新能源车、燃气安全改造、适老化改造等更具针对性的方向。在此背景下，地方消费券开始承接部分品类的补贴功能。</p><p data-vmark=\"0775\">有网友发现，武汉东湖高新区商务外事局早在 12 月 18 日就印发通知，公布了 2027 年“光谷钜惠”线上零售消费券方案。</p><p data-vmark=\"dbc8\">2027 年“光谷钜惠”仍会对 3C 数码品类按产品实际销售价格不超过 15% 给",
+      "id": "rss-bvhkf8",
+      "title": "需 31 日激活签收：iPhone 18 Pro / Pro Max / Duo 手机国补立减 500 元",
+      "desc": "<p data-vmark=\"095d\">2026 年线上国补需在 <strong>12 月 31 日 24:00 前完成激活签收并开票</strong>，京东数码国补主会场：<a href=\"https://u.jd.com/tntcVuJ\" target=\"_blank\" data-wapurl=\"https://u.jd.com/tntlBiN\" data-iosurl=\"https://u.jd.com/t3tekzA\" data-androidurl=\"https://u.jd.com/t3tHF9L\" data-hosnexturl=\"https://u.jd.com/tPtVjs",
       "channel": "IT之家",
       "category": "资讯",
       "value": "0 元",
-      "url": "https://www.ithome.com/1/050/032.htm",
+      "url": "https://www.ithome.com/1/049/995.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-30T13:42:47.000Z",
-      "hot": 208,
+      "publishedAt": "2026-12-30T10:56:03.000Z",
+      "hot": 198,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
       ],
-      "_score": 4,
-      "verified": true
+      "_score": 4
     },
     {
       "id": "rss-7mmrgu",
