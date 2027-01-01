@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T02:42:13.670Z",
+  "updatedAt": "2027-01-01T10:16:31.266Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 27,
+    "fetched": 22,
     "linkVerified": true
   },
   "items": [
@@ -111,6 +111,41 @@
       "_score": 2
     },
     {
+      "id": "rss-jkuwev",
+      "title": "稀宇科技将在2027年1月15日下线M2.x模型兼容入口 将赠送用户重置卡作为补偿",
+      "desc": "",
+      "channel": "蓝点网",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.landian.news/archives/156810.html",
+      "expiresAt": null,
+      "publishedAt": "2026-12-31T01:00:00.000Z",
+      "hot": 206,
+      "tags": [
+        "RSS",
+        "蓝点网·科技资讯"
+      ],
+      "_score": 2
+    },
+    {
+      "id": "rss-y72n7a",
+      "title": "Zen 6 处理器 CES 2027 预期升温，AMD 先行推送 Ryzen 芯片组驱动修复多种 Bug",
+      "desc": "<p data-vmark=\"c50c\">IT之家 1 月 1 日消息，据 Neowin 今日报道，在 CES 2027 即将开幕之际，AMD 已发布新版锐龙芯片组驱动 8.12.22.220，为用户带来多项涉及电源管理、平台安全、远程管理等功能的错误修复。</p><p style=\"text-align: center;\" data-vmark=\"80e3\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/828da304-8ca3-4a3c-8641-afcb0539a2dd.jpg?x-bce-process=image/f",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/050/771.htm",
+      "expiresAt": null,
+      "publishedAt": "2027-01-01T07:14:57.000Z",
+      "hot": 221,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 2,
+      "verified": true
+    },
+    {
       "id": "rss-j613by",
       "title": "Epic 新年献礼：原价 102 元《收获日 3》一周内免费领，圣诞 15 连送正式收官",
       "desc": "<p data-vmark=\"23fa\">IT之家 12 月 31 日消息，恰逢元旦佳节，Epic 游戏商城 2026 年圣诞假期“15 连送”的最后一款神秘游戏现已揭晓，为合作射击游戏《收获日 3》（PAYDAY 3）。</p><p data-vmark=\"4f12\">领取窗口从北京时间 2027 年 1 月 1 日 0 时开启，持续至 1 月 8 日 0 时，入库后永久保留。</p><p data-vmark=\"1513\">作为参考，这款游戏在 Steam 国区价格为 102 元，目前五折 51 元促销中，历史最低价为三折 30.6 元。</p><p data-vmark=\"ee1d\" s",
@@ -141,23 +176,6 @@
       "tags": [
         "RSS",
         "IT之家·资讯线报"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-jkuwev",
-      "title": "稀宇科技将在2027年1月15日下线M2.x模型兼容入口 将赠送用户重置卡作为补偿",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/156810.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-31T01:00:00.000Z",
-      "hot": 206,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
       ],
       "_score": 2
     },
@@ -1992,23 +2010,6 @@
       "_score": 4
     },
     {
-      "id": "rss-dhju6k",
-      "title": "[下载] 免费虚拟机软件VMware Workstation Pro 26H2版发布 增加更多系统支持",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/download/156292.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-18T09:00:11.000Z",
-      "hot": 200,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2
-    },
-    {
       "id": "rss-287683",
       "title": "Steam 国区 3.4 元，经典侦探游戏《暴雨》迎 0.5 折新史低优惠",
       "desc": "<p data-vmark=\"c1ff\">IT之家 12 月 21 日消息，发行商 Quantic Dream 宣布旗下经典侦探游戏《暴雨（Heavy Rain）》在 Steam 平台开启 0.5 折新史低优惠，游戏在国区原价 68 元，现折扣后 3.4 元，优惠将于 1 月 5 日结束，IT之家附游戏商品页如下（<a href=\"https://store.steampowered.com/app/960910/_/\" target=\"_blank\">点此访问</a>）。</p><p data-vmark=\"d8da\" style=\"text-align: center;\"><img src",
@@ -2389,76 +2390,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 2,
-      "verified": true
-    },
-    {
-      "id": "rss-g73r4u",
-      "title": "OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案",
-      "desc": "<p data-vmark=\"5d07\">IT之家 12 月 18 日消息，OpenAI 于 12 月 17 日发布 2026 年度《Public Benefit Impact Report》（公共利益影响力报告），这是其 2025 年资本重组后的首份年度公开影响力报告。OpenAI 表示，<strong>计划此后每年发布该报告</strong>，公开其向使命推进的进展，包括仍需改进之处。</p><p style=\"text-align: center;\" data-vmark=\"191e\"><img src=\"https://img.ithome.com/newsuploadfiles/20",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/044/217.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-18T09:46:58.000Z",
-      "hot": 203,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2
-    },
-    {
-      "id": "rss-r21h0l",
-      "title": "《Fate/EXTRA Record》免费体验版上线，正式版 2027 年 1 月 28 日发行",
-      "desc": "<p data-vmark=\"0a1c\">IT之家 12 月 18 日消息，TYPE-MOON 角色扮演游戏《<span class=\"no-auto-spacing\">Fate/EXTRA</span> Record》现已开放免费体验版下载。<strong>玩家可以体验从游戏正片开头到第一回战结束的内容</strong>，存档数据继承也可继承到正式版中。</p><p data-vmark=\"24b5\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/51b741b2-03",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/044/199.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-18T09:37:43.000Z",
-      "hot": 214,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3
-    },
-    {
-      "id": "rss-tftdkx",
-      "title": "Anthropic 探讨 AI 福利：Claude 若具意识该不该发工资、开银行账户",
-      "desc": "<p data-vmark=\"022c\">IT之家 12 月 18 日消息，据《金融时报》今日报道，美国人工智能公司 Anthropic 内部曾讨论，如果旗下聊天机器人 Claude 未来具备意识，公司是否应承担相应道德义务，并考虑赋予其权利和福利保障。相关讨论涉及将 AI 模型视为人类同事，甚至为其<strong>支付薪酬、开设银行账户</strong>等假设情景。</p><p data-vmark=\"4a22\">报道援引知情人士透露，Anthropic 员工曾讨论过一系列假设性情景，其中包括 Claude 模型可能被赋予<strong>与人类同事平等的地位</strong>。其中一位知情人",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/044/148.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-18T08:12:19.000Z",
-      "hot": 216,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-rvjfjx",
-      "title": "46mm 教育优惠 2398 元：苹果 Apple Watch Series 12 国补京东直降",
-      "desc": "<p data-vmark=\"2ea8\">苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款定价如下：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"d420\">42mm 定价 2999 元，教育优惠 2699 元。</p></li><li><p data-vmark=\"0696\">46mm 定价 3399 元，教育优惠 3099 元。</p></li></ul><p data-vmark=\"4492\">京东年末教育优惠版 46mm 直降至 2398 元（0 点抢券），需使用搭载 iO",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/044/069.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-18T07:33:12.000Z",
-      "hot": 214,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 4,
       "verified": true
     }
   ]
