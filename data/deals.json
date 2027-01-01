@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T21:51:06.222Z",
+  "updatedAt": "2027-01-01T02:42:13.670Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
     "sourcesTotal": 5,
-    "fetched": 24,
+    "fetched": 27,
     "linkVerified": true
   },
   "items": [
@@ -111,6 +111,23 @@
       "_score": 2
     },
     {
+      "id": "rss-j613by",
+      "title": "Epic 新年献礼：原价 102 元《收获日 3》一周内免费领，圣诞 15 连送正式收官",
+      "desc": "<p data-vmark=\"23fa\">IT之家 12 月 31 日消息，恰逢元旦佳节，Epic 游戏商城 2026 年圣诞假期“15 连送”的最后一款神秘游戏现已揭晓，为合作射击游戏《收获日 3》（PAYDAY 3）。</p><p data-vmark=\"4f12\">领取窗口从北京时间 2027 年 1 月 1 日 0 时开启，持续至 1 月 8 日 0 时，入库后永久保留。</p><p data-vmark=\"1513\">作为参考，这款游戏在 Steam 国区价格为 102 元，目前五折 51 元促销中，历史最低价为三折 30.6 元。</p><p data-vmark=\"ee1d\" s",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "免费领",
+      "url": "https://www.ithome.com/1/050/669.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-31T15:49:04.000Z",
+      "hot": 206,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 7
+    },
+    {
       "id": "rss-im8hyy",
       "title": "历经 57 天维权、美光售后方案两度升级，用户送保 2TB SATA 固态硬盘最终换回 4TB PCIe 5.0 旗舰盘",
       "desc": "<p data-vmark=\"14ef\">IT之家 12 月 31 日消息，据 Tom's Hardware 今日报道，一名德国用户将其故障的英睿达 MX500 2TB 固态硬盘寄给美光申请保修，经过漫长等待后，最终收到了一块价值约 750 欧元<span class=\"exch-money-value \">（IT之家注：现汇率约合 5,309 元人民币）</span>的 4TB 英睿达 T710。</p><p style=\"text-align: center;\" data-vmark=\"fde1\"><img src=\"https://img.ithome.com/newsuploadfil",
@@ -126,23 +143,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 2
-    },
-    {
-      "id": "rss-2h1ys9",
-      "title": "特斯拉北美推送 FSD v15.2.1 更新，重点优化车速与泊车体验",
-      "desc": "<p data-vmark=\"d4ba\">IT之家 12 月 31 日消息，据 Tesla North 当地时间 2026 年 12 月 30 日报道，<strong>特斯拉北美已开始推送 FSD（Supervised，监督版）v15.2.1 更新</strong>，此次升级对应软件版本号 2026.44.25.16，主要解决此前车主反映的车辆行驶过慢和泊车不顺畅的问题。</p><p style=\"text-align: center;\" data-vmark=\"fbaa\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/883",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/050/521.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-31T09:36:21.000Z",
-      "hot": 150,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 3
     },
     {
       "id": "rss-jkuwev",
@@ -162,22 +162,93 @@
       "_score": 2
     },
     {
-      "id": "rss-j613by",
-      "title": "Epic 新年献礼：原价 102 元《收获日 3》一周内免费领，圣诞 15 连送正式收官",
-      "desc": "<p data-vmark=\"23fa\">IT之家 12 月 31 日消息，恰逢元旦佳节，Epic 游戏商城 2026 年圣诞假期“15 连送”的最后一款神秘游戏现已揭晓，为合作射击游戏《收获日 3》（PAYDAY 3）。</p><p data-vmark=\"4f12\">领取窗口从北京时间 2027 年 1 月 1 日 0 时开启，持续至 1 月 8 日 0 时，入库后永久保留。</p><p data-vmark=\"1513\">作为参考，这款游戏在 Steam 国区价格为 102 元，目前五折 51 元促销中，历史最低价为三折 30.6 元。</p><p data-vmark=\"ee1d\" s",
+      "id": "rss-kjikqg",
+      "title": "五天线设计 + 9 颗 FEM：腾达泰山 BE7200 Ultra 路由器 429 → 238 元直降",
+      "desc": "<p data-vmark=\"7e7e\">腾达泰山 BE7200 Ultra WiFi 7 路由器 2026 年 1 月开售，售价 549 元，首发价 429 元。</p><p data-vmark=\"716a\">今日下单返 20%，评价赠 20 元红包，小红书晒单返 15 元（返现优惠需下单前联系客服确认），返现后折合仅需 238 元：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"ce30\">先领 20 元黑五券：<a href=\"https://u.jd.com/tywamrG\" target=\"_blank\" data-wa",
       "channel": "IT之家",
       "category": "资讯",
-      "value": "免费领",
-      "url": "https://www.ithome.com/1/050/669.htm",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/050/696.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-31T15:49:04.000Z",
-      "hot": 206,
+      "publishedAt": "2027-01-01T01:33:05.000Z",
+      "hot": 207,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
       ],
-      "_score": 7,
+      "_score": 5,
       "verified": true
+    },
+    {
+      "id": "rss-khv6yd",
+      "title": "299 → 69 元：腾达 Wi-Fi 6 路由器泰山 AX3000 Ultra 京东破冰新低",
+      "desc": "<p data-vmark=\"05db\">腾达“泰山 AX3000 Ultra”旗舰级 Wi-Fi 6 路由器于 2026 年 2 月上市，型号为 AX12 Pro，定价 229 元。</p><p data-vmark=\"1f0b\">今日按下方步骤下单，实付约 105 元。</p><p data-vmark=\"716a\">今日下单返 20%，评价赠 10 元红包，小红书晒单返 5 元（返现优惠需下单前联系客服确认），<strong>返现后折合仅需 69 元</strong>：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"ce30\"",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/050/693.htm",
+      "expiresAt": null,
+      "publishedAt": "2027-01-01T01:24:59.000Z",
+      "hot": 207,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 4,
+      "verified": true
+    },
+    {
+      "id": "rss-kiezjq",
+      "title": "vivo 自带线数显充电宝 20000mAh 蓝色上新，限时优惠价 189 元起",
+      "desc": "<p data-vmark=\"c368\">IT之家 1 月 1 日消息，vivo 今日官宣，vivo 自带线数显充电宝 20000mAh 蓝色上新：</p><ul class=\" list-paddingleft-2\"><li><p data-vmark=\"cd88\">33W 今日正式开售，零售价 199 元，<strong>限时优惠价 189 元</strong></p></li><li><p data-vmark=\"2e82\">66W 开启预售，零售价 259 元，<strong>限时优惠价 229 元</strong></p></li></ul><p data-vmark=\"ffd8\" ",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/050/694.htm",
+      "expiresAt": null,
+      "publishedAt": "2027-01-01T01:31:22.000Z",
+      "hot": 207,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3,
+      "verified": true
+    },
+    {
+      "id": "rss-kgrlrn",
+      "title": "首销补贴价 1349 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”今日开售",
+      "desc": "<p data-vmark=\"4c22\">IT之家 1 月 1 日消息，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”官宣今日（1 月 1 日）10:08 正式开售，<strong>定价 1499 元</strong>。</p><p data-vmark=\"9804\">购机可享至高 378 元赠礼优惠，其中包括限时 50 元立减优惠。京东可叠加焕新补贴 100 元，<strong>到手价 1349 元</strong>。</p><p data-vmark=\"e414\" style=\"text-align: center;\"><img src=\"https://img.ithome",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/050/691.htm",
+      "expiresAt": null,
+      "publishedAt": "2027-01-01T01:10:52.000Z",
+      "hot": 207,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 6,
+      "verified": true
+    },
+    {
+      "id": "rss-2h1ys9",
+      "title": "特斯拉北美推送 FSD v15.2.1 更新，重点优化车速与泊车体验",
+      "desc": "<p data-vmark=\"d4ba\">IT之家 12 月 31 日消息，据 Tesla North 当地时间 2026 年 12 月 30 日报道，<strong>特斯拉北美已开始推送 FSD（Supervised，监督版）v15.2.1 更新</strong>，此次升级对应软件版本号 2026.44.25.16，主要解决此前车主反映的车辆行驶过慢和泊车不顺畅的问题。</p><p style=\"text-align: center;\" data-vmark=\"fbaa\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/883",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "",
+      "url": "https://www.ithome.com/1/050/521.htm",
+      "expiresAt": null,
+      "publishedAt": "2026-12-31T09:36:21.000Z",
+      "hot": 150,
+      "tags": [
+        "RSS",
+        "IT之家·资讯线报"
+      ],
+      "_score": 3
     },
     {
       "id": "rss-oxwqay",
@@ -2059,23 +2130,6 @@
       "_score": 5
     },
     {
-      "id": "rss-xcmrn5",
-      "title": "经过用户反馈后谷歌改变计划 Gmail邮箱保留第三方地址发送邮件功能",
-      "desc": "",
-      "channel": "蓝点网",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.landian.news/archives/156144.html",
-      "expiresAt": null,
-      "publishedAt": "2026-12-18T00:30:00.000Z",
-      "hot": 220,
-      "tags": [
-        "RSS",
-        "蓝点网·科技资讯"
-      ],
-      "_score": 2
-    },
-    {
       "id": "rss-srmjqa",
       "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
       "desc": "<p data-vmark=\"8fca\">IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月 15 日正式上线后三天内累计下载 120 万次，<strong>日均用户 203.3 万人</strong>，活跃用户 63.1 万人。</p><p data-vmark=\"cae2\">报道称，作为该服务的特色公共功能，日均证书签发量为 15,032 份，KTX 车票预订量为 2,659 笔。</p><p data-vma",
@@ -2405,24 +2459,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 4,
-      "verified": true
-    },
-    {
-      "id": "rss-jt50rg",
-      "title": "微软 XBOX 上线“假日福利”，XGP 会员可免费游玩 6 款 B 社游戏部分 DLC",
-      "desc": "<p data-vmark=\"685c\">IT之家 12 月 18 日消息，微软宣布为旗下 6 款 B 社游戏新增 XBOX Game Pass“假日福利”专属权益，涵盖《星空》《毁灭战士：永恒》《掠食》等作品，玩家只要订阅了 XBOX Game Pass 服务，就能免费游玩部分 DLC。</p><p data-vmark=\"36aa\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/a3c4f18a-e38b-4a1d-9ce6-51aa7ac61de0.jpg\" w=\"",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/043/795.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-17T22:49:56.000Z",
-      "hot": 206,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 6,
       "verified": true
     }
   ]
