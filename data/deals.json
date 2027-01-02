@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:30:56.552Z",
+  "updatedAt": "2027-01-02T00:10:39.769Z",
   "source": "fetcher",
   "stats": {
     "sourcesOk": 5,
@@ -94,33 +94,33 @@
       "_score": 3
     },
     {
-      "id": "rss-6ifs2f",
-      "title": "VMWare Fusion Pro 26H2 - 最新苹果 Mac 免费虚拟机 (支持M芯片 / Win11 ARM)",
-      "desc": "使用苹果 Mac 电脑不可避免都会遇到一些软件、硬件只能在 Windows 下使用 (如网银/行业软件/仅能兼容 IE 的网站、无 Mac 驱动的硬件等)，因此在 Mac 上安装 Win 是很有必要的。\n曾经我们可用 BootCamp 安装双系统，但如今只能使用虚拟机安装。VMWare Fusion Pro 26H1 是 Mac 下优秀高性能的虚拟机软件 (同类有 Parallels Desktop)，完美兼容最新的 macOS 和苹果 M 系列芯片，能无需重启，直接在 Mac 下同时运行 Windows 11、Linux 等多款系统……\n「 前往查看原文.... 」异次元还有这些值得一看：最",
-      "channel": "异次元",
-      "category": "白嫖",
-      "value": "",
-      "url": "https://www.iplaysoft.com/vmware-fusion.html",
+      "id": "rss-oibfxf",
+      "title": "中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型",
+      "desc": "<p data-vmark=\"cb44\">IT之家 1 月 1 日消息，中国联通今日宣布，联通元景算力自 2027 年 1 月 1 日起正式接入腾讯 WorkBuddy。</p><p data-vmark=\"f11f\">根据官方活动页面，中国联通用户可在 WorkBuddy 桌面端或手机端直接调用元景 MaaS 平台的模型完成资料整理、内容创作、报告生成等任务，无需再单独配置第三方 API。</p><p data-vmark=\"551a\">据中国联通介绍，公司为此次接入设计了以“元铢”为单位的独立计费体系，并在试商用期间推出“买一赠二”活动。</p><p data-vmark=\"e96a\">I",
+      "channel": "IT之家",
+      "category": "资讯",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/050/822.htm",
       "expiresAt": null,
-      "publishedAt": "2026-12-18T20:00:13.000Z",
-      "hot": 154,
+      "publishedAt": "2027-01-01T13:26:39.000Z",
+      "hot": 211,
       "tags": [
         "RSS",
-        "异次元软件·限免羊毛"
+        "IT之家·资讯线报"
       ],
       "_score": 2
     },
     {
-      "id": "rss-y72n7a",
-      "title": "Zen 6 处理器 CES 2027 预期升温，AMD 先行推送 Ryzen 芯片组驱动修复多种 Bug",
-      "desc": "<p data-vmark=\"c50c\">IT之家 1 月 1 日消息，据 Neowin 今日报道，在 CES 2027 即将开幕之际，AMD 已发布新版锐龙芯片组驱动 8.12.22.220，为用户带来多项涉及电源管理、平台安全、远程管理等功能的错误修复。</p><p style=\"text-align: center;\" data-vmark=\"80e3\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/828da304-8ca3-4a3c-8641-afcb0539a2dd.jpg?x-bce-process=image/f",
+      "id": "rss-oyt9q9",
+      "title": "小米 SU7“霞光紫”退场，新色“薰衣草紫”改用珠光漆并限时免费",
+      "desc": "<p data-vmark=\"7235\">IT之家 1 月 1 日消息，小米汽车今日在社交平台发布答网友问（第 294 集），解答了关于“薰衣草紫”车色以及经典白轮毂等信息。</p><p data-vmark=\"5caa\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/8134b270-fc05-4a2e-9422-31315f3312f3.png\" w=\"1080\" h=\"1440\" data-weibo=\"0\" class=\"nowebp no-alt-img\" dat",
       "channel": "IT之家",
       "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/050/771.htm",
+      "value": "0 元",
+      "url": "https://www.ithome.com/1/050/813.htm",
       "expiresAt": null,
-      "publishedAt": "2027-01-01T07:14:57.000Z",
-      "hot": 221,
+      "publishedAt": "2027-01-01T11:51:45.000Z",
+      "hot": 211,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
@@ -145,40 +145,39 @@
       "_score": 2
     },
     {
-      "id": "rss-oibfxf",
-      "title": "中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型",
-      "desc": "<p data-vmark=\"cb44\">IT之家 1 月 1 日消息，中国联通今日宣布，联通元景算力自 2027 年 1 月 1 日起正式接入腾讯 WorkBuddy。</p><p data-vmark=\"f11f\">根据官方活动页面，中国联通用户可在 WorkBuddy 桌面端或手机端直接调用元景 MaaS 平台的模型完成资料整理、内容创作、报告生成等任务，无需再单独配置第三方 API。</p><p data-vmark=\"551a\">据中国联通介绍，公司为此次接入设计了以“元铢”为单位的独立计费体系，并在试商用期间推出“买一赠二”活动。</p><p data-vmark=\"e96a\">I",
+      "id": "rss-n4a5xk",
+      "title": "印度首条高铁项目首段完成送电：计划年底启动商业运营，初期采用该国生产的 B-28 列车",
+      "desc": "<p data-vmark=\"ac6f\">IT之家 1 月 2 日消息，据《印度时报》昨日（1 月 1 日）报道，印度首条高速铁路项目预计于 2027 年（今年）年底启动商业运营，初期投入运营的列车将采用印度当地国产车型，后续再引入日本新干线技术打造的列车。</p><p data-vmark=\"eae3\">据报道，目前印度高铁项目首段线路目前已经完成送电，<strong>连接孟买和艾哈迈达巴德的高铁项目首段计划于年底投入商业运营</strong>。不过，由于日本新干线技术打造的列车尚未准备就绪。在此之前，印度将使用自主研发的 B-28 列车承担初期运营任务。</p><p style=\"text",
       "channel": "IT之家",
       "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/050/822.htm",
+      "value": "",
+      "url": "https://www.ithome.com/1/050/850.htm",
       "expiresAt": null,
-      "publishedAt": "2027-01-01T13:26:39.000Z",
-      "hot": 211,
+      "publishedAt": "2027-01-01T23:22:24.000Z",
+      "hot": 210,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
       ],
-      "_score": 2,
+      "_score": 3,
       "verified": true
     },
     {
-      "id": "rss-oyt9q9",
-      "title": "小米 SU7“霞光紫”退场，新色“薰衣草紫”改用珠光漆并限时免费",
-      "desc": "<p data-vmark=\"7235\">IT之家 1 月 1 日消息，小米汽车今日在社交平台发布答网友问（第 294 集），解答了关于“薰衣草紫”车色以及经典白轮毂等信息。</p><p data-vmark=\"5caa\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/8134b270-fc05-4a2e-9422-31315f3312f3.png\" w=\"1080\" h=\"1440\" data-weibo=\"0\" class=\"nowebp no-alt-img\" dat",
+      "id": "rss-y72n7a",
+      "title": "Zen 6 处理器 CES 2027 预期升温，AMD 先行推送 Ryzen 芯片组驱动修复多种 Bug",
+      "desc": "<p data-vmark=\"c50c\">IT之家 1 月 1 日消息，据 Neowin 今日报道，在 CES 2027 即将开幕之际，AMD 已发布新版锐龙芯片组驱动 8.12.22.220，为用户带来多项涉及电源管理、平台安全、远程管理等功能的错误修复。</p><p style=\"text-align: center;\" data-vmark=\"80e3\"><img src=\"https://img.ithome.com/newsuploadfiles/2027/1/828da304-8ca3-4a3c-8641-afcb0539a2dd.jpg?x-bce-process=image/f",
       "channel": "IT之家",
       "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/050/813.htm",
+      "value": "",
+      "url": "https://www.ithome.com/1/050/771.htm",
       "expiresAt": null,
-      "publishedAt": "2027-01-01T11:51:45.000Z",
-      "hot": 211,
+      "publishedAt": "2027-01-01T07:14:57.000Z",
+      "hot": 221,
       "tags": [
         "RSS",
         "IT之家·资讯线报"
       ],
-      "_score": 2,
-      "verified": true
+      "_score": 2
     },
     {
       "id": "rss-j613by",
@@ -2272,24 +2271,6 @@
       "verified": true
     },
     {
-      "id": "rss-r7vi0",
-      "title": "IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元...",
-      "desc": "<p data-vmark=\"50a6\">“IT早报”时间，大家好，现在是 2026 年 12 月 19 日星期六，今天的重要科技资讯有：</p><h2 data-vmark=\"f2fa\">1. 123 云盘联合创始人致信用户：免费用户基础服务继续保留，在变化中寻找长久运营的平衡点</h2><p data-vmark=\"f9d6\">123 云盘联合创始人称，最近围绕套餐权益、免费流量和文件取回等问题，收到了大量用户意见。由于宣传引导不足，部分用户产生误解，担心无法取回私人文件，甚至认为 123 云盘背离了初心。>> <a href=\"https://www.ithome.com/1/044/1",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "0 元",
-      "url": "https://www.ithome.com/1/044/361.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-18T23:39:50.000Z",
-      "hot": 214,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 5,
-      "verified": true
-    },
-    {
       "id": "rss-vm88w",
       "title": "亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围",
       "desc": "<p data-vmark=\"fa51\">IT之家 12 月 19 日消息，亚马逊宣布与无人机配送企业 Zipline 达成合作协议，计划从 2027 年起在美国扩大无人机配送服务覆盖范围。</p><p data-vmark=\"ea34\">此次合作可以看作是为亚马逊的物流网络增加一家外部配送合作伙伴。亚马逊目前采用自营物流与第三方配送服务相结合的模式，Zipline 将负责处理指定站点符合条件的订单，为商品配送提供更多选择，减少对传统道路运输的依赖。</p><p style=\"text-align: center;\" data-vmark=\"4724\"><img src=\"https://im",
@@ -2305,24 +2286,6 @@
         "IT之家·资讯线报"
       ],
       "_score": 3,
-      "verified": true
-    },
-    {
-      "id": "rss-btmvw",
-      "title": "微软确认正持续推进 Win11 系统优化：新一批改进明年 1 月向预览成员推送，重点降低 Windows Shell 内存占用",
-      "desc": "<p data-vmark=\"a5f0\">IT之家 12 月 19 日消息，微软 Windows Insider 项目执行赞助人 Marcus Ash 在 X 平台发文，透露微软仍在持续推进 Windows 11 内存占用优化工作<strong>，新一轮系统性能改进的首批更新预计将于 2027 年 1 月面向 Windows Insider 预览体验成员推出，重点降低 Windows Shell 的内存占用</strong>。</p><p data-vmark=\"dce4\">值得注意的是，微软并未专门发布一篇独立公告，而是将这项消息放在一篇介绍 Windows 11 新版运行对话框（Win +",
-      "channel": "IT之家",
-      "category": "资讯",
-      "value": "",
-      "url": "https://www.ithome.com/1/044/354.htm",
-      "expiresAt": null,
-      "publishedAt": "2026-12-18T23:13:04.000Z",
-      "hot": 198,
-      "tags": [
-        "RSS",
-        "IT之家·资讯线报"
-      ],
-      "_score": 2,
       "verified": true
     }
   ]
